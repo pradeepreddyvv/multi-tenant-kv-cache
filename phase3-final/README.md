@@ -10,7 +10,7 @@ Curated copy of the Phase 3 final report material, the final presentation and sm
 |---|---|
 | `report/` | 6-page report draft (`DRAFT-6p.md`), long draft, outline, versions and constants, numbers audit (REV-02), changes and problems, related work, contributions template and draft |
 | `report/figures/` | Fig. 1–3 (PDF/PNG), `figure-data.txt` and the script that built them on Sol (CPU job 2706496) |
-| `deck/` | Final deck (`team11-deck-FINAL.pptx` / `.pdf`, 25 slides) and its reference script |
+| `deck/` | Presentation: `team11-cache-study.pptx` and its PowerPoint PDF (25 slides: 16 core + 9 appendix), the three-speaker script `team11-cache-study-script.md`, and the generator in `deck/source/`. See `deck/README.md` |
 | `records/` | Progress reports, session reports, research pivot and tracker (`PROJECT-TODO.md`) |
 | `evidence/e1/` | E1, the 225 valid live runs (`all-runs.json`), FREEZE plans, `endpoints.py`, selection tools, reviewer results, TPOT/joint-SLA table |
 | `evidence/e2/` | E2, the teammate's 9-run study (PR 9 README and CSV); median TTFT only |
