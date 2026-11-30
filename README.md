@@ -1,5 +1,7 @@
 # Multi-tenant CPU KV-cache feasibility
 
+> **Phase 3 final set:** see [`phase3-final/TEAM-OVERVIEW.md`](phase3-final/TEAM-OVERVIEW.md) for the team overview (results, limitations, Phase III plans, status) and [`phase3-final/`](phase3-final/) for the report drafts, presentation, records and evidence.
+
 A basic research prototype for **GPU inference with CPU-RAM KV caching** using Qwen2.5-7B, vLLM and LMCache. It contains three independent diagnostics:
 
 | Command | Purpose | Cache capacity |

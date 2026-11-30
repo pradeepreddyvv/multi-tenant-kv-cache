@@ -3,14 +3,15 @@
 Curated copy of the Phase 3 final report material, the final presentation and small evidence summaries for the multi-tenant CPU KV-cache study.
 
 - **Title:** "Multi-Tenant CPU KV-Cache Sharing: Quotas, Admission and Tenant Harm".
-- **Start here:** `records/COMPLETE-RECORD-20261129.md`, the end-to-end record of every experiment, metric, pattern, problem and Sol job.
+- **Start here:** [`TEAM-OVERVIEW.md`](TEAM-OVERVIEW.md), a one-page team handoff (problem, what we built, research questions, results by evidence set, limitations, Phase III research plans, status and an artifact map).
+- **Full detail:** `records/COMPLETE-RECORD-20261129.md`, the end-to-end record of every experiment, metric, pattern, problem and Sol job.
 
 ## Layout
 | Folder | Contents |
 |---|---|
 | `report/` | 6-page report draft (`DRAFT-6p.md`), long draft, outline, versions and constants, numbers audit (REV-02), changes and problems, related work, contributions template and draft |
 | `report/figures/` | Fig. 1–3 (PDF/PNG), `figure-data.txt` and the script that built them on Sol (CPU job 2706496) |
-| `deck/` | Presentation: `team11-cache-study.pptx` and its PowerPoint PDF (25 slides: 16 core + 9 appendix), the three-speaker script `team11-cache-study-script.md`, and the generator in `deck/source/`. See `deck/README.md` |
+| `deck/` | Presentation (13 core + 11 appendix slides): the 12-minute course deck, its PowerPoint PDF and script; `practice/` with the 13- and 14-minute rehearsal scripts and the 14-minute practice deck (notes match its script); `team-guide/` (older 23-slide numbering); `older-25-slide/`; generators in `source/`. See `deck/README.md` |
 | `records/` | Progress reports, session reports, research pivot and tracker (`PROJECT-TODO.md`) |
 | `evidence/e1/` | E1, the 225 valid live runs (`all-runs.json`), FREEZE plans, `endpoints.py`, selection tools, reviewer results, TPOT/joint-SLA table |
 | `evidence/e2/` | E2, the teammate's 9-run study (PR 9 README and CSV); median TTFT only |
@@ -46,8 +47,9 @@ It also removes grade details and one mention of an unrelated project. Because o
 
 Several FREEZE plans, scripts and records also had paths redacted.
 
-## Still open (as of 2026-11-29 21:49 MST)
+## Still open (as of 2026-11-30)
 - **Each member:** write and approve their own Individual Contributions row.
 - **Team:** cross-review and sign off the numbers audit.
 - **Report:** LaTeX compile and page check on Sol.
 - **Upload:** before Dec 5, 23:59 MST.
+- **Rehearsal:** time the talk and confirm the proposed speaker split.

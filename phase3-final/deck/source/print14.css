@@ -1,0 +1,36 @@
+@page {
+  size: Letter portrait;
+  margin: 0.8in 0.75in 0.75in 0.75in;
+  @top-left { content: "CSE 598 Team 11 · Multi-Tenant CPU KV-Cache Sharing"; font: 8.5pt "Helvetica Neue", Arial, sans-serif; color: #5b6573; }
+  @top-right { content: "14-minute practice script"; font: 8.5pt "Helvetica Neue", Arial, sans-serif; color: #5b6573; }
+  @bottom-center { content: "Page " counter(page) " of " counter(pages); font: 8.5pt "Helvetica Neue", Arial, sans-serif; color: #5b6573; }
+}
+html { background: #fff; }
+body { font-family: Calibri, "Helvetica Neue", Arial, sans-serif; font-size: 11.5pt; line-height: 1.45; color: #1d232b; margin: 0; }
+h1 { font-family: Cambria, Georgia, serif; font-size: 19pt; line-height: 1.2; margin: 0 0 4pt; color: #102a43; }
+h2 { font-family: Cambria, Georgia, serif; font-size: 13.5pt; margin: 16pt 0 6pt; color: #00695c; border-bottom: 1px solid #c9d3dc; padding-bottom: 2pt; break-after: avoid; }
+h1 + h2 { margin-top: 2pt; border: 0; color: #3d4a57; font-size: 12pt; }
+h2.newpage { break-before: page; margin-top: 0; }
+h3 { font-size: 11pt; margin: 13pt 0 3pt; color: #102a43; break-after: avoid; }
+p, li, td, th { overflow-wrap: anywhere; }
+p { margin: 0 0 6pt; }
+ul, ol { margin: 0 0 6pt; padding-left: 18pt; }
+li { margin: 1pt 0; }
+code { font-family: Menlo, "Courier New", monospace; font-size: 8.8pt; background: #eef2f5; padding: 0 2pt; border-radius: 2px; overflow-wrap: anywhere; }
+table { border-collapse: collapse; width: 100%; margin: 4pt 0 10pt; font-size: 9.6pt; break-inside: auto; }
+thead { display: table-header-group; }
+tr { break-inside: avoid; }
+th { background: #e6efee; text-align: left; font-weight: 700; }
+th, td { border: 1px solid #c9d3dc; padding: 3pt 5pt; vertical-align: top; }
+blockquote { margin: 4pt 0 8pt; padding: 5pt 9pt; border-left: 3px solid #00897b; background: #f2f7f6; }
+blockquote p { margin: 0; }
+hr { border: 0; border-top: 1px solid #c9d3dc; margin: 12pt 0; }
+p.speaker { font-weight: 700; color: #4b4fc4; margin-bottom: 3pt; break-after: avoid; }
+p.evidence { font-size: 8.8pt; color: #4f5966; border-left: 2px solid #c9d3dc; padding-left: 6pt; }
+p.q { margin-top: 9pt; break-after: avoid; }
+section.keep { break-inside: avoid; }
+li { break-inside: avoid; }
+ul > li > ul, ul > li > ol { break-before: avoid; }
+section.core h3 { font-size: 12.5pt; color: #4b4fc4; margin: 12pt 0 5pt; }
+section.core p { font-size: 12pt; line-height: 1.5; margin: 0 0 7pt; }
+h4 { font-size: 11pt; margin: 11pt 0 3pt; color: #102a43; break-after: avoid; }
