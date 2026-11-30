@@ -1,0 +1,22 @@
+JobID             JobName      Account        State    Elapsed                                          AllocTRES ExitCode 
+------------ ------------ ------------ ------------ ---------- -------------------------------------------------- -------- 
+2681785          loogle-a   grp_jzou22       FAILED   02:24:17 billing=92,cpu=16,energy=17399513,gres/gpu:a100=1+      7:0 
+2681786          loogle-b   grp_jzou22       FAILED   02:23:35 billing=92,cpu=16,energy=17811154,gres/gpu:a100=1+      7:0 
+2681787           v3n-n32   grp_jzou22       FAILED   02:16:29 billing=92,cpu=16,energy=16451521,gres/gpu:a100=1+      7:0 
+2681788         agreement   grp_jzou22    COMPLETED   00:32:10 billing=92,cpu=16,energy=2734896,gres/gpu:a100=1,+      0:0 
+2682966      loogle-retry   grp_jzou22 CANCELLED b+   00:00:13 billing=92,cpu=16,energy=22100,gres/gpu:a100=1,gr+      0:0 
+2682967         v3n-retry   grp_jzou22 CANCELLED b+   00:00:00                                                         0:0 
+2682970      loogle-retry   grp_jzou22 CANCELLED b+   00:06:22 billing=92,cpu=16,gres/gpu:a100=1,gres/gpu=1,mem=+      0:0 
+2682971         v3n-retry   grp_jzou22 CANCELLED b+   00:06:12 billing=92,cpu=16,gres/gpu:a100=1,gres/gpu=1,mem=+      0:0 
+2684009           fill-a2   grp_jzou22       FAILED   00:28:00 billing=92,cpu=16,energy=3340434,gres/gpu:a100=1,+      7:0 
+2684010           fill-b2   grp_jzou22 CANCELLED b+   00:09:30 billing=92,cpu=16,energy=955498,gres/gpu:a100=1,g+      0:0 
+2684011           fill-v2   grp_jzou22 CANCELLED b+   00:07:07 billing=92,cpu=16,energy=532285,gres/gpu:a100=1,g+      0:0 
+2687701      lg1-n4-shar+   grp_jzou22    COMPLETED   00:25:48 billing=92,cpu=16,energy=3119565,gres/gpu:a100=1,+      0:0 
+2687989      lg1-n4-v3-s+ class_cse59+    COMPLETED   00:25:43 billing=92,cpu=16,energy=2808832,gres/gpu:a100=1,+      0:0 
+2687990      lg1-n4-equa+ class_cse59+    COMPLETED   00:25:39 billing=92,cpu=16,energy=3284738,gres/gpu:a100=1,+      0:0 
+2687991      lg1-n4-shar+ class_cse59+    COMPLETED   00:25:35 billing=92,cpu=16,energy=1584985,gres/gpu:a100=1,+      0:0 
+2687992      lg1-n4-equa+ class_cse59+    COMPLETED   00:25:33 billing=92,cpu=16,energy=2259485,gres/gpu:a100=1,+      0:0 
+2687993      lg1-n4-v3-s+ class_cse59+    COMPLETED   00:25:53 billing=92,cpu=16,energy=3264903,gres/gpu:a100=1,+      0:0 
+2687994      lg1-n4-shar+ class_cse59+    COMPLETED   00:25:55 billing=92,cpu=16,energy=3285280,gres/gpu:a100=1,+      0:0 
+A100-hours used: 11.57
+jobs still in queue for user: none

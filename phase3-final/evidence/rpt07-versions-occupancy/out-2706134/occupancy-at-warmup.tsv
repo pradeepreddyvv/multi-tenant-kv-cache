@@ -1,0 +1,233 @@
+path	job	policy	scenario	seed	tenants	kind	status	warmup_end_s	occ_at_warmup	t_first95_s	peak_occ
+/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/results/heldout-loogle-n4-equal-scan-801-2681785	2681785	equal	scan	801	4	loogle	completed	600.0	0.9956	516.4	1.0000
+/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/results/heldout-loogle-n4-equal-scan-802-2681786	2681786	equal	scan	802	4	loogle	completed	600.0	0.9883	522.4	1.0000
+/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/results/heldout-loogle-n4-equal-scan-803-2684010	2684010	equal	scan	803	4	loogle	failed	600.0	0.1797		0.1797
+/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/results/heldout-loogle-n4-equal-scan-803-2687992	2687992	equal	scan	803	4	loogle	completed	600.0	0.9688	586.7	1.0000
+/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/results/heldout-loogle-n4-equal-shift-801-2681785	2681785	equal	shift	801	4	loogle	completed	600.0	0.9688	571.2	1.0000
+/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/results/heldout-loogle-n4-equal-shift-802-2684009	2684009	equal	shift	802	4	loogle	failed	600.0	0.2188		0.2188
+/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/results/heldout-loogle-n4-equal-shift-802-2687990	2687990	equal	shift	802	4	loogle	completed	600.0	1.0000	443.0	1.0000
+/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/results/heldout-loogle-n4-equal-shift-803-2681786	2681786	equal	shift	803	4	loogle	completed	600.0	0.9531	588.7	1.0000
+/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/results/heldout-loogle-n4-shared-scan-801-2681785	2681785	shared	scan	801	4	loogle	completed	600.0	1.0000	255.2	1.0000
+/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/results/heldout-loogle-n4-shared-scan-802-2681786	2681786	shared	scan	802	4	loogle	completed	600.0	1.0000	245.4	1.0000
+/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/results/heldout-loogle-n4-shared-scan-803-2687701	2687701	shared	scan	803	4	loogle	completed	600.0	1.0000	307.7	1.0000
+/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/results/heldout-loogle-n4-shared-shift-801-2681785	2681785	shared	shift	801	4	loogle	completed	600.0	1.0000	435.6	1.0000
+/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/results/heldout-loogle-n4-shared-shift-802-2681785	2681785	shared	shift	802	4	loogle	failed	600.0	0.0625		0.0625
+/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/results/heldout-loogle-n4-shared-shift-802-2687991	2687991	shared	shift	802	4	loogle	completed	600.0	1.0000	361.3	1.0000
+/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/results/heldout-loogle-n4-shared-shift-803-2681786	2681786	shared	shift	803	4	loogle	failed	600.0	1.0000	432.2	1.0000
+/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/results/heldout-loogle-n4-shared-shift-803-2687994	2687994	shared	shift	803	4	loogle	completed	600.0	1.0000	432.4	1.0000
+/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/results/heldout-loogle-n4-v3-scan-801-2681785	2681785	v3	scan	801	4	loogle	failed	600.0	0.9375	633.4	0.9883
+/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/results/heldout-loogle-n4-v3-scan-801-2682970	2682970	v3	scan	801	4	loogle	running	600.0	0.2222		0.2222
+/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/results/heldout-loogle-n4-v3-scan-801-2687989	2687989	v3	scan	801	4	loogle	completed	600.0	0.9453	604.2	1.0000
+/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/results/heldout-loogle-n4-v3-scan-802-2681786	2681786	v3	scan	802	4	loogle	completed	600.0	0.9878	520.7	1.0000
+/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/results/heldout-loogle-n4-v3-scan-803-2681786	2681786	v3	scan	803	4	loogle	failed	600.0	0.0000		0.0000
+/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/results/heldout-loogle-n4-v3-scan-803-2687993	2687993	v3	scan	803	4	loogle	completed	600.0	0.9141	682.5	1.0000
+/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/results/heldout-loogle-n4-v3-shift-801-2681785	2681785	v3	shift	801	4	loogle	completed	600.0	1.0000	511.7	1.0000
+/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/results/heldout-loogle-n4-v3-shift-802-2684009	2684009	v3	shift	802	4	loogle	completed	600.0	1.0000	432.8	1.0000
+/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/results/heldout-loogle-n4-v3-shift-803-2681786	2681786	v3	shift	803	4	loogle	completed	600.0	0.9810	502.6	1.0000
+/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/results/smoke-loogle-n4-equal-shift-899-2681785	2681785	equal	shift	899	4	loogle	completed	30.0	0.8750	14.1	1.0000
+/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/results/smoke-loogle-n4-equal-shift-899-2681786	2681786	equal	shift	899	4	loogle	completed	30.0	0.9844	10.3	1.0000
+/scratch/<sol-user>/DIS_ML/phase3-20261125/results/heldout-equal-scan-602-2405393	2405393	equal	scan	602	4	synthetic	completed	600.0	0.9956	410.6	1.0000
+/scratch/<sol-user>/DIS_ML/phase3-20261125/results/heldout-equal-scan-603-2405393	2405393	equal	scan	603	4	synthetic	completed	600.0	0.9922	554.6	1.0000
+/scratch/<sol-user>/DIS_ML/phase3-20261125/results/heldout-equal-scan-604-2405393	2405393	equal	scan	604	4	synthetic	completed	600.0	0.9531	569.1	1.0000
+/scratch/<sol-user>/DIS_ML/phase3-20261125/results/heldout-equal-shift-602-2405393	2405393	equal	shift	602	4	synthetic	completed	600.0	0.9956	485.9	1.0000
+/scratch/<sol-user>/DIS_ML/phase3-20261125/results/heldout-equal-shift-603-2405393	2405393	equal	shift	603	4	synthetic	completed	600.0	0.9844	516.2	1.0000
+/scratch/<sol-user>/DIS_ML/phase3-20261125/results/heldout-equal-shift-604-2405393	2405393	equal	shift	604	4	synthetic	completed	600.0	0.9961	551.8	1.0000
+/scratch/<sol-user>/DIS_ML/phase3-20261125/results/heldout-equal-shift-605-2405393	2405393	equal	shift	605	4	synthetic	completed	600.0	0.9766	532.8	1.0000
+/scratch/<sol-user>/DIS_ML/phase3-20261125/results/heldout-equal-shift-606-2405393	2405393	equal	shift	606	4	synthetic	completed	600.0	1.0000	467.4	1.0000
+/scratch/<sol-user>/DIS_ML/phase3-20261125/results/heldout-shared-scan-602-2405393	2405393	shared	scan	602	4	synthetic	completed	600.0	1.0000	271.2	1.0000
+/scratch/<sol-user>/DIS_ML/phase3-20261125/results/heldout-shared-scan-603-2405393	2405393	shared	scan	603	4	synthetic	completed	600.0	1.0000	252.3	1.0000
+/scratch/<sol-user>/DIS_ML/phase3-20261125/results/heldout-shared-scan-604-2405393	2405393	shared	scan	604	4	synthetic	completed	600.0	1.0000	280.7	1.0000
+/scratch/<sol-user>/DIS_ML/phase3-20261125/results/heldout-shared-shift-602-2405393	2405393	shared	shift	602	4	synthetic	completed	600.0	1.0000	390.5	1.0000
+/scratch/<sol-user>/DIS_ML/phase3-20261125/results/heldout-shared-shift-603-2405393	2405393	shared	shift	603	4	synthetic	completed	600.0	1.0000	335.3	1.0000
+/scratch/<sol-user>/DIS_ML/phase3-20261125/results/heldout-shared-shift-604-2405393	2405393	shared	shift	604	4	synthetic	completed	600.0	1.0000	394.9	1.0000
+/scratch/<sol-user>/DIS_ML/phase3-20261125/results/heldout-shared-shift-605-2405393	2405393	shared	shift	605	4	synthetic	completed	600.0	1.0000	424.8	1.0000
+/scratch/<sol-user>/DIS_ML/phase3-20261125/results/heldout-shared-shift-606-2405393	2405393	shared	shift	606	4	synthetic	completed	600.0	1.0000	395.0	1.0000
+/scratch/<sol-user>/DIS_ML/phase3-20261125/results/heldout-v3-scan-602-2405393	2405393	v3	scan	602	4	synthetic	completed	600.0	0.9956	446.6	1.0000
+/scratch/<sol-user>/DIS_ML/phase3-20261125/results/heldout-v3-scan-603-2405393	2405393	v3	scan	603	4	synthetic	completed	600.0	0.9375	690.5	1.0000
+/scratch/<sol-user>/DIS_ML/phase3-20261125/results/heldout-v3-scan-604-2405393	2405393	v3	scan	604	4	synthetic	completed	600.0	0.9141	738.1	1.0000
+/scratch/<sol-user>/DIS_ML/phase3-20261125/results/heldout-v3-shift-602-2405393	2405393	v3	shift	602	4	synthetic	completed	600.0	1.0000	400.7	1.0000
+/scratch/<sol-user>/DIS_ML/phase3-20261125/results/heldout-v3-shift-603-2405393	2405393	v3	shift	603	4	synthetic	completed	600.0	1.0000	380.1	1.0000
+/scratch/<sol-user>/DIS_ML/phase3-20261125/results/heldout-v3-shift-604-2405393	2405393	v3	shift	604	4	synthetic	completed	600.0	0.9961	485.9	1.0000
+/scratch/<sol-user>/DIS_ML/phase3-20261125/results/heldout-v3-shift-605-2405393	2405393	v3	shift	605	4	synthetic	completed	600.0	0.9961	439.6	1.0000
+/scratch/<sol-user>/DIS_ML/phase3-20261125/results/heldout-v3-shift-606-2405393	2405393	v3	shift	606	4	synthetic	completed	600.0	1.0000	438.7	1.0000
+/scratch/<sol-user>/DIS_ML/phase3-20261125/results/smoke-equal-shift-502-2405393	2405393	equal	shift	502	4	synthetic	completed	20.0	0.7500	69.9	1.0000
+/scratch/<sol-user>/DIS_ML/phase3-20261125/results/smoke-shared-shift-502-2405393	2405393	shared	shift	502	4	synthetic	completed	20.0	1.0000	11.4	1.0000
+/scratch/<sol-user>/DIS_ML/phase3-20261125/results/smoke-v3-shift-502-2405393	2405393	v3	shift	502	4	synthetic	completed	20.0	0.7500	65.7	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n16-equal-burst-602-2413191	2413191	equal	burst	602	16	synthetic	completed	600.0	0.9956	446.5	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n16-equal-burst-603-2413191	2413191	equal	burst	603	16	synthetic	completed	600.0	0.9844	386.4	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n16-equal-burst-604-2413191	2413191	equal	burst	604	16	synthetic	completed	600.0	0.9961	556.8	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n16-equal-scan-602-2413190	2413190	equal	scan	602	16	synthetic	completed	600.0	0.9878	520.9	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n16-equal-scan-603-2413190	2413190	equal	scan	603	16	synthetic	completed	600.0	0.9922	390.5	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n16-equal-scan-604-2413190	2413190	equal	scan	604	16	synthetic	completed	600.0	0.9956	448.5	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n16-equal-shift-602-2413189	2413189	equal	shift	602	16	synthetic	completed	600.0	0.9961	446.8	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n16-equal-shift-603-2413189	2413189	equal	shift	603	16	synthetic	completed	600.0	0.9844	386.4	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n16-equal-shift-604-2413189	2413189	equal	shift	604	16	synthetic	completed	600.0	0.9961	556.9	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n16-shared-burst-602-2413191	2413191	shared	burst	602	16	synthetic	completed	600.0	1.0000	374.8	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n16-shared-burst-603-2413191	2413191	shared	burst	603	16	synthetic	completed	600.0	1.0000	277.0	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n16-shared-burst-604-2413191	2413191	shared	burst	604	16	synthetic	completed	600.0	1.0000	395.4	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n16-shared-scan-602-2413190	2413190	shared	scan	602	16	synthetic	completed	600.0	1.0000	316.1	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n16-shared-scan-603-2413190	2413190	shared	scan	603	16	synthetic	completed	600.0	1.0000	300.6	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n16-shared-scan-604-2413190	2413190	shared	scan	604	16	synthetic	completed	600.0	1.0000	277.4	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n16-shared-shift-602-2413189	2413189	shared	shift	602	16	synthetic	completed	600.0	1.0000	375.0	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n16-shared-shift-603-2413189	2413189	shared	shift	603	16	synthetic	completed	600.0	1.0000	277.0	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n16-shared-shift-604-2413189	2413189	shared	shift	604	16	synthetic	completed	600.0	1.0000	395.4	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n16-v3-burst-602-2413191	2413191	v3	burst	602	16	synthetic	completed	600.0	0.9956	446.5	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n16-v3-burst-603-2413191	2413191	v3	burst	603	16	synthetic	completed	600.0	0.9956	422.6	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n16-v3-burst-604-2413191	2413191	v3	burst	604	16	synthetic	completed	600.0	0.9961	556.8	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n16-v3-scan-602-2413190	2413190	v3	scan	602	16	synthetic	completed	600.0	0.9878	520.9	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n16-v3-scan-603-2413190	2413190	v3	scan	603	16	synthetic	completed	600.0	0.9922	390.5	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n16-v3-scan-604-2413190	2413190	v3	scan	604	16	synthetic	completed	600.0	0.9961	448.5	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n16-v3-shift-602-2413189	2413189	v3	shift	602	16	synthetic	completed	600.0	0.9961	446.5	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n16-v3-shift-603-2413189	2413189	v3	shift	603	16	synthetic	completed	600.0	0.9844	386.4	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n16-v3-shift-604-2413189	2413189	v3	shift	604	16	synthetic	completed	600.0	0.9961	556.9	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n4-equal-burst-602-2413192	2413192	equal	burst	602	4	synthetic	completed	600.0	0.9961	487.4	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n4-equal-burst-603-2413192	2413192	equal	burst	603	4	synthetic	completed	600.0	0.9844	516.2	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n4-equal-burst-604-2413192	2413192	equal	burst	604	4	synthetic	completed	600.0	0.9961	551.7	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n4-shared-burst-602-2413192	2413192	shared	burst	602	4	synthetic	completed	600.0	1.0000	390.3	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n4-shared-burst-603-2413192	2413192	shared	burst	603	4	synthetic	completed	600.0	1.0000	335.3	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n4-shared-burst-604-2413192	2413192	shared	burst	604	4	synthetic	completed	600.0	1.0000	394.8	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n4-v3-burst-602-2413192	2413192	v3	burst	602	4	synthetic	completed	600.0	1.0000	400.6	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n4-v3-burst-603-2413192	2413192	v3	burst	603	4	synthetic	completed	600.0	0.9453	413.4	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n4-v3-burst-604-2413192	2413192	v3	burst	604	4	synthetic	completed	600.0	0.9961	485.8	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n8-equal-burst-602-2413191	2413191	equal	burst	602	8	synthetic	completed	600.0	0.9922	431.5	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n8-equal-burst-603-2413191	2413191	equal	burst	603	8	synthetic	completed	600.0	0.9883	464.8	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n8-equal-burst-604-2413191	2413191	equal	burst	604	8	synthetic	completed	600.0	0.9922	523.8	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n8-equal-scan-602-2413190	2413190	equal	scan	602	8	synthetic	completed	600.0	0.9844	536.4	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n8-equal-scan-603-2413190	2413190	equal	scan	603	8	synthetic	completed	600.0	0.9956	434.0	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n8-equal-scan-604-2413190	2413190	equal	scan	604	8	synthetic	completed	600.0	0.9961	536.6	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n8-equal-shift-602-2413189	2413189	equal	shift	602	8	synthetic	completed	600.0	0.9922	431.6	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n8-equal-shift-603-2413189	2413189	equal	shift	603	8	synthetic	completed	600.0	0.9883	464.8	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n8-equal-shift-604-2413189	2413189	equal	shift	604	8	synthetic	completed	600.0	0.9922	523.8	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n8-shared-burst-602-2413191	2413191	shared	burst	602	8	synthetic	completed	600.0	1.0000	374.5	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n8-shared-burst-603-2413191	2413191	shared	burst	603	8	synthetic	completed	600.0	1.0000	283.1	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n8-shared-burst-604-2413191	2413191	shared	burst	604	8	synthetic	completed	600.0	1.0000	360.6	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n8-shared-scan-602-2413190	2413190	shared	scan	602	8	synthetic	completed	600.0	1.0000	297.3	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n8-shared-scan-603-2413190	2413190	shared	scan	603	8	synthetic	completed	600.0	1.0000	271.2	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n8-shared-scan-604-2413190	2413190	shared	scan	604	8	synthetic	completed	600.0	1.0000	376.9	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n8-shared-shift-602-2413189	2413189	shared	shift	602	8	synthetic	completed	600.0	1.0000	374.5	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n8-shared-shift-603-2413189	2413189	shared	shift	603	8	synthetic	completed	600.0	1.0000	282.6	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n8-shared-shift-604-2413189	2413189	shared	shift	604	8	synthetic	completed	600.0	1.0000	360.6	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n8-v3-burst-602-2413191	2413191	v3	burst	602	8	synthetic	completed	600.0	0.9956	390.5	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n8-v3-burst-603-2413191	2413191	v3	burst	603	8	synthetic	completed	600.0	0.9927	474.3	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n8-v3-burst-604-2413191	2413191	v3	burst	604	8	synthetic	completed	600.0	0.9961	396.0	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n8-v3-scan-602-2413190	2413190	v3	scan	602	8	synthetic	completed	600.0	0.9844	536.5	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n8-v3-scan-603-2413190	2413190	v3	scan	603	8	synthetic	completed	600.0	0.9961	434.0	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n8-v3-scan-604-2413190	2413190	v3	scan	604	8	synthetic	completed	600.0	0.9766	559.1	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n8-v3-shift-602-2413189	2413189	v3	shift	602	8	synthetic	completed	600.0	0.9961	390.6	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n8-v3-shift-603-2413189	2413189	v3	shift	603	8	synthetic	completed	600.0	0.9961	402.4	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/heldout-n8-v3-shift-604-2413189	2413189	v3	shift	604	8	synthetic	completed	600.0	0.9961	455.0	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/screen-n16-adaptive-burst-601-2413188	2413188	adaptive	burst	601	16	synthetic	completed	600.0	0.6016		0.6738
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/screen-n16-adaptive-scan-601-2413188	2413188	adaptive	scan	601	16	synthetic	completed	600.0	0.5352		0.6753
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/screen-n16-adaptive-shift-601-2413188	2413188	adaptive	shift	601	16	synthetic	completed	600.0	0.5454		0.6104
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/screen-n16-equal-burst-601-2413188	2413188	equal	burst	601	16	synthetic	completed	600.0	0.9844	434.6	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/screen-n16-equal-scan-601-2413188	2413188	equal	scan	601	16	synthetic	completed	600.0	0.9922	466.6	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/screen-n16-equal-shift-601-2413188	2413188	equal	shift	601	16	synthetic	completed	600.0	0.9844	434.6	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/screen-n16-fixed-burst-601-2413188	2413188	fixed	burst	601	16	synthetic	completed	600.0	0.9443	703.7	0.9565
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/screen-n16-fixed-scan-601-2413188	2413188	fixed	scan	601	16	synthetic	completed	600.0	0.9053		0.9409
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/screen-n16-fixed-shift-601-2413188	2413188	fixed	shift	601	16	synthetic	completed	600.0	0.9443	703.7	0.9565
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/screen-n16-reuse-burst-601-2413188	2413188	reuse	burst	601	16	synthetic	completed	600.0	0.7109		0.9341
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/screen-n16-reuse-scan-601-2413188	2413188	reuse	scan	601	16	synthetic	completed	600.0	0.7422		0.8823
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/screen-n16-reuse-shift-601-2413188	2413188	reuse	shift	601	16	synthetic	completed	600.0	0.7109		0.9028
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/screen-n16-shared-burst-601-2413188	2413188	shared	burst	601	16	synthetic	completed	600.0	1.0000	361.3	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/screen-n16-shared-scan-601-2413188	2413188	shared	scan	601	16	synthetic	completed	600.0	1.0000	320.2	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/screen-n16-shared-shift-601-2413188	2413188	shared	shift	601	16	synthetic	completed	600.0	1.0000	361.3	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/screen-n16-slow-burst-601-2413188	2413188	slow	burst	601	16	synthetic	completed	600.0	0.8750	818.2	0.9692
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/screen-n16-slow-scan-601-2413188	2413188	slow	scan	601	16	synthetic	completed	600.0	0.8984	533.6	0.9648
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/screen-n16-slow-shift-601-2413188	2413188	slow	shift	601	16	synthetic	completed	600.0	0.8984		0.9336
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/screen-n16-v3-burst-601-2413188	2413188	v3	burst	601	16	synthetic	completed	600.0	0.9844	434.6	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/screen-n16-v3-scan-601-2413188	2413188	v3	scan	601	16	synthetic	completed	600.0	0.9922	466.6	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/screen-n16-v3-shift-601-2413188	2413188	v3	shift	601	16	synthetic	completed	600.0	0.9844	434.6	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/screen-n8-adaptive-burst-601-2413187	2413187	adaptive	burst	601	8	synthetic	completed	600.0	0.4688		0.6514
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/screen-n8-adaptive-scan-601-2413187	2413187	adaptive	scan	601	8	synthetic	completed	600.0	0.5176		0.7451
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/screen-n8-adaptive-shift-601-2413187	2413187	adaptive	shift	601	8	synthetic	completed	600.0	0.5459		0.6611
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/screen-n8-equal-burst-601-2413187	2413187	equal	burst	601	8	synthetic	completed	600.0	0.9961	408.7	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/screen-n8-equal-scan-601-2413187	2413187	equal	scan	601	8	synthetic	completed	600.0	0.9956	381.0	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/screen-n8-equal-shift-601-2413187	2413187	equal	shift	601	8	synthetic	completed	600.0	0.9961	408.5	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/screen-n8-fixed-burst-601-2413187	2413187	fixed	burst	601	8	synthetic	completed	600.0	0.9473	558.8	0.9512
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/screen-n8-fixed-scan-601-2413187	2413187	fixed	scan	601	8	synthetic	completed	600.0	0.8223		0.9121
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/screen-n8-fixed-shift-601-2413187	2413187	fixed	shift	601	8	synthetic	completed	600.0	0.9473	558.8	0.9512
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/screen-n8-reuse-burst-601-2413187	2413187	reuse	burst	601	8	synthetic	completed	600.0	0.7734	972.1	0.9609
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/screen-n8-reuse-scan-601-2413187	2413187	reuse	scan	601	8	synthetic	completed	600.0	0.7427		0.9414
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/screen-n8-reuse-shift-601-2413187	2413187	reuse	shift	601	8	synthetic	completed	600.0	0.7656		0.9297
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/screen-n8-shared-burst-601-2413187	2413187	shared	burst	601	8	synthetic	completed	600.0	1.0000	368.9	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/screen-n8-shared-scan-601-2413187	2413187	shared	scan	601	8	synthetic	completed	600.0	1.0000	255.2	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/screen-n8-shared-shift-601-2413187	2413187	shared	shift	601	8	synthetic	completed	600.0	1.0000	368.9	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/screen-n8-slow-burst-601-2413187	2413187	slow	burst	601	8	synthetic	completed	600.0	0.8833	435.6	0.9961
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/screen-n8-slow-scan-601-2413187	2413187	slow	scan	601	8	synthetic	completed	600.0	0.9380	420.3	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/screen-n8-slow-shift-601-2413187	2413187	slow	shift	601	8	synthetic	completed	600.0	0.8872	723.7	0.9727
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/screen-n8-v3-burst-601-2413187	2413187	v3	burst	601	8	synthetic	completed	600.0	0.9956	394.8	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/screen-n8-v3-scan-601-2413187	2413187	v3	scan	601	8	synthetic	completed	600.0	0.9648	381.0	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/screen-n8-v3-shift-601-2413187	2413187	v3	shift	601	8	synthetic	completed	600.0	0.9961	394.8	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/smoke-n16-reuse-shift-701-2413188	2413188	reuse	shift	701	16	synthetic	completed	30.0	0.6094		0.8750
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/smoke-n16-shared-shift-701-2413188	2413188	shared	shift	701	16	synthetic	completed	30.0	0.6094	102.6	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/smoke-n16-slow-shift-701-2413188	2413188	slow	shift	701	16	synthetic	completed	30.0	0.6094		0.8750
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/smoke-n16-v3-shift-701-2413188	2413188	v3	shift	701	16	synthetic	completed	30.0	0.6094	144.2	0.9531
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/smoke-n8-reuse-shift-701-2413187	2413187	reuse	shift	701	8	synthetic	completed	30.0	0.4219		0.5000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/smoke-n8-shared-shift-701-2413187	2413187	shared	shift	701	8	synthetic	completed	30.0	0.4219		0.5000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/smoke-n8-slow-shift-701-2413187	2413187	slow	shift	701	8	synthetic	completed	30.0	0.4219		0.5000
+/scratch/<sol-user>/DIS_ML/scaling-all-20261126/results/smoke-n8-v3-shift-701-2413187	2413187	v3	shift	701	8	synthetic	completed	30.0	0.4219		0.5000
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/heldout-n32-equal-burst-602-2413355	2413355	equal	burst	602	32	synthetic	completed	600.0	0.9648	545.9	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/heldout-n32-equal-burst-603-2413355	2413355	equal	burst	603	32	synthetic	completed	600.0	0.9844	487.2	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/heldout-n32-equal-burst-604-2413355	2413355	equal	burst	604	32	synthetic	completed	600.0	0.9722	563.7	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/heldout-n32-equal-scan-602-2413353	2413353	equal	scan	602	32	synthetic	completed	600.0	0.9922	494.5	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/heldout-n32-equal-scan-603-2413353	2413353	equal	scan	603	32	synthetic	completed	600.0	0.9883	475.7	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/heldout-n32-equal-scan-604-2413353	2413353	equal	scan	604	32	synthetic	completed	600.0	0.9766	528.7	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/heldout-n32-equal-shift-602-2413353	2413353	equal	shift	602	32	synthetic	completed	600.0	0.9648	545.9	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/heldout-n32-equal-shift-603-2413353	2413353	equal	shift	603	32	synthetic	completed	600.0	0.9844	487.2	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/heldout-n32-equal-shift-604-2413353	2413353	equal	shift	604	32	synthetic	completed	600.0	0.9722	563.7	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/heldout-n32-shared-burst-602-2413355	2413355	shared	burst	602	32	synthetic	completed	600.0	1.0000	343.2	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/heldout-n32-shared-burst-603-2413355	2413355	shared	burst	603	32	synthetic	completed	600.0	1.0000	281.6	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/heldout-n32-shared-burst-604-2413355	2413355	shared	burst	604	32	synthetic	completed	600.0	1.0000	291.7	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/heldout-n32-shared-scan-602-2413353	2413353	shared	scan	602	32	synthetic	completed	600.0	1.0000	362.3	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/heldout-n32-shared-scan-603-2413353	2413353	shared	scan	603	32	synthetic	completed	600.0	1.0000	330.8	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/heldout-n32-shared-scan-604-2413353	2413353	shared	scan	604	32	synthetic	completed	600.0	1.0000	376.7	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/heldout-n32-shared-shift-602-2413353	2413353	shared	shift	602	32	synthetic	completed	600.0	1.0000	343.2	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/heldout-n32-shared-shift-603-2413353	2413353	shared	shift	603	32	synthetic	completed	600.0	1.0000	281.1	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/heldout-n32-shared-shift-604-2413353	2413353	shared	shift	604	32	synthetic	completed	600.0	1.0000	291.7	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/heldout-n32-v3-burst-602-2413355	2413355	v3	burst	602	32	synthetic	completed	600.0	0.9648	545.9	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/heldout-n32-v3-burst-603-2413355	2413355	v3	burst	603	32	synthetic	completed	600.0	0.9844	487.2	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/heldout-n32-v3-burst-604-2413355	2413355	v3	burst	604	32	synthetic	completed	600.0	0.9722	563.7	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/heldout-n32-v3-scan-602-2413353	2413353	v3	scan	602	32	synthetic	completed	600.0	0.9922	494.6	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/heldout-n32-v3-scan-603-2413353	2413353	v3	scan	603	32	synthetic	completed	600.0	0.9883	475.7	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/heldout-n32-v3-scan-604-2413353	2413353	v3	scan	604	32	synthetic	completed	600.0	0.9766	528.7	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/heldout-n32-v3-shift-602-2413353	2413353	v3	shift	602	32	synthetic	completed	600.0	0.9648	545.9	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/heldout-n32-v3-shift-603-2413353	2413353	v3	shift	603	32	synthetic	completed	600.0	0.9844	487.2	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/heldout-n32-v3-shift-604-2413353	2413353	v3	shift	604	32	synthetic	completed	600.0	0.9722	564.2	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/screen-n32-adaptive-burst-601-2413352	2413352	adaptive	burst	601	32	synthetic	completed	600.0	0.5498		0.6382
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/screen-n32-adaptive-scan-601-2413352	2413352	adaptive	scan	601	32	synthetic	completed	600.0	0.5562		0.6304
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/screen-n32-adaptive-shift-601-2413352	2413352	adaptive	shift	601	32	synthetic	completed	600.0	0.5889		0.6343
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/screen-n32-equal-burst-601-2413352	2413352	equal	burst	601	32	synthetic	completed	600.0	0.9922	502.0	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/screen-n32-equal-scan-601-2413352	2413352	equal	scan	601	32	synthetic	completed	600.0	0.9766	521.0	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/screen-n32-equal-shift-601-2413352	2413352	equal	shift	601	32	synthetic	completed	600.0	0.9922	502.2	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/screen-n32-fixed-burst-601-2413352	2413352	fixed	burst	601	32	synthetic	completed	600.0	0.9570	594.7	0.9746
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/screen-n32-fixed-scan-601-2413352	2413352	fixed	scan	601	32	synthetic	completed	600.0	0.9277	808.3	0.9512
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/screen-n32-fixed-shift-601-2413352	2413352	fixed	shift	601	32	synthetic	completed	600.0	0.9570	594.4	0.9746
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/screen-n32-reuse-burst-601-2413352	2413352	reuse	burst	601	32	synthetic	completed	600.0	0.6768		0.8789
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/screen-n32-reuse-scan-601-2413352	2413352	reuse	scan	601	32	synthetic	completed	600.0	0.6641		0.8325
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/screen-n32-reuse-shift-601-2413352	2413352	reuse	shift	601	32	synthetic	completed	600.0	0.7188		0.8633
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/screen-n32-shared-burst-601-2413352	2413352	shared	burst	601	32	synthetic	completed	600.0	1.0000	358.7	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/screen-n32-shared-scan-601-2413352	2413352	shared	scan	601	32	synthetic	completed	600.0	1.0000	302.8	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/screen-n32-shared-shift-601-2413352	2413352	shared	shift	601	32	synthetic	completed	600.0	1.0000	358.9	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/screen-n32-slow-burst-601-2413352	2413352	slow	burst	601	32	synthetic	completed	600.0	0.8130		0.9497
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/screen-n32-slow-scan-601-2413352	2413352	slow	scan	601	32	synthetic	completed	600.0	0.8438		0.9258
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/screen-n32-slow-shift-601-2413352	2413352	slow	shift	601	32	synthetic	completed	600.0	0.8203		0.8828
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/screen-n32-v3-burst-601-2413352	2413352	v3	burst	601	32	synthetic	completed	600.0	0.9922	502.1	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/screen-n32-v3-scan-601-2413352	2413352	v3	scan	601	32	synthetic	completed	600.0	0.9766	521.0	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/screen-n32-v3-shift-601-2413352	2413352	v3	shift	601	32	synthetic	completed	600.0	0.9922	502.2	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/smoke-n32-adaptive-shift-701-2413352	2413352	adaptive	shift	701	32	synthetic	completed	30.0	0.5781		0.6250
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/smoke-n32-equal-shift-701-2413353	2413353	equal	shift	701	32	synthetic	failed	30.0	0.6562	75.6	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/smoke-n32-fixed-shift-701-2413352	2413352	fixed	shift	701	32	synthetic	completed	30.0	0.5000		0.5781
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/smoke-n32-reuse-shift-701-2413352	2413352	reuse	shift	701	32	synthetic	completed	30.0	0.6562		0.9219
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/smoke-n32-shared-shift-701-2413353	2413353	shared	shift	701	32	synthetic	completed	30.0	0.7031	42.0	1.0000
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/smoke-n32-slow-shift-701-2413352	2413352	slow	shift	701	32	synthetic	completed	30.0	0.6562	123.8	0.9844
+/scratch/<sol-user>/DIS_ML/scaling-n32-20261126/results/smoke-n32-v3-shift-701-2413353	2413353	v3	shift	701	32	synthetic	completed	30.0	0.6562	75.6	1.0000
+/scratch/<sol-user>/DIS_ML/v3n-20261129/run-20261129T105841Z/results/heldout-synthetic-n32-equal-shift-851-2681787	2681787	equal	shift	851	32	synthetic	completed	600.0	0.9766	504.6	1.0000
+/scratch/<sol-user>/DIS_ML/v3n-20261129/run-20261129T105841Z/results/heldout-synthetic-n32-equal-shift-852-2681787	2681787	equal	shift	852	32	synthetic	failed	600.0	0.9688	520.9	0.9883
+/scratch/<sol-user>/DIS_ML/v3n-20261129/run-20261129T105841Z/results/heldout-synthetic-n32-equal-shift-852-2682971	2682971	equal	shift	852	32	synthetic	running	600.0	0.1758		0.1758
+/scratch/<sol-user>/DIS_ML/v3n-20261129/run-20261129T105841Z/results/heldout-synthetic-n32-equal-shift-853-2684011	2684011	equal	shift	853	32	synthetic	failed	600.0	0.0781		0.0781
+/scratch/<sol-user>/DIS_ML/v3n-20261129/run-20261129T105841Z/results/heldout-synthetic-n32-v3-shift-851-2681787	2681787	v3	shift	851	32	synthetic	completed	600.0	0.9766	504.5	1.0000
+/scratch/<sol-user>/DIS_ML/v3n-20261129/run-20261129T105841Z/results/heldout-synthetic-n32-v3-shift-852-2681787	2681787	v3	shift	852	32	synthetic	completed	600.0	0.9688	520.4	1.0000
+/scratch/<sol-user>/DIS_ML/v3n-20261129/run-20261129T105841Z/results/heldout-synthetic-n32-v3n-shift-851-2681787	2681787	v3n	shift	851	32	synthetic	completed	600.0	0.8828	1084.6	0.9644
+/scratch/<sol-user>/DIS_ML/v3n-20261129/run-20261129T105841Z/results/heldout-synthetic-n32-v3n-shift-852-2681787	2681787	v3n	shift	852	32	synthetic	completed	600.0	0.8989	709.0	0.9648
+/scratch/<sol-user>/DIS_ML/v3n-20261129/run-20261129T105841Z/results/heldout-synthetic-n32-v3n-shift-853-2681787	2681787	v3n	shift	853	32	synthetic	failed	600.0	0.1172		0.1172
+/scratch/<sol-user>/DIS_ML/v3n-20261129/run-20261129T105841Z/results/smoke-synthetic-n32-v3n-shift-898-2681787	2681787	v3n	shift	898	32	synthetic	completed	30.0	0.6406	53.5	1.0000

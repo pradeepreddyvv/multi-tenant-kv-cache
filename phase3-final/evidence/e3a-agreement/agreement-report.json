@@ -1,0 +1,5662 @@
+{
+ "claim_scope": "Output agreement only: same greedy token IDs with and without the CPU KV tier. Not answer accuracy: cached and uncached outputs can be identically wrong.",
+ "how_to_read": "Compare each cache row with the floor row of the same schedule. A divergence that also appears cache-off vs cache-off, or cache-off across schedules (batch shape), is consistent with BF16 numerical nondeterminism and is not by itself a caching bug. A small top-2 logprob margin at the first differing position means a near-tie flipped. Under stg, batch membership depends on timing, which differs between cache-off and warm runs; overlapping prompts are listed.",
+ "label": "loogle",
+ "valid": true,
+ "issues": [],
+ "horizons": [
+  32,
+  128
+ ],
+ "gate": {
+  "verdict": "cache-specific divergence present: coordinator decides on the matrix (team plan A)",
+  "findings": [
+   "grp warm_vs_off: 12 prompts diverge; CACHE-SPECIFIC at this schedule (cache-off repeat identical)",
+   "grp rewarm_vs_off: 14 prompts diverge; CACHE-SPECIFIC at this schedule (cache-off repeat identical)",
+   "grp warm_vs_cold: 12 prompts diverge; CACHE-SPECIFIC at this schedule (cache-off repeat identical)",
+   "stg cold_vs_off: 13 prompts diverge; CACHE-SPECIFIC at this schedule (cache-off repeat identical)",
+   "stg warm_vs_off: 13 prompts diverge; CACHE-SPECIFIC at this schedule (cache-off repeat identical)",
+   "stg evicted_vs_off: 13 prompts diverge; CACHE-SPECIFIC at this schedule (cache-off repeat identical)",
+   "stg rewarm_vs_off: 14 prompts diverge; CACHE-SPECIFIC at this schedule (cache-off repeat identical)",
+   "stg warm_vs_cold: 11 prompts diverge; CACHE-SPECIFIC at this schedule (cache-off repeat identical)"
+  ],
+  "cache_off_batch_shape_sensitive": [
+   "grp_vs_seq_off",
+   "stg_vs_seq_off"
+  ]
+ },
+ "runs": {
+  "off-c1": {
+   "mode": "off",
+   "concurrency": 1,
+   "schedules": [
+    "seq"
+   ],
+   "stagger_s": 2.0,
+   "max_model_len": 4352,
+   "lmcache_capacity_gib": null,
+   "fillers_per_pass": 0,
+   "prompt_source": "loogle-corpus:/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/repo/data/loogle-qwen25-4096.json (loogle-qwen25-4096/v1)",
+   "prompts_skipped": {
+    "too_long": 0,
+    "too_short": 0,
+    "duplicate_first_chunk": 0
+   },
+   "seeds": {
+    "selection": 20261129,
+    "fillers": 899001,
+    "warmup": 899002,
+    "pythonhashseed": "0"
+   },
+   "versions": {
+    "vllm": "0.19.2rc1.dev212+g8cd174fa3",
+    "lmcache": "0.4.4",
+    "torch": "2.11.0+cu129",
+    "gpu": "NVIDIA A100-SXM4-80GB"
+   },
+   "elapsed_s": 272.5151901245117,
+   "job": "2681788",
+   "log": {
+    "lookup_lines": 0,
+    "retrieval_lines": 0,
+    "orphans": []
+   },
+   "snapshots": [
+    null,
+    null
+   ]
+  },
+  "lmcache-c1": {
+   "mode": "lmcache",
+   "concurrency": 1,
+   "schedules": [
+    "seq"
+   ],
+   "stagger_s": 2.0,
+   "max_model_len": 4352,
+   "lmcache_capacity_gib": 32.0,
+   "fillers_per_pass": 36,
+   "prompt_source": "loogle-corpus:/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/repo/data/loogle-qwen25-4096.json (loogle-qwen25-4096/v1)",
+   "prompts_skipped": {
+    "too_long": 0,
+    "too_short": 0,
+    "duplicate_first_chunk": 0
+   },
+   "seeds": {
+    "selection": 20261129,
+    "fillers": 899001,
+    "warmup": 899002,
+    "pythonhashseed": "0"
+   },
+   "versions": {
+    "vllm": "0.19.2rc1.dev212+g8cd174fa3",
+    "lmcache": "0.4.4",
+    "torch": "2.11.0+cu129",
+    "gpu": "NVIDIA A100-SXM4-80GB"
+   },
+   "elapsed_s": 551.2696735858917,
+   "job": "2681788",
+   "log": {
+    "lookup_lines": 117,
+    "retrieval_lines": 40,
+    "orphans": []
+   },
+   "snapshots": [
+    {
+     "label": "start",
+     "tenants": {}
+    },
+    {
+     "label": "after swrm",
+     "tenants": {
+      "W": {
+       "chunks": 16,
+       "tensor_bytes": 1073741824,
+       "physical_bytes": 1073741824
+      },
+      "A": {
+       "chunks": 320,
+       "tensor_bytes": 21474836480,
+       "physical_bytes": 21474836480
+      }
+     }
+    },
+    {
+     "label": "after sfil",
+     "tenants": {
+      "F": {
+       "chunks": 512,
+       "tensor_bytes": 34359738368,
+       "physical_bytes": 34359738368
+      }
+     }
+    },
+    {
+     "label": "end",
+     "tenants": {
+      "F": {
+       "chunks": 192,
+       "tensor_bytes": 12884901888,
+       "physical_bytes": 12884901888
+      },
+      "A": {
+       "chunks": 320,
+       "tensor_bytes": 21474836480,
+       "physical_bytes": 21474836480
+      }
+     }
+    }
+   ]
+  },
+  "off-c4": {
+   "mode": "off",
+   "concurrency": 4,
+   "schedules": [
+    "grp",
+    "stg"
+   ],
+   "stagger_s": 2.0,
+   "max_model_len": 4352,
+   "lmcache_capacity_gib": null,
+   "fillers_per_pass": 0,
+   "prompt_source": "loogle-corpus:/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/repo/data/loogle-qwen25-4096.json (loogle-qwen25-4096/v1)",
+   "prompts_skipped": {
+    "too_long": 0,
+    "too_short": 0,
+    "duplicate_first_chunk": 0
+   },
+   "seeds": {
+    "selection": 20261129,
+    "fillers": 899001,
+    "warmup": 899002,
+    "pythonhashseed": "0"
+   },
+   "versions": {
+    "vllm": "0.19.2rc1.dev212+g8cd174fa3",
+    "lmcache": "0.4.4",
+    "torch": "2.11.0+cu129",
+    "gpu": "NVIDIA A100-SXM4-80GB"
+   },
+   "elapsed_s": 213.859299659729,
+   "job": "2681788",
+   "log": {
+    "lookup_lines": 0,
+    "retrieval_lines": 0,
+    "orphans": []
+   },
+   "snapshots": [
+    null,
+    null
+   ]
+  },
+  "lmcache-c4": {
+   "mode": "lmcache",
+   "concurrency": 4,
+   "schedules": [
+    "grp",
+    "stg"
+   ],
+   "stagger_s": 2.0,
+   "max_model_len": 4352,
+   "lmcache_capacity_gib": 32.0,
+   "fillers_per_pass": 36,
+   "prompt_source": "loogle-corpus:/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/repo/data/loogle-qwen25-4096.json (loogle-qwen25-4096/v1)",
+   "prompts_skipped": {
+    "too_long": 0,
+    "too_short": 0,
+    "duplicate_first_chunk": 0
+   },
+   "seeds": {
+    "selection": 20261129,
+    "fillers": 899001,
+    "warmup": 899002,
+    "pythonhashseed": "0"
+   },
+   "versions": {
+    "vllm": "0.19.2rc1.dev212+g8cd174fa3",
+    "lmcache": "0.4.4",
+    "torch": "2.11.0+cu129",
+    "gpu": "NVIDIA A100-SXM4-80GB"
+   },
+   "elapsed_s": 508.0742197036743,
+   "job": "2681788",
+   "log": {
+    "lookup_lines": 269,
+    "retrieval_lines": 80,
+    "orphans": []
+   },
+   "snapshots": [
+    {
+     "label": "start",
+     "tenants": {}
+    },
+    {
+     "label": "after gwrm",
+     "tenants": {
+      "W": {
+       "chunks": 16,
+       "tensor_bytes": 1073741824,
+       "physical_bytes": 1073741824
+      },
+      "A": {
+       "chunks": 320,
+       "tensor_bytes": 21474836480,
+       "physical_bytes": 21474836480
+      }
+     }
+    },
+    {
+     "label": "after gfil",
+     "tenants": {
+      "F": {
+       "chunks": 512,
+       "tensor_bytes": 34359738368,
+       "physical_bytes": 34359738368
+      }
+     }
+    },
+    {
+     "label": "after tfil",
+     "tenants": {
+      "F": {
+       "chunks": 512,
+       "tensor_bytes": 34359738368,
+       "physical_bytes": 34359738368
+      }
+     }
+    },
+    {
+     "label": "after twrm",
+     "tenants": {
+      "F": {
+       "chunks": 192,
+       "tensor_bytes": 12884901888,
+       "physical_bytes": 12884901888
+      },
+      "A": {
+       "chunks": 320,
+       "tensor_bytes": 21474836480,
+       "physical_bytes": 21474836480
+      }
+     }
+    },
+    {
+     "label": "after tfil",
+     "tenants": {
+      "F": {
+       "chunks": 512,
+       "tensor_bytes": 34359738368,
+       "physical_bytes": 34359738368
+      }
+     }
+    },
+    {
+     "label": "end",
+     "tenants": {
+      "F": {
+       "chunks": 192,
+       "tensor_bytes": 12884901888,
+       "physical_bytes": 12884901888
+      },
+      "A": {
+       "chunks": 320,
+       "tensor_bytes": 21474836480,
+       "physical_bytes": 21474836480
+      }
+     }
+    }
+   ]
+  }
+ },
+ "prompts": [
+  {
+   "index": 2,
+   "prompt_tokens": 4114,
+   "prefix_len": 4096,
+   "source": "loogle R0002 q=7dce40a0-ab22-47e5-b1e5-36b184a4bca4 evidence_in_window=True",
+   "sha256": "6c8647d51806e4c37397109ca466720c6f513fc5b85c2e2d4a5e0846d5000fda"
+  },
+  {
+   "index": 3,
+   "prompt_tokens": 4114,
+   "prefix_len": 4096,
+   "source": "loogle R0003 q=03c74f6a-acb1-4582-b509-756c932343ad evidence_in_window=True",
+   "sha256": "d3b9e477f883fed661b04245ee94813f052ad350d7c419a4ebd5f70fe7975e5f"
+  },
+  {
+   "index": 5,
+   "prompt_tokens": 4122,
+   "prefix_len": 4096,
+   "source": "loogle R0008 q=a0c3249f-6e81-47e3-aa01-e5dcc6c85c9a evidence_in_window=True",
+   "sha256": "13f4051cb62aae7a6128d899a1c249f21571208baf521cd6844acaeafd04f599"
+  },
+  {
+   "index": 6,
+   "prompt_tokens": 4114,
+   "prefix_len": 4096,
+   "source": "loogle R0009 q=82c48285-138b-4747-91ce-3386e9dac9b0 evidence_in_window=True",
+   "sha256": "4dec41813f3151429a4faf2cbc93388ab1edda9c3dd7bb90e3e5ce25a9133cd5"
+  },
+  {
+   "index": 10,
+   "prompt_tokens": 4116,
+   "prefix_len": 4096,
+   "source": "loogle R0014 q=aa64b1ee-3e20-45c4-b773-c8abb8894096 evidence_in_window=True",
+   "sha256": "7676a37b297aaebcb57b6666abae7e402f78b4a6ce45d9c1b1649bfbe48b2688"
+  },
+  {
+   "index": 18,
+   "prompt_tokens": 4116,
+   "prefix_len": 4096,
+   "source": "loogle R0031 q=518507f1-dd91-4771-b683-9439393dbd01 evidence_in_window=True",
+   "sha256": "461e70d331bfa205900db16f48e5e6f468cf05fcb91d43623545b01bb1b86692"
+  },
+  {
+   "index": 20,
+   "prompt_tokens": 4115,
+   "prefix_len": 4096,
+   "source": "loogle R0041 q=9a857988-999d-4e9e-b723-44d09f68b7d3 evidence_in_window=True",
+   "sha256": "b70b873f7bd93f9b83b0d56d977cd38b90f84805ed470a81e3c7377ae9b06f0c"
+  },
+  {
+   "index": 24,
+   "prompt_tokens": 4111,
+   "prefix_len": 4096,
+   "source": "loogle R0046 q=9efb5cd2-66cd-4d00-968e-bfa8af3309a0 evidence_in_window=True",
+   "sha256": "84be9c12f6d59c98b56ea981c12a848924ba66166670fd2b21a250cd9cb230f2"
+  },
+  {
+   "index": 30,
+   "prompt_tokens": 4121,
+   "prefix_len": 4096,
+   "source": "loogle R0055 q=3114762a-c73d-4589-a0c2-f111f548ca83 evidence_in_window=True",
+   "sha256": "650e24034f9a0f7fb2774bb1e000e0c6cbce7bc0144e9a7afb74565a9341dd93"
+  },
+  {
+   "index": 37,
+   "prompt_tokens": 4112,
+   "prefix_len": 4096,
+   "source": "loogle R0066 q=6803eb80-72db-4b84-99c0-85d2ed482cfb evidence_in_window=True",
+   "sha256": "e2274f3634220d61d246038bd381bc482d5ee5f431a7be9ec6d91d15e9fefa6f"
+  },
+  {
+   "index": 39,
+   "prompt_tokens": 4110,
+   "prefix_len": 4096,
+   "source": "loogle R0072 q=57b26c1a-810a-4058-8e45-7ef297358a6d evidence_in_window=True",
+   "sha256": "a33b950b222c6526aa7fac90756724e525411194c62d5e010df0c9d2e518a5ed"
+  },
+  {
+   "index": 50,
+   "prompt_tokens": 4119,
+   "prefix_len": 4096,
+   "source": "loogle R0101 q=c4c66ebd-f89d-412c-89c9-6a31a0562ae7 evidence_in_window=True",
+   "sha256": "296f70129b7aa109255b54ed8bfc0d52b0df71f1907f35e1c942bf2517e1df87"
+  },
+  {
+   "index": 54,
+   "prompt_tokens": 4107,
+   "prefix_len": 4096,
+   "source": "loogle R0118 q=5ef87d67-be0a-498f-ba29-a4419bbe4d06 evidence_in_window=True",
+   "sha256": "955443dfaddc0d4718ff214058c302c49f5db536e59cd18f8bb0b5e2e49e47f2"
+  },
+  {
+   "index": 61,
+   "prompt_tokens": 4118,
+   "prefix_len": 4096,
+   "source": "loogle R0128 q=e9cf9f19-9eb2-460c-8754-b215eb08e456 evidence_in_window=True",
+   "sha256": "7d128619c742eeafb57ba00f09c503e56858fe9a43373dd10160173e5f23c959"
+  },
+  {
+   "index": 80,
+   "prompt_tokens": 4120,
+   "prefix_len": 4096,
+   "source": "loogle R0167 q=9b1a9a70-ab0d-40a5-8a29-da7c8b7941be evidence_in_window=True",
+   "sha256": "87b63b855d22582d5711a7c16cab7e208d12c846c86695e58304f85c79ed77f5"
+  },
+  {
+   "index": 86,
+   "prompt_tokens": 4117,
+   "prefix_len": 4096,
+   "source": "loogle R0175 q=279803ec-f42f-48c5-b50a-2cc7e4a02327 evidence_in_window=True",
+   "sha256": "b466ebac624c2ac97bdf9f5617024274c0dc695aca48d03c13ef5db81b89ebcf"
+  },
+  {
+   "index": 92,
+   "prompt_tokens": 4137,
+   "prefix_len": 4096,
+   "source": "loogle R0188 q=f3d2f882-9ea4-4ad3-9a0a-682d1493556b evidence_in_window=True",
+   "sha256": "b2e22bd7c40e77b86cb85a4291d36bbc13d5793a95b7fcb9594765e09f034ecd"
+  },
+  {
+   "index": 98,
+   "prompt_tokens": 4122,
+   "prefix_len": 4096,
+   "source": "loogle R0197 q=bba5cc10-e8a5-4034-9af9-f76b54108a9e evidence_in_window=True",
+   "sha256": "124236f761487c9caf0b94c8b5061393ea1ed650e65a20d82f22f154400622d4"
+  },
+  {
+   "index": 106,
+   "prompt_tokens": 4119,
+   "prefix_len": 4096,
+   "source": "loogle R0213 q=686720a7-8b69-4e63-a2ee-a92419b6f634 evidence_in_window=True",
+   "sha256": "b4a567da3187b4c6a538d5f22cfd689a785ef10ae54df3b79ee5819b4736e275"
+  },
+  {
+   "index": 109,
+   "prompt_tokens": 4112,
+   "prefix_len": 4096,
+   "source": "loogle R0225 q=ed7f1394-8f87-48e2-b79a-0d4e000e3a58 evidence_in_window=True",
+   "sha256": "98a8fa45f2f979e000524631b22ef9158e1200f34cf5a309b9598ac0c2d6326f"
+  }
+ ],
+ "attribution": {
+  "gcld": {
+   "run": "lmcache-c4",
+   "schedule": "grp",
+   "expected": "miss",
+   "counts": {
+    "hit": 0,
+    "miss": 20,
+    "unattributed": 0
+   },
+   "violations": [],
+   "retrieved_tokens": 0,
+   "ttft": {
+    "n": 20,
+    "median_s": 4.0668485425412655,
+    "mean_s": 3.8041316707851367,
+    "min_s": 2.3093589930795133,
+    "max_s": 4.79385353717953
+   },
+   "max_overlap": 3
+  },
+  "gevc": {
+   "run": "lmcache-c4",
+   "schedule": "grp",
+   "expected": "miss",
+   "counts": {
+    "hit": 0,
+    "miss": 20,
+    "unattributed": 0
+   },
+   "violations": [],
+   "retrieved_tokens": 0,
+   "ttft": {
+    "n": 20,
+    "median_s": 4.074529468314722,
+    "mean_s": 3.8175148826790974,
+    "min_s": 2.31192718911916,
+    "max_s": 4.784654574934393
+   },
+   "max_overlap": 3
+  },
+  "gfil": {
+   "run": "lmcache-c4",
+   "schedule": "seq",
+   "expected": "miss",
+   "counts": {
+    "hit": 0,
+    "miss": 36,
+    "unattributed": 0
+   },
+   "violations": [],
+   "retrieved_tokens": 0,
+   "ttft": {
+    "n": 36,
+    "median_s": 1.2246199809014797,
+    "mean_s": 1.2191164226581652,
+    "min_s": 1.1987940692342818,
+    "max_s": 1.2285729786381125
+   },
+   "max_overlap": 0
+  },
+  "gofa": {
+   "run": "off-c4",
+   "schedule": "grp",
+   "expected": "no LMCache",
+   "counts": {
+    "cache_off": 20
+   },
+   "violations": [],
+   "retrieved_tokens": 0,
+   "ttft": {
+    "n": 20,
+    "median_s": 3.155670354142785,
+    "mean_s": 3.0482511705951767,
+    "min_s": 1.5577885280363262,
+    "max_s": 4.320565082598478
+   },
+   "max_overlap": 3
+  },
+  "gofb": {
+   "run": "off-c4",
+   "schedule": "grp",
+   "expected": "no LMCache",
+   "counts": {
+    "cache_off": 20
+   },
+   "violations": [],
+   "retrieved_tokens": 0,
+   "ttft": {
+    "n": 20,
+    "median_s": 3.17947379196994,
+    "mean_s": 3.0656330494675785,
+    "min_s": 1.57727114809677,
+    "max_s": 4.327455911785364
+   },
+   "max_overlap": 3
+  },
+  "grwm": {
+   "run": "lmcache-c4",
+   "schedule": "grp",
+   "expected": "hit",
+   "counts": {
+    "hit": 20,
+    "miss": 0,
+    "unattributed": 0
+   },
+   "violations": [],
+   "retrieved_tokens": 81920,
+   "ttft": {
+    "n": 20,
+    "median_s": 0.2918176904786378,
+    "mean_s": 0.29704299350269137,
+    "min_s": 0.2827602569013834,
+    "max_s": 0.31847658194601536
+   },
+   "max_overlap": 3
+  },
+  "gwrm": {
+   "run": "lmcache-c4",
+   "schedule": "grp",
+   "expected": "hit",
+   "counts": {
+    "hit": 20,
+    "miss": 0,
+    "unattributed": 0
+   },
+   "violations": [],
+   "retrieved_tokens": 81920,
+   "ttft": {
+    "n": 20,
+    "median_s": 0.266118002589792,
+    "mean_s": 0.2810780597385019,
+    "min_s": 0.26476265117526054,
+    "max_s": 0.3225466161966324
+   },
+   "max_overlap": 3
+  },
+  "lmcache-c1/swup": {
+   "run": "lmcache-c1",
+   "schedule": "seq",
+   "expected": "miss",
+   "counts": {
+    "hit": 0,
+    "miss": 1,
+    "unattributed": 0
+   },
+   "violations": [],
+   "retrieved_tokens": 0,
+   "ttft": {
+    "n": 1,
+    "median_s": 4.345758078619838,
+    "mean_s": 4.345758078619838,
+    "min_s": 4.345758078619838,
+    "max_s": 4.345758078619838
+   },
+   "max_overlap": 0
+  },
+  "lmcache-c4/gwup": {
+   "run": "lmcache-c4",
+   "schedule": "seq",
+   "expected": "miss",
+   "counts": {
+    "hit": 0,
+    "miss": 1,
+    "unattributed": 0
+   },
+   "violations": [],
+   "retrieved_tokens": 0,
+   "ttft": {
+    "n": 1,
+    "median_s": 4.326618352904916,
+    "mean_s": 4.326618352904916,
+    "min_s": 4.326618352904916,
+    "max_s": 4.326618352904916
+   },
+   "max_overlap": 0
+  },
+  "off-c1/swup": {
+   "run": "off-c1",
+   "schedule": "seq",
+   "expected": "no LMCache",
+   "counts": {
+    "cache_off": 1
+   },
+   "violations": [],
+   "retrieved_tokens": 0,
+   "ttft": {
+    "n": 1,
+    "median_s": 5.322613398078829,
+    "mean_s": 5.322613398078829,
+    "min_s": 5.322613398078829,
+    "max_s": 5.322613398078829
+   },
+   "max_overlap": 0
+  },
+  "off-c4/gwup": {
+   "run": "off-c4",
+   "schedule": "seq",
+   "expected": "no LMCache",
+   "counts": {
+    "cache_off": 1
+   },
+   "violations": [],
+   "retrieved_tokens": 0,
+   "ttft": {
+    "n": 1,
+    "median_s": 4.451090082060546,
+    "mean_s": 4.451090082060546,
+    "min_s": 4.451090082060546,
+    "max_s": 4.451090082060546
+   },
+   "max_overlap": 0
+  },
+  "scld": {
+   "run": "lmcache-c1",
+   "schedule": "seq",
+   "expected": "miss",
+   "counts": {
+    "hit": 0,
+    "miss": 20,
+    "unattributed": 0
+   },
+   "violations": [],
+   "retrieved_tokens": 0,
+   "ttft": {
+    "n": 20,
+    "median_s": 1.2244154347572476,
+    "mean_s": 1.2164995626080781,
+    "min_s": 1.1911327810958028,
+    "max_s": 1.2291549248620868
+   },
+   "max_overlap": 0
+  },
+  "sevc": {
+   "run": "lmcache-c1",
+   "schedule": "seq",
+   "expected": "miss",
+   "counts": {
+    "hit": 0,
+    "miss": 20,
+    "unattributed": 0
+   },
+   "violations": [],
+   "retrieved_tokens": 0,
+   "ttft": {
+    "n": 20,
+    "median_s": 1.2262169639579952,
+    "mean_s": 1.22112622957211,
+    "min_s": 1.2012706608511508,
+    "max_s": 1.2308528181165457
+   },
+   "max_overlap": 0
+  },
+  "sfil": {
+   "run": "lmcache-c1",
+   "schedule": "seq",
+   "expected": "miss",
+   "counts": {
+    "hit": 0,
+    "miss": 36,
+    "unattributed": 0
+   },
+   "violations": [],
+   "retrieved_tokens": 0,
+   "ttft": {
+    "n": 36,
+    "median_s": 1.2234348540659994,
+    "mean_s": 1.2184344719733216,
+    "min_s": 1.197709587868303,
+    "max_s": 1.230193360708654
+   },
+   "max_overlap": 0
+  },
+  "sofa": {
+   "run": "off-c1",
+   "schedule": "seq",
+   "expected": "no LMCache",
+   "counts": {
+    "cache_off": 20
+   },
+   "violations": [],
+   "retrieved_tokens": 0,
+   "ttft": {
+    "n": 20,
+    "median_s": 1.1065266211517155,
+    "mean_s": 1.1058302691206336,
+    "min_s": 1.099176765885204,
+    "max_s": 1.1111552468501031
+   },
+   "max_overlap": 0
+  },
+  "sofb": {
+   "run": "off-c1",
+   "schedule": "seq",
+   "expected": "no LMCache",
+   "counts": {
+    "cache_off": 20
+   },
+   "violations": [],
+   "retrieved_tokens": 0,
+   "ttft": {
+    "n": 20,
+    "median_s": 1.107447287067771,
+    "mean_s": 1.1073283393401652,
+    "min_s": 1.1055011982098222,
+    "max_s": 1.108541615307331
+   },
+   "max_overlap": 0
+  },
+  "srwm": {
+   "run": "lmcache-c1",
+   "schedule": "seq",
+   "expected": "hit",
+   "counts": {
+    "hit": 20,
+    "miss": 0,
+    "unattributed": 0
+   },
+   "violations": [],
+   "retrieved_tokens": 81920,
+   "ttft": {
+    "n": 20,
+    "median_s": 0.1124201943166554,
+    "mean_s": 0.11260013470891864,
+    "min_s": 0.11160824494436383,
+    "max_s": 0.11416732287034392
+   },
+   "max_overlap": 0
+  },
+  "swrm": {
+   "run": "lmcache-c1",
+   "schedule": "seq",
+   "expected": "hit",
+   "counts": {
+    "hit": 20,
+    "miss": 0,
+    "unattributed": 0
+   },
+   "violations": [],
+   "retrieved_tokens": 81920,
+   "ttft": {
+    "n": 20,
+    "median_s": 0.11418506153859198,
+    "mean_s": 0.11478339794557542,
+    "min_s": 0.11339635588228703,
+    "max_s": 0.12630977993831038
+   },
+   "max_overlap": 0
+  },
+  "tcld": {
+   "run": "lmcache-c4",
+   "schedule": "stg",
+   "expected": "miss",
+   "counts": {
+    "hit": 0,
+    "miss": 20,
+    "unattributed": 0
+   },
+   "violations": [],
+   "retrieved_tokens": 0,
+   "ttft": {
+    "n": 20,
+    "median_s": 6.232537278207019,
+    "mean_s": 6.221374915842898,
+    "min_s": 1.1964768287725747,
+    "max_s": 11.238538364879787
+   },
+   "max_overlap": 13
+  },
+  "tevc": {
+   "run": "lmcache-c4",
+   "schedule": "stg",
+   "expected": "miss",
+   "counts": {
+    "hit": 0,
+    "miss": 20,
+    "unattributed": 0
+   },
+   "violations": [],
+   "retrieved_tokens": 0,
+   "ttft": {
+    "n": 20,
+    "median_s": 6.2929388815537095,
+    "mean_s": 6.259044218342751,
+    "min_s": 1.2090196339413524,
+    "max_s": 11.288317440077662
+   },
+   "max_overlap": 13
+  },
+  "tfil": {
+   "run": "lmcache-c4",
+   "schedule": "seq",
+   "expected": "miss",
+   "counts": {
+    "hit": 0,
+    "miss": 72,
+    "unattributed": 0
+   },
+   "violations": [],
+   "retrieved_tokens": 0,
+   "ttft": {
+    "n": 72,
+    "median_s": 1.2230987080838531,
+    "mean_s": 1.217892286400052,
+    "min_s": 1.195741759147495,
+    "max_s": 1.2261624429374933
+   },
+   "max_overlap": 0
+  },
+  "tofa": {
+   "run": "off-c4",
+   "schedule": "stg",
+   "expected": "no LMCache",
+   "counts": {
+    "cache_off": 20
+   },
+   "violations": [],
+   "retrieved_tokens": 0,
+   "ttft": {
+    "n": 20,
+    "median_s": 5.297251306474209,
+    "mean_s": 5.2687918730312955,
+    "min_s": 1.110708124935627,
+    "max_s": 9.458882009144872
+   },
+   "max_overlap": 13
+  },
+  "tofb": {
+   "run": "off-c4",
+   "schedule": "stg",
+   "expected": "no LMCache",
+   "counts": {
+    "cache_off": 20
+   },
+   "violations": [],
+   "retrieved_tokens": 0,
+   "ttft": {
+    "n": 20,
+    "median_s": 5.2800921755842865,
+    "mean_s": 5.252119624335319,
+    "min_s": 1.1081210430711508,
+    "max_s": 9.432327324990183
+   },
+   "max_overlap": 13
+  },
+  "trwm": {
+   "run": "lmcache-c4",
+   "schedule": "stg",
+   "expected": "hit",
+   "counts": {
+    "hit": 20,
+    "miss": 0,
+    "unattributed": 0
+   },
+   "violations": [],
+   "retrieved_tokens": 81920,
+   "ttft": {
+    "n": 20,
+    "median_s": 0.18196826241910458,
+    "mean_s": 0.1776935616740957,
+    "min_s": 0.11206707870587707,
+    "max_s": 0.20104155829176307
+   },
+   "max_overlap": 6
+  },
+  "twrm": {
+   "run": "lmcache-c4",
+   "schedule": "stg",
+   "expected": "hit",
+   "counts": {
+    "hit": 20,
+    "miss": 0,
+    "unattributed": 0
+   },
+   "violations": [],
+   "retrieved_tokens": 81920,
+   "ttft": {
+    "n": 20,
+    "median_s": 0.18029445759020746,
+    "mean_s": 0.17772123094182463,
+    "min_s": 0.11036887904629111,
+    "max_s": 0.20233732787892222
+   },
+   "max_overlap": 6
+  }
+ },
+ "comparisons": {
+  "seq_floor": {
+   "candidate": "sofb",
+   "reference": "sofa",
+   "meaning": "cache off vs cache off, same schedule (execution variability)",
+   "prompts": 20,
+   "missing": [],
+   "horizons": {
+    "32": {
+     "exact": 20,
+     "total": 20,
+     "affected_prompts": [],
+     "first_positions": [],
+     "divergent": []
+    },
+    "128": {
+     "exact": 20,
+     "total": 20,
+     "affected_prompts": [],
+     "first_positions": [],
+     "divergent": []
+    }
+   }
+  },
+  "seq_cold_vs_off": {
+   "candidate": "scld",
+   "reference": "sofa",
+   "meaning": "LMCache cold (computes + stores) vs cache off",
+   "prompts": 20,
+   "missing": [],
+   "horizons": {
+    "32": {
+     "exact": 20,
+     "total": 20,
+     "affected_prompts": [],
+     "first_positions": [],
+     "divergent": []
+    },
+    "128": {
+     "exact": 20,
+     "total": 20,
+     "affected_prompts": [],
+     "first_positions": [],
+     "divergent": []
+    }
+   }
+  },
+  "seq_warm_vs_off": {
+   "candidate": "swrm",
+   "reference": "sofa",
+   "meaning": "LMCache warm (prefix from CPU tier) vs cache off  [PRIMARY]",
+   "prompts": 20,
+   "missing": [],
+   "horizons": {
+    "32": {
+     "exact": 20,
+     "total": 20,
+     "affected_prompts": [],
+     "first_positions": [],
+     "divergent": []
+    },
+    "128": {
+     "exact": 20,
+     "total": 20,
+     "affected_prompts": [],
+     "first_positions": [],
+     "divergent": []
+    }
+   }
+  },
+  "seq_warm_vs_cold": {
+   "candidate": "swrm",
+   "reference": "scld",
+   "meaning": "warm vs cold, same engine",
+   "prompts": 20,
+   "missing": [],
+   "horizons": {
+    "32": {
+     "exact": 20,
+     "total": 20,
+     "affected_prompts": [],
+     "first_positions": [],
+     "divergent": []
+    },
+    "128": {
+     "exact": 20,
+     "total": 20,
+     "affected_prompts": [],
+     "first_positions": [],
+     "divergent": []
+    }
+   }
+  },
+  "seq_evicted_vs_off": {
+   "candidate": "sevc",
+   "reference": "sofa",
+   "meaning": "after eviction (recompute + refill) vs cache off",
+   "prompts": 20,
+   "missing": [],
+   "horizons": {
+    "32": {
+     "exact": 20,
+     "total": 20,
+     "affected_prompts": [],
+     "first_positions": [],
+     "divergent": []
+    },
+    "128": {
+     "exact": 20,
+     "total": 20,
+     "affected_prompts": [],
+     "first_positions": [],
+     "divergent": []
+    }
+   }
+  },
+  "seq_rewarm_vs_off": {
+   "candidate": "srwm",
+   "reference": "sofa",
+   "meaning": "warm after refill vs cache off",
+   "prompts": 20,
+   "missing": [],
+   "horizons": {
+    "32": {
+     "exact": 20,
+     "total": 20,
+     "affected_prompts": [],
+     "first_positions": [],
+     "divergent": []
+    },
+    "128": {
+     "exact": 20,
+     "total": 20,
+     "affected_prompts": [],
+     "first_positions": [],
+     "divergent": []
+    }
+   }
+  },
+  "grp_floor": {
+   "candidate": "gofb",
+   "reference": "gofa",
+   "meaning": "cache off vs cache off, same schedule (execution variability)",
+   "prompts": 20,
+   "missing": [],
+   "horizons": {
+    "32": {
+     "exact": 20,
+     "total": 20,
+     "affected_prompts": [],
+     "first_positions": [],
+     "divergent": []
+    },
+    "128": {
+     "exact": 20,
+     "total": 20,
+     "affected_prompts": [],
+     "first_positions": [],
+     "divergent": []
+    }
+   }
+  },
+  "grp_cold_vs_off": {
+   "candidate": "gcld",
+   "reference": "gofa",
+   "meaning": "LMCache cold (computes + stores) vs cache off",
+   "prompts": 20,
+   "missing": [],
+   "horizons": {
+    "32": {
+     "exact": 20,
+     "total": 20,
+     "affected_prompts": [],
+     "first_positions": [],
+     "divergent": []
+    },
+    "128": {
+     "exact": 20,
+     "total": 20,
+     "affected_prompts": [],
+     "first_positions": [],
+     "divergent": []
+    }
+   }
+  },
+  "grp_warm_vs_off": {
+   "candidate": "gwrm",
+   "reference": "gofa",
+   "meaning": "LMCache warm (prefix from CPU tier) vs cache off  [PRIMARY]",
+   "prompts": 20,
+   "missing": [],
+   "horizons": {
+    "32": {
+     "exact": 14,
+     "total": 20,
+     "affected_prompts": [
+      0,
+      2,
+      3,
+      4,
+      10,
+      13
+     ],
+     "first_positions": [
+      20,
+      25,
+      26,
+      5,
+      6,
+      1
+     ],
+     "divergent": [
+      {
+       "prompt_index": 0,
+       "first_divergence": 20,
+       "ref_token": 1376,
+       "cand_token": 6168,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        1,
+        2,
+        3
+       ],
+       "ref_overlapping": [
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "prompt_index": 2,
+       "first_divergence": 25,
+       "ref_token": 44261,
+       "cand_token": 73244,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        0,
+        1,
+        3
+       ],
+       "ref_overlapping": [
+        0,
+        1,
+        3
+       ]
+      },
+      {
+       "prompt_index": 3,
+       "first_divergence": 26,
+       "ref_token": 11,
+       "cand_token": 330,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        0,
+        1,
+        2
+       ],
+       "ref_overlapping": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "prompt_index": 4,
+       "first_divergence": 5,
+       "ref_token": 264,
+       "cand_token": 10350,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        5,
+        6,
+        7
+       ],
+       "ref_overlapping": [
+        5,
+        6,
+        7
+       ]
+      },
+      {
+       "prompt_index": 10,
+       "first_divergence": 6,
+       "ref_token": 13,
+       "cand_token": 11,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        8,
+        9,
+        11
+       ],
+       "ref_overlapping": [
+        8,
+        9,
+        11
+       ]
+      },
+      {
+       "prompt_index": 13,
+       "first_divergence": 1,
+       "ref_token": 525,
+       "cand_token": 374,
+       "ref_top2_margin": 0.25,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        12,
+        14,
+        15
+       ],
+       "ref_overlapping": [
+        12,
+        14,
+        15
+       ]
+      }
+     ]
+    },
+    "128": {
+     "exact": 8,
+     "total": 20,
+     "affected_prompts": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      8,
+      9,
+      10,
+      12,
+      13,
+      17,
+      18
+     ],
+     "first_positions": [
+      20,
+      127,
+      25,
+      26,
+      5,
+      76,
+      98,
+      6,
+      109,
+      1,
+      33,
+      32
+     ],
+     "divergent": [
+      {
+       "prompt_index": 0,
+       "first_divergence": 20,
+       "ref_token": 1376,
+       "cand_token": 6168,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        1,
+        2,
+        3
+       ],
+       "ref_overlapping": [
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "prompt_index": 1,
+       "first_divergence": 127,
+       "ref_token": 15277,
+       "cand_token": 1096,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        0,
+        2,
+        3
+       ],
+       "ref_overlapping": [
+        0,
+        2,
+        3
+       ]
+      },
+      {
+       "prompt_index": 2,
+       "first_divergence": 25,
+       "ref_token": 44261,
+       "cand_token": 73244,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        0,
+        1,
+        3
+       ],
+       "ref_overlapping": [
+        0,
+        1,
+        3
+       ]
+      },
+      {
+       "prompt_index": 3,
+       "first_divergence": 26,
+       "ref_token": 11,
+       "cand_token": 330,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        0,
+        1,
+        2
+       ],
+       "ref_overlapping": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "prompt_index": 4,
+       "first_divergence": 5,
+       "ref_token": 264,
+       "cand_token": 10350,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        5,
+        6,
+        7
+       ],
+       "ref_overlapping": [
+        5,
+        6,
+        7
+       ]
+      },
+      {
+       "prompt_index": 8,
+       "first_divergence": 76,
+       "ref_token": 8500,
+       "cand_token": 1917,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        9,
+        10,
+        11
+       ],
+       "ref_overlapping": [
+        9,
+        10,
+        11
+       ]
+      },
+      {
+       "prompt_index": 9,
+       "first_divergence": 98,
+       "ref_token": 264,
+       "cand_token": 279,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        8,
+        10,
+        11
+       ],
+       "ref_overlapping": [
+        8,
+        10,
+        11
+       ]
+      },
+      {
+       "prompt_index": 10,
+       "first_divergence": 6,
+       "ref_token": 13,
+       "cand_token": 11,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        8,
+        9,
+        11
+       ],
+       "ref_overlapping": [
+        8,
+        9,
+        11
+       ]
+      },
+      {
+       "prompt_index": 12,
+       "first_divergence": 109,
+       "ref_token": 17849,
+       "cand_token": 6036,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        13,
+        14,
+        15
+       ],
+       "ref_overlapping": [
+        13,
+        14,
+        15
+       ]
+      },
+      {
+       "prompt_index": 13,
+       "first_divergence": 1,
+       "ref_token": 525,
+       "cand_token": 374,
+       "ref_top2_margin": 0.25,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        12,
+        14,
+        15
+       ],
+       "ref_overlapping": [
+        12,
+        14,
+        15
+       ]
+      },
+      {
+       "prompt_index": 17,
+       "first_divergence": 33,
+       "ref_token": 5665,
+       "cand_token": 279,
+       "ref_top2_margin": 0.25,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        16,
+        18,
+        19
+       ],
+       "ref_overlapping": [
+        16,
+        18,
+        19
+       ]
+      },
+      {
+       "prompt_index": 18,
+       "first_divergence": 32,
+       "ref_token": 264,
+       "cand_token": 279,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        16,
+        17,
+        19
+       ],
+       "ref_overlapping": [
+        16,
+        17,
+        19
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "grp_warm_vs_cold": {
+   "candidate": "gwrm",
+   "reference": "gcld",
+   "meaning": "warm vs cold, same engine",
+   "prompts": 20,
+   "missing": [],
+   "horizons": {
+    "32": {
+     "exact": 14,
+     "total": 20,
+     "affected_prompts": [
+      0,
+      2,
+      3,
+      4,
+      10,
+      13
+     ],
+     "first_positions": [
+      20,
+      25,
+      26,
+      5,
+      6,
+      1
+     ],
+     "divergent": [
+      {
+       "prompt_index": 0,
+       "first_divergence": 20,
+       "ref_token": 1376,
+       "cand_token": 6168,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        1,
+        2,
+        3
+       ],
+       "ref_overlapping": [
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "prompt_index": 2,
+       "first_divergence": 25,
+       "ref_token": 44261,
+       "cand_token": 73244,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        0,
+        1,
+        3
+       ],
+       "ref_overlapping": [
+        0,
+        1,
+        3
+       ]
+      },
+      {
+       "prompt_index": 3,
+       "first_divergence": 26,
+       "ref_token": 11,
+       "cand_token": 330,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        0,
+        1,
+        2
+       ],
+       "ref_overlapping": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "prompt_index": 4,
+       "first_divergence": 5,
+       "ref_token": 264,
+       "cand_token": 10350,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        5,
+        6,
+        7
+       ],
+       "ref_overlapping": [
+        5,
+        6,
+        7
+       ]
+      },
+      {
+       "prompt_index": 10,
+       "first_divergence": 6,
+       "ref_token": 13,
+       "cand_token": 11,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        8,
+        9,
+        11
+       ],
+       "ref_overlapping": [
+        8,
+        9,
+        11
+       ]
+      },
+      {
+       "prompt_index": 13,
+       "first_divergence": 1,
+       "ref_token": 525,
+       "cand_token": 374,
+       "ref_top2_margin": 0.25,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        12,
+        14,
+        15
+       ],
+       "ref_overlapping": [
+        12,
+        14,
+        15
+       ]
+      }
+     ]
+    },
+    "128": {
+     "exact": 8,
+     "total": 20,
+     "affected_prompts": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      8,
+      9,
+      10,
+      12,
+      13,
+      17,
+      18
+     ],
+     "first_positions": [
+      20,
+      127,
+      25,
+      26,
+      5,
+      76,
+      98,
+      6,
+      109,
+      1,
+      33,
+      32
+     ],
+     "divergent": [
+      {
+       "prompt_index": 0,
+       "first_divergence": 20,
+       "ref_token": 1376,
+       "cand_token": 6168,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        1,
+        2,
+        3
+       ],
+       "ref_overlapping": [
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "prompt_index": 1,
+       "first_divergence": 127,
+       "ref_token": 15277,
+       "cand_token": 1096,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        0,
+        2,
+        3
+       ],
+       "ref_overlapping": [
+        0,
+        2,
+        3
+       ]
+      },
+      {
+       "prompt_index": 2,
+       "first_divergence": 25,
+       "ref_token": 44261,
+       "cand_token": 73244,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        0,
+        1,
+        3
+       ],
+       "ref_overlapping": [
+        0,
+        1,
+        3
+       ]
+      },
+      {
+       "prompt_index": 3,
+       "first_divergence": 26,
+       "ref_token": 11,
+       "cand_token": 330,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        0,
+        1,
+        2
+       ],
+       "ref_overlapping": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "prompt_index": 4,
+       "first_divergence": 5,
+       "ref_token": 264,
+       "cand_token": 10350,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        5,
+        6,
+        7
+       ],
+       "ref_overlapping": [
+        5,
+        6,
+        7
+       ]
+      },
+      {
+       "prompt_index": 8,
+       "first_divergence": 76,
+       "ref_token": 8500,
+       "cand_token": 1917,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        9,
+        10,
+        11
+       ],
+       "ref_overlapping": [
+        9,
+        10,
+        11
+       ]
+      },
+      {
+       "prompt_index": 9,
+       "first_divergence": 98,
+       "ref_token": 264,
+       "cand_token": 279,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        8,
+        10,
+        11
+       ],
+       "ref_overlapping": [
+        8,
+        10,
+        11
+       ]
+      },
+      {
+       "prompt_index": 10,
+       "first_divergence": 6,
+       "ref_token": 13,
+       "cand_token": 11,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        8,
+        9,
+        11
+       ],
+       "ref_overlapping": [
+        8,
+        9,
+        11
+       ]
+      },
+      {
+       "prompt_index": 12,
+       "first_divergence": 109,
+       "ref_token": 17849,
+       "cand_token": 6036,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        13,
+        14,
+        15
+       ],
+       "ref_overlapping": [
+        13,
+        14,
+        15
+       ]
+      },
+      {
+       "prompt_index": 13,
+       "first_divergence": 1,
+       "ref_token": 525,
+       "cand_token": 374,
+       "ref_top2_margin": 0.25,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        12,
+        14,
+        15
+       ],
+       "ref_overlapping": [
+        12,
+        14,
+        15
+       ]
+      },
+      {
+       "prompt_index": 17,
+       "first_divergence": 33,
+       "ref_token": 5665,
+       "cand_token": 279,
+       "ref_top2_margin": 0.25,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        16,
+        18,
+        19
+       ],
+       "ref_overlapping": [
+        16,
+        18,
+        19
+       ]
+      },
+      {
+       "prompt_index": 18,
+       "first_divergence": 32,
+       "ref_token": 264,
+       "cand_token": 279,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        16,
+        17,
+        19
+       ],
+       "ref_overlapping": [
+        16,
+        17,
+        19
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "grp_evicted_vs_off": {
+   "candidate": "gevc",
+   "reference": "gofa",
+   "meaning": "after eviction (recompute + refill) vs cache off",
+   "prompts": 20,
+   "missing": [],
+   "horizons": {
+    "32": {
+     "exact": 20,
+     "total": 20,
+     "affected_prompts": [],
+     "first_positions": [],
+     "divergent": []
+    },
+    "128": {
+     "exact": 20,
+     "total": 20,
+     "affected_prompts": [],
+     "first_positions": [],
+     "divergent": []
+    }
+   }
+  },
+  "grp_rewarm_vs_off": {
+   "candidate": "grwm",
+   "reference": "gofa",
+   "meaning": "warm after refill vs cache off",
+   "prompts": 20,
+   "missing": [],
+   "horizons": {
+    "32": {
+     "exact": 15,
+     "total": 20,
+     "affected_prompts": [
+      0,
+      2,
+      3,
+      10,
+      13
+     ],
+     "first_positions": [
+      20,
+      25,
+      26,
+      6,
+      1
+     ],
+     "divergent": [
+      {
+       "prompt_index": 0,
+       "first_divergence": 20,
+       "ref_token": 1376,
+       "cand_token": 6168,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        1,
+        2,
+        3
+       ],
+       "ref_overlapping": [
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "prompt_index": 2,
+       "first_divergence": 25,
+       "ref_token": 44261,
+       "cand_token": 73244,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        0,
+        1,
+        3
+       ],
+       "ref_overlapping": [
+        0,
+        1,
+        3
+       ]
+      },
+      {
+       "prompt_index": 3,
+       "first_divergence": 26,
+       "ref_token": 11,
+       "cand_token": 330,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        0,
+        1,
+        2
+       ],
+       "ref_overlapping": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "prompt_index": 10,
+       "first_divergence": 6,
+       "ref_token": 13,
+       "cand_token": 11,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        8,
+        9,
+        11
+       ],
+       "ref_overlapping": [
+        8,
+        9,
+        11
+       ]
+      },
+      {
+       "prompt_index": 13,
+       "first_divergence": 1,
+       "ref_token": 525,
+       "cand_token": 374,
+       "ref_top2_margin": 0.25,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        12,
+        14,
+        15
+       ],
+       "ref_overlapping": [
+        12,
+        14,
+        15
+       ]
+      }
+     ]
+    },
+    "128": {
+     "exact": 6,
+     "total": 20,
+     "affected_prompts": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      19
+     ],
+     "first_positions": [
+      20,
+      127,
+      25,
+      26,
+      96,
+      76,
+      98,
+      6,
+      44,
+      70,
+      1,
+      87,
+      32,
+      45
+     ],
+     "divergent": [
+      {
+       "prompt_index": 0,
+       "first_divergence": 20,
+       "ref_token": 1376,
+       "cand_token": 6168,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        1,
+        2,
+        3
+       ],
+       "ref_overlapping": [
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "prompt_index": 1,
+       "first_divergence": 127,
+       "ref_token": 15277,
+       "cand_token": 1096,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        0,
+        2,
+        3
+       ],
+       "ref_overlapping": [
+        0,
+        2,
+        3
+       ]
+      },
+      {
+       "prompt_index": 2,
+       "first_divergence": 25,
+       "ref_token": 44261,
+       "cand_token": 73244,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        0,
+        1,
+        3
+       ],
+       "ref_overlapping": [
+        0,
+        1,
+        3
+       ]
+      },
+      {
+       "prompt_index": 3,
+       "first_divergence": 26,
+       "ref_token": 11,
+       "cand_token": 330,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        0,
+        1,
+        2
+       ],
+       "ref_overlapping": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "prompt_index": 5,
+       "first_divergence": 96,
+       "ref_token": 62079,
+       "cand_token": 3410,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        4,
+        6,
+        7
+       ],
+       "ref_overlapping": [
+        4,
+        6,
+        7
+       ]
+      },
+      {
+       "prompt_index": 8,
+       "first_divergence": 76,
+       "ref_token": 8500,
+       "cand_token": 1917,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        9,
+        10,
+        11
+       ],
+       "ref_overlapping": [
+        9,
+        10,
+        11
+       ]
+      },
+      {
+       "prompt_index": 9,
+       "first_divergence": 98,
+       "ref_token": 264,
+       "cand_token": 279,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        8,
+        10,
+        11
+       ],
+       "ref_overlapping": [
+        8,
+        10,
+        11
+       ]
+      },
+      {
+       "prompt_index": 10,
+       "first_divergence": 6,
+       "ref_token": 13,
+       "cand_token": 11,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        8,
+        9,
+        11
+       ],
+       "ref_overlapping": [
+        8,
+        9,
+        11
+       ]
+      },
+      {
+       "prompt_index": 11,
+       "first_divergence": 44,
+       "ref_token": 4780,
+       "cand_token": 2997,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        8,
+        9,
+        10
+       ],
+       "ref_overlapping": [
+        8,
+        9,
+        10
+       ]
+      },
+      {
+       "prompt_index": 12,
+       "first_divergence": 70,
+       "ref_token": 8876,
+       "cand_token": 9257,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        13,
+        14,
+        15
+       ],
+       "ref_overlapping": [
+        13,
+        14,
+        15
+       ]
+      },
+      {
+       "prompt_index": 13,
+       "first_divergence": 1,
+       "ref_token": 525,
+       "cand_token": 374,
+       "ref_top2_margin": 0.25,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        12,
+        14,
+        15
+       ],
+       "ref_overlapping": [
+        12,
+        14,
+        15
+       ]
+      },
+      {
+       "prompt_index": 14,
+       "first_divergence": 87,
+       "ref_token": 362,
+       "cand_token": 4221,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        12,
+        13,
+        15
+       ],
+       "ref_overlapping": [
+        12,
+        13,
+        15
+       ]
+      },
+      {
+       "prompt_index": 18,
+       "first_divergence": 32,
+       "ref_token": 264,
+       "cand_token": 279,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        16,
+        17,
+        19
+       ],
+       "ref_overlapping": [
+        16,
+        17,
+        19
+       ]
+      },
+      {
+       "prompt_index": 19,
+       "first_divergence": 45,
+       "ref_token": 1128,
+       "cand_token": 3170,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.25,
+       "cand_overlapping": [
+        16,
+        17,
+        18
+       ],
+       "ref_overlapping": [
+        16,
+        17,
+        18
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "stg_floor": {
+   "candidate": "tofb",
+   "reference": "tofa",
+   "meaning": "cache off vs cache off, same schedule (execution variability)",
+   "prompts": 20,
+   "missing": [],
+   "horizons": {
+    "32": {
+     "exact": 20,
+     "total": 20,
+     "affected_prompts": [],
+     "first_positions": [],
+     "divergent": []
+    },
+    "128": {
+     "exact": 20,
+     "total": 20,
+     "affected_prompts": [],
+     "first_positions": [],
+     "divergent": []
+    }
+   }
+  },
+  "stg_cold_vs_off": {
+   "candidate": "tcld",
+   "reference": "tofa",
+   "meaning": "LMCache cold (computes + stores) vs cache off",
+   "prompts": 20,
+   "missing": [],
+   "horizons": {
+    "32": {
+     "exact": 17,
+     "total": 20,
+     "affected_prompts": [
+      2,
+      10,
+      12
+     ],
+     "first_positions": [
+      25,
+      25,
+      31
+     ],
+     "divergent": [
+      {
+       "prompt_index": 2,
+       "first_divergence": 25,
+       "ref_token": 73244,
+       "cand_token": 44261,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+       ],
+       "ref_overlapping": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      },
+      {
+       "prompt_index": 10,
+       "first_divergence": 25,
+       "ref_token": 11,
+       "cand_token": 13,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+       ],
+       "ref_overlapping": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+       ]
+      },
+      {
+       "prompt_index": 12,
+       "first_divergence": 31,
+       "ref_token": 572,
+       "cand_token": 5823,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.25,
+       "cand_overlapping": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+       ],
+       "ref_overlapping": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+       ]
+      }
+     ]
+    },
+    "128": {
+     "exact": 7,
+     "total": 20,
+     "affected_prompts": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      14,
+      18,
+      19
+     ],
+     "first_positions": [
+      36,
+      25,
+      109,
+      116,
+      125,
+      79,
+      76,
+      107,
+      25,
+      31,
+      87,
+      97,
+      92
+     ],
+     "divergent": [
+      {
+       "prompt_index": 1,
+       "first_divergence": 36,
+       "ref_token": 3867,
+       "cand_token": 11626,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+       ],
+       "ref_overlapping": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      },
+      {
+       "prompt_index": 2,
+       "first_divergence": 25,
+       "ref_token": 73244,
+       "cand_token": 44261,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+       ],
+       "ref_overlapping": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      },
+      {
+       "prompt_index": 3,
+       "first_divergence": 109,
+       "ref_token": 3410,
+       "cand_token": 62079,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "ref_overlapping": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      },
+      {
+       "prompt_index": 4,
+       "first_divergence": 116,
+       "ref_token": 22406,
+       "cand_token": 25028,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+       ],
+       "ref_overlapping": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9
+       ]
+      },
+      {
+       "prompt_index": 6,
+       "first_divergence": 125,
+       "ref_token": 323,
+       "cand_token": 11,
+       "ref_top2_margin": 0.25,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+       ],
+       "ref_overlapping": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+       ]
+      },
+      {
+       "prompt_index": 7,
+       "first_divergence": 79,
+       "ref_token": 5301,
+       "cand_token": 1260,
+       "ref_top2_margin": 0.25,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+       ],
+       "ref_overlapping": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+       ]
+      },
+      {
+       "prompt_index": 8,
+       "first_divergence": 76,
+       "ref_token": 1917,
+       "cand_token": 8500,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+       ],
+       "ref_overlapping": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+       ]
+      },
+      {
+       "prompt_index": 9,
+       "first_divergence": 107,
+       "ref_token": 5344,
+       "cand_token": 3363,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+       ],
+       "ref_overlapping": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+       ]
+      },
+      {
+       "prompt_index": 10,
+       "first_divergence": 25,
+       "ref_token": 11,
+       "cand_token": 13,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+       ],
+       "ref_overlapping": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+       ]
+      },
+      {
+       "prompt_index": 12,
+       "first_divergence": 31,
+       "ref_token": 572,
+       "cand_token": 5823,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.25,
+       "cand_overlapping": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+       ],
+       "ref_overlapping": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+       ]
+      },
+      {
+       "prompt_index": 14,
+       "first_divergence": 87,
+       "ref_token": 4221,
+       "cand_token": 362,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        18,
+        19
+       ],
+       "ref_overlapping": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        18,
+        19
+       ]
+      },
+      {
+       "prompt_index": 18,
+       "first_divergence": 97,
+       "ref_token": 4583,
+       "cand_token": 15817,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        19
+       ],
+       "ref_overlapping": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        19
+       ]
+      },
+      {
+       "prompt_index": 19,
+       "first_divergence": 92,
+       "ref_token": 374,
+       "cand_token": 1558,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ],
+       "ref_overlapping": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "stg_warm_vs_off": {
+   "candidate": "twrm",
+   "reference": "tofa",
+   "meaning": "LMCache warm (prefix from CPU tier) vs cache off  [PRIMARY]",
+   "prompts": 20,
+   "missing": [],
+   "horizons": {
+    "32": {
+     "exact": 16,
+     "total": 20,
+     "affected_prompts": [
+      2,
+      10,
+      11,
+      12
+     ],
+     "first_positions": [
+      25,
+      25,
+      18,
+      31
+     ],
+     "divergent": [
+      {
+       "prompt_index": 2,
+       "first_divergence": 25,
+       "ref_token": 73244,
+       "cand_token": 44261,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        0,
+        1,
+        3,
+        4,
+        5
+       ],
+       "ref_overlapping": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      },
+      {
+       "prompt_index": 10,
+       "first_divergence": 25,
+       "ref_token": 11,
+       "cand_token": 13,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        7,
+        8,
+        9,
+        11,
+        12,
+        13
+       ],
+       "ref_overlapping": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+       ]
+      },
+      {
+       "prompt_index": 11,
+       "first_divergence": 18,
+       "ref_token": 43265,
+       "cand_token": 3319,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        8,
+        9,
+        10,
+        12,
+        13,
+        14
+       ],
+       "ref_overlapping": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ]
+      },
+      {
+       "prompt_index": 12,
+       "first_divergence": 31,
+       "ref_token": 572,
+       "cand_token": 5823,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.25,
+       "cand_overlapping": [
+        9,
+        10,
+        11,
+        13,
+        14,
+        15
+       ],
+       "ref_overlapping": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+       ]
+      }
+     ]
+    },
+    "128": {
+     "exact": 7,
+     "total": 20,
+     "affected_prompts": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14,
+      18,
+      19
+     ],
+     "first_positions": [
+      25,
+      118,
+      116,
+      96,
+      125,
+      76,
+      98,
+      25,
+      18,
+      31,
+      114,
+      32,
+      45
+     ],
+     "divergent": [
+      {
+       "prompt_index": 2,
+       "first_divergence": 25,
+       "ref_token": 73244,
+       "cand_token": 44261,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        0,
+        1,
+        3,
+        4,
+        5
+       ],
+       "ref_overlapping": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      },
+      {
+       "prompt_index": 3,
+       "first_divergence": 118,
+       "ref_token": 429,
+       "cand_token": 25,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        1,
+        2,
+        4,
+        5,
+        6
+       ],
+       "ref_overlapping": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      },
+      {
+       "prompt_index": 4,
+       "first_divergence": 116,
+       "ref_token": 22406,
+       "cand_token": 25028,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+       ],
+       "ref_overlapping": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9
+       ]
+      },
+      {
+       "prompt_index": 5,
+       "first_divergence": 96,
+       "ref_token": 3410,
+       "cand_token": 62079,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        2,
+        3,
+        4,
+        6,
+        7,
+        8
+       ],
+       "ref_overlapping": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+       ]
+      },
+      {
+       "prompt_index": 6,
+       "first_divergence": 125,
+       "ref_token": 323,
+       "cand_token": 11,
+       "ref_top2_margin": 0.25,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        3,
+        4,
+        5,
+        7,
+        8,
+        9
+       ],
+       "ref_overlapping": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+       ]
+      },
+      {
+       "prompt_index": 8,
+       "first_divergence": 76,
+       "ref_token": 1917,
+       "cand_token": 8500,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        5,
+        6,
+        7,
+        9,
+        10,
+        11
+       ],
+       "ref_overlapping": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+       ]
+      },
+      {
+       "prompt_index": 9,
+       "first_divergence": 98,
+       "ref_token": 264,
+       "cand_token": 279,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        6,
+        7,
+        8,
+        10,
+        11,
+        12
+       ],
+       "ref_overlapping": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+       ]
+      },
+      {
+       "prompt_index": 10,
+       "first_divergence": 25,
+       "ref_token": 11,
+       "cand_token": 13,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        7,
+        8,
+        9,
+        11,
+        12,
+        13
+       ],
+       "ref_overlapping": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+       ]
+      },
+      {
+       "prompt_index": 11,
+       "first_divergence": 18,
+       "ref_token": 43265,
+       "cand_token": 3319,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        8,
+        9,
+        10,
+        12,
+        13,
+        14
+       ],
+       "ref_overlapping": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ]
+      },
+      {
+       "prompt_index": 12,
+       "first_divergence": 31,
+       "ref_token": 572,
+       "cand_token": 5823,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.25,
+       "cand_overlapping": [
+        9,
+        10,
+        11,
+        13,
+        14,
+        15
+       ],
+       "ref_overlapping": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+       ]
+      },
+      {
+       "prompt_index": 14,
+       "first_divergence": 114,
+       "ref_token": 4647,
+       "cand_token": 3405,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        11,
+        12,
+        13,
+        15,
+        16,
+        17
+       ],
+       "ref_overlapping": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        18,
+        19
+       ]
+      },
+      {
+       "prompt_index": 18,
+       "first_divergence": 32,
+       "ref_token": 279,
+       "cand_token": 264,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        15,
+        16,
+        17,
+        19
+       ],
+       "ref_overlapping": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        19
+       ]
+      },
+      {
+       "prompt_index": 19,
+       "first_divergence": 45,
+       "ref_token": 3170,
+       "cand_token": 1128,
+       "ref_top2_margin": 0.25,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        16,
+        17,
+        18
+       ],
+       "ref_overlapping": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "stg_warm_vs_cold": {
+   "candidate": "twrm",
+   "reference": "tcld",
+   "meaning": "warm vs cold, same engine",
+   "prompts": 20,
+   "missing": [],
+   "horizons": {
+    "32": {
+     "exact": 19,
+     "total": 20,
+     "affected_prompts": [
+      11
+     ],
+     "first_positions": [
+      18
+     ],
+     "divergent": [
+      {
+       "prompt_index": 11,
+       "first_divergence": 18,
+       "ref_token": 43265,
+       "cand_token": 3319,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        8,
+        9,
+        10,
+        12,
+        13,
+        14
+       ],
+       "ref_overlapping": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ]
+      }
+     ]
+    },
+    "128": {
+     "exact": 9,
+     "total": 20,
+     "affected_prompts": [
+      1,
+      2,
+      3,
+      5,
+      7,
+      9,
+      10,
+      11,
+      14,
+      18,
+      19
+     ],
+     "first_positions": [
+      36,
+      46,
+      109,
+      96,
+      79,
+      98,
+      53,
+      18,
+      87,
+      32,
+      45
+     ],
+     "divergent": [
+      {
+       "prompt_index": 1,
+       "first_divergence": 36,
+       "ref_token": 11626,
+       "cand_token": 3867,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        0,
+        2,
+        3,
+        4
+       ],
+       "ref_overlapping": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      },
+      {
+       "prompt_index": 2,
+       "first_divergence": 46,
+       "ref_token": 9760,
+       "cand_token": 24808,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        0,
+        1,
+        3,
+        4,
+        5
+       ],
+       "ref_overlapping": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      },
+      {
+       "prompt_index": 3,
+       "first_divergence": 109,
+       "ref_token": 62079,
+       "cand_token": 3410,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        1,
+        2,
+        4,
+        5,
+        6
+       ],
+       "ref_overlapping": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      },
+      {
+       "prompt_index": 5,
+       "first_divergence": 96,
+       "ref_token": 3410,
+       "cand_token": 62079,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        2,
+        3,
+        4,
+        6,
+        7,
+        8
+       ],
+       "ref_overlapping": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+       ]
+      },
+      {
+       "prompt_index": 7,
+       "first_divergence": 79,
+       "ref_token": 1260,
+       "cand_token": 5301,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.75,
+       "cand_overlapping": [
+        4,
+        5,
+        6,
+        8,
+        9,
+        10
+       ],
+       "ref_overlapping": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+       ]
+      },
+      {
+       "prompt_index": 9,
+       "first_divergence": 98,
+       "ref_token": 264,
+       "cand_token": 279,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        6,
+        7,
+        8,
+        10,
+        11,
+        12
+       ],
+       "ref_overlapping": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+       ]
+      },
+      {
+       "prompt_index": 10,
+       "first_divergence": 53,
+       "ref_token": 13,
+       "cand_token": 32000,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.25,
+       "cand_overlapping": [
+        7,
+        8,
+        9,
+        11,
+        12,
+        13
+       ],
+       "ref_overlapping": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+       ]
+      },
+      {
+       "prompt_index": 11,
+       "first_divergence": 18,
+       "ref_token": 43265,
+       "cand_token": 3319,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        8,
+        9,
+        10,
+        12,
+        13,
+        14
+       ],
+       "ref_overlapping": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ]
+      },
+      {
+       "prompt_index": 14,
+       "first_divergence": 87,
+       "ref_token": 362,
+       "cand_token": 4221,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        11,
+        12,
+        13,
+        15,
+        16,
+        17
+       ],
+       "ref_overlapping": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        18,
+        19
+       ]
+      },
+      {
+       "prompt_index": 18,
+       "first_divergence": 32,
+       "ref_token": 279,
+       "cand_token": 264,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        15,
+        16,
+        17,
+        19
+       ],
+       "ref_overlapping": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        19
+       ]
+      },
+      {
+       "prompt_index": 19,
+       "first_divergence": 45,
+       "ref_token": 3170,
+       "cand_token": 1128,
+       "ref_top2_margin": 0.25,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        16,
+        17,
+        18
+       ],
+       "ref_overlapping": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "stg_evicted_vs_off": {
+   "candidate": "tevc",
+   "reference": "tofa",
+   "meaning": "after eviction (recompute + refill) vs cache off",
+   "prompts": 20,
+   "missing": [],
+   "horizons": {
+    "32": {
+     "exact": 17,
+     "total": 20,
+     "affected_prompts": [
+      2,
+      10,
+      12
+     ],
+     "first_positions": [
+      25,
+      25,
+      31
+     ],
+     "divergent": [
+      {
+       "prompt_index": 2,
+       "first_divergence": 25,
+       "ref_token": 73244,
+       "cand_token": 44261,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+       ],
+       "ref_overlapping": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      },
+      {
+       "prompt_index": 10,
+       "first_divergence": 25,
+       "ref_token": 11,
+       "cand_token": 13,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+       ],
+       "ref_overlapping": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+       ]
+      },
+      {
+       "prompt_index": 12,
+       "first_divergence": 31,
+       "ref_token": 572,
+       "cand_token": 5823,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.25,
+       "cand_overlapping": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+       ],
+       "ref_overlapping": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+       ]
+      }
+     ]
+    },
+    "128": {
+     "exact": 7,
+     "total": 20,
+     "affected_prompts": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      14,
+      18,
+      19
+     ],
+     "first_positions": [
+      36,
+      25,
+      109,
+      116,
+      125,
+      79,
+      76,
+      107,
+      25,
+      31,
+      87,
+      97,
+      92
+     ],
+     "divergent": [
+      {
+       "prompt_index": 1,
+       "first_divergence": 36,
+       "ref_token": 3867,
+       "cand_token": 11626,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+       ],
+       "ref_overlapping": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+       ]
+      },
+      {
+       "prompt_index": 2,
+       "first_divergence": 25,
+       "ref_token": 73244,
+       "cand_token": 44261,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+       ],
+       "ref_overlapping": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      },
+      {
+       "prompt_index": 3,
+       "first_divergence": 109,
+       "ref_token": 3410,
+       "cand_token": 62079,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "ref_overlapping": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      },
+      {
+       "prompt_index": 4,
+       "first_divergence": 116,
+       "ref_token": 22406,
+       "cand_token": 25028,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+       ],
+       "ref_overlapping": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9
+       ]
+      },
+      {
+       "prompt_index": 6,
+       "first_divergence": 125,
+       "ref_token": 323,
+       "cand_token": 11,
+       "ref_top2_margin": 0.25,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+       ],
+       "ref_overlapping": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+       ]
+      },
+      {
+       "prompt_index": 7,
+       "first_divergence": 79,
+       "ref_token": 5301,
+       "cand_token": 1260,
+       "ref_top2_margin": 0.25,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+       ],
+       "ref_overlapping": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+       ]
+      },
+      {
+       "prompt_index": 8,
+       "first_divergence": 76,
+       "ref_token": 1917,
+       "cand_token": 8500,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+       ],
+       "ref_overlapping": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+       ]
+      },
+      {
+       "prompt_index": 9,
+       "first_divergence": 107,
+       "ref_token": 5344,
+       "cand_token": 3363,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+       ],
+       "ref_overlapping": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+       ]
+      },
+      {
+       "prompt_index": 10,
+       "first_divergence": 25,
+       "ref_token": 11,
+       "cand_token": 13,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+       ],
+       "ref_overlapping": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+       ]
+      },
+      {
+       "prompt_index": 12,
+       "first_divergence": 31,
+       "ref_token": 572,
+       "cand_token": 5823,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.25,
+       "cand_overlapping": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+       ],
+       "ref_overlapping": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+       ]
+      },
+      {
+       "prompt_index": 14,
+       "first_divergence": 87,
+       "ref_token": 4221,
+       "cand_token": 362,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        18,
+        19
+       ],
+       "ref_overlapping": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        18,
+        19
+       ]
+      },
+      {
+       "prompt_index": 18,
+       "first_divergence": 97,
+       "ref_token": 4583,
+       "cand_token": 15817,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        19
+       ],
+       "ref_overlapping": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        19
+       ]
+      },
+      {
+       "prompt_index": 19,
+       "first_divergence": 92,
+       "ref_token": 374,
+       "cand_token": 1558,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ],
+       "ref_overlapping": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "stg_rewarm_vs_off": {
+   "candidate": "trwm",
+   "reference": "tofa",
+   "meaning": "warm after refill vs cache off",
+   "prompts": 20,
+   "missing": [],
+   "horizons": {
+    "32": {
+     "exact": 16,
+     "total": 20,
+     "affected_prompts": [
+      2,
+      10,
+      12,
+      13
+     ],
+     "first_positions": [
+      25,
+      25,
+      31,
+      1
+     ],
+     "divergent": [
+      {
+       "prompt_index": 2,
+       "first_divergence": 25,
+       "ref_token": 73244,
+       "cand_token": 44261,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        0,
+        1,
+        3,
+        4,
+        5
+       ],
+       "ref_overlapping": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      },
+      {
+       "prompt_index": 10,
+       "first_divergence": 25,
+       "ref_token": 11,
+       "cand_token": 13,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        7,
+        8,
+        9,
+        11,
+        12,
+        13
+       ],
+       "ref_overlapping": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+       ]
+      },
+      {
+       "prompt_index": 12,
+       "first_divergence": 31,
+       "ref_token": 572,
+       "cand_token": 5823,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.25,
+       "cand_overlapping": [
+        9,
+        10,
+        11,
+        13,
+        14,
+        15
+       ],
+       "ref_overlapping": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+       ]
+      },
+      {
+       "prompt_index": 13,
+       "first_divergence": 1,
+       "ref_token": 525,
+       "cand_token": 374,
+       "ref_top2_margin": 0.25,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        10,
+        11,
+        12,
+        14,
+        15,
+        16
+       ],
+       "ref_overlapping": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+       ]
+      }
+     ]
+    },
+    "128": {
+     "exact": 6,
+     "total": 20,
+     "affected_prompts": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      18,
+      19
+     ],
+     "first_positions": [
+      25,
+      118,
+      116,
+      96,
+      125,
+      76,
+      103,
+      25,
+      72,
+      31,
+      1,
+      114,
+      32,
+      45
+     ],
+     "divergent": [
+      {
+       "prompt_index": 2,
+       "first_divergence": 25,
+       "ref_token": 73244,
+       "cand_token": 44261,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        0,
+        1,
+        3,
+        4,
+        5
+       ],
+       "ref_overlapping": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+       ]
+      },
+      {
+       "prompt_index": 3,
+       "first_divergence": 118,
+       "ref_token": 429,
+       "cand_token": 25,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        1,
+        2,
+        4,
+        5,
+        6
+       ],
+       "ref_overlapping": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      },
+      {
+       "prompt_index": 4,
+       "first_divergence": 116,
+       "ref_token": 22406,
+       "cand_token": 25028,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+       ],
+       "ref_overlapping": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9
+       ]
+      },
+      {
+       "prompt_index": 5,
+       "first_divergence": 96,
+       "ref_token": 3410,
+       "cand_token": 62079,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        2,
+        3,
+        4,
+        6,
+        7,
+        8
+       ],
+       "ref_overlapping": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+       ]
+      },
+      {
+       "prompt_index": 6,
+       "first_divergence": 125,
+       "ref_token": 323,
+       "cand_token": 11,
+       "ref_top2_margin": 0.25,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        3,
+        4,
+        5,
+        7,
+        8,
+        9
+       ],
+       "ref_overlapping": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+       ]
+      },
+      {
+       "prompt_index": 8,
+       "first_divergence": 76,
+       "ref_token": 1917,
+       "cand_token": 8500,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        5,
+        6,
+        7,
+        9,
+        10,
+        11
+       ],
+       "ref_overlapping": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+       ]
+      },
+      {
+       "prompt_index": 9,
+       "first_divergence": 103,
+       "ref_token": 74616,
+       "cand_token": 6513,
+       "ref_top2_margin": 0.25,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        6,
+        7,
+        8,
+        10,
+        11,
+        12
+       ],
+       "ref_overlapping": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+       ]
+      },
+      {
+       "prompt_index": 10,
+       "first_divergence": 25,
+       "ref_token": 11,
+       "cand_token": 13,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        7,
+        8,
+        9,
+        11,
+        12,
+        13
+       ],
+       "ref_overlapping": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+       ]
+      },
+      {
+       "prompt_index": 11,
+       "first_divergence": 72,
+       "ref_token": 806,
+       "cand_token": 3319,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        8,
+        9,
+        10,
+        12,
+        13,
+        14
+       ],
+       "ref_overlapping": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ]
+      },
+      {
+       "prompt_index": 12,
+       "first_divergence": 31,
+       "ref_token": 572,
+       "cand_token": 5823,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.25,
+       "cand_overlapping": [
+        9,
+        10,
+        11,
+        13,
+        14,
+        15
+       ],
+       "ref_overlapping": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+       ]
+      },
+      {
+       "prompt_index": 13,
+       "first_divergence": 1,
+       "ref_token": 525,
+       "cand_token": 374,
+       "ref_top2_margin": 0.25,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        10,
+        11,
+        12,
+        14,
+        15,
+        16
+       ],
+       "ref_overlapping": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+       ]
+      },
+      {
+       "prompt_index": 14,
+       "first_divergence": 114,
+       "ref_token": 4647,
+       "cand_token": 3405,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        11,
+        12,
+        13,
+        15,
+        16,
+        17
+       ],
+       "ref_overlapping": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        18,
+        19
+       ]
+      },
+      {
+       "prompt_index": 18,
+       "first_divergence": 32,
+       "ref_token": 279,
+       "cand_token": 264,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        15,
+        16,
+        17,
+        19
+       ],
+       "ref_overlapping": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        19
+       ]
+      },
+      {
+       "prompt_index": 19,
+       "first_divergence": 45,
+       "ref_token": 3170,
+       "cand_token": 1128,
+       "ref_top2_margin": 0.25,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        16,
+        17,
+        18
+       ],
+       "ref_overlapping": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "grp_vs_seq_off": {
+   "candidate": "gofa",
+   "reference": "sofa",
+   "meaning": "cache off: groups of 4 vs one at a time (batch-shape effect)",
+   "prompts": 20,
+   "missing": [],
+   "horizons": {
+    "32": {
+     "exact": 18,
+     "total": 20,
+     "affected_prompts": [
+      0,
+      4
+     ],
+     "first_positions": [
+      20,
+      5
+     ],
+     "divergent": [
+      {
+       "prompt_index": 0,
+       "first_divergence": 20,
+       "ref_token": 6168,
+       "cand_token": 1376,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        1,
+        2,
+        3
+       ],
+       "ref_overlapping": null
+      },
+      {
+       "prompt_index": 4,
+       "first_divergence": 5,
+       "ref_token": 10350,
+       "cand_token": 264,
+       "ref_top2_margin": 0.25,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        5,
+        6,
+        7
+       ],
+       "ref_overlapping": null
+      }
+     ]
+    },
+    "128": {
+     "exact": 10,
+     "total": 20,
+     "affected_prompts": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      11,
+      13,
+      14,
+      18
+     ],
+     "first_positions": [
+      20,
+      127,
+      46,
+      109,
+      5,
+      124,
+      117,
+      71,
+      87,
+      50
+     ],
+     "divergent": [
+      {
+       "prompt_index": 0,
+       "first_divergence": 20,
+       "ref_token": 6168,
+       "cand_token": 1376,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        1,
+        2,
+        3
+       ],
+       "ref_overlapping": null
+      },
+      {
+       "prompt_index": 1,
+       "first_divergence": 127,
+       "ref_token": 1096,
+       "cand_token": 15277,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        0,
+        2,
+        3
+       ],
+       "ref_overlapping": null
+      },
+      {
+       "prompt_index": 2,
+       "first_divergence": 46,
+       "ref_token": 9760,
+       "cand_token": 24808,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        0,
+        1,
+        3
+       ],
+       "ref_overlapping": null
+      },
+      {
+       "prompt_index": 3,
+       "first_divergence": 109,
+       "ref_token": 62079,
+       "cand_token": 3410,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        0,
+        1,
+        2
+       ],
+       "ref_overlapping": null
+      },
+      {
+       "prompt_index": 4,
+       "first_divergence": 5,
+       "ref_token": 10350,
+       "cand_token": 264,
+       "ref_top2_margin": 0.25,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        5,
+        6,
+        7
+       ],
+       "ref_overlapping": null
+      },
+      {
+       "prompt_index": 5,
+       "first_divergence": 124,
+       "ref_token": 5644,
+       "cand_token": 2989,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        4,
+        6,
+        7
+       ],
+       "ref_overlapping": null
+      },
+      {
+       "prompt_index": 11,
+       "first_divergence": 117,
+       "ref_token": 1052,
+       "cand_token": 1521,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        8,
+        9,
+        10
+       ],
+       "ref_overlapping": null
+      },
+      {
+       "prompt_index": 13,
+       "first_divergence": 71,
+       "ref_token": 374,
+       "cand_token": 4436,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        12,
+        14,
+        15
+       ],
+       "ref_overlapping": null
+      },
+      {
+       "prompt_index": 14,
+       "first_divergence": 87,
+       "ref_token": 4221,
+       "cand_token": 362,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        12,
+        13,
+        15
+       ],
+       "ref_overlapping": null
+      },
+      {
+       "prompt_index": 18,
+       "first_divergence": 50,
+       "ref_token": 8420,
+       "cand_token": 1249,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        16,
+        17,
+        19
+       ],
+       "ref_overlapping": null
+      }
+     ]
+    }
+   }
+  },
+  "stg_vs_seq_off": {
+   "candidate": "tofa",
+   "reference": "sofa",
+   "meaning": "cache off: staggered vs one at a time (batch-shape effect)",
+   "prompts": 20,
+   "missing": [],
+   "horizons": {
+    "32": {
+     "exact": 16,
+     "total": 20,
+     "affected_prompts": [
+      2,
+      4,
+      10,
+      12
+     ],
+     "first_positions": [
+      25,
+      5,
+      6,
+      31
+     ],
+     "divergent": [
+      {
+       "prompt_index": 2,
+       "first_divergence": 25,
+       "ref_token": 44261,
+       "cand_token": 73244,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+       ],
+       "ref_overlapping": null
+      },
+      {
+       "prompt_index": 4,
+       "first_divergence": 5,
+       "ref_token": 10350,
+       "cand_token": 264,
+       "ref_top2_margin": 0.25,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9
+       ],
+       "ref_overlapping": null
+      },
+      {
+       "prompt_index": 10,
+       "first_divergence": 6,
+       "ref_token": 13,
+       "cand_token": 11,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+       ],
+       "ref_overlapping": null
+      },
+      {
+       "prompt_index": 12,
+       "first_divergence": 31,
+       "ref_token": 5823,
+       "cand_token": 572,
+       "ref_top2_margin": 0.25,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+       ],
+       "ref_overlapping": null
+      }
+     ]
+    },
+    "128": {
+     "exact": 8,
+     "total": 20,
+     "affected_prompts": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      10,
+      12,
+      14,
+      18,
+      19
+     ],
+     "first_positions": [
+      36,
+      25,
+      109,
+      5,
+      96,
+      125,
+      76,
+      6,
+      31,
+      114,
+      32,
+      45
+     ],
+     "divergent": [
+      {
+       "prompt_index": 1,
+       "first_divergence": 36,
+       "ref_token": 11626,
+       "cand_token": 3867,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6
+       ],
+       "ref_overlapping": null
+      },
+      {
+       "prompt_index": 2,
+       "first_divergence": 25,
+       "ref_token": 44261,
+       "cand_token": 73244,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+       ],
+       "ref_overlapping": null
+      },
+      {
+       "prompt_index": 3,
+       "first_divergence": 109,
+       "ref_token": 62079,
+       "cand_token": 3410,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "ref_overlapping": null
+      },
+      {
+       "prompt_index": 4,
+       "first_divergence": 5,
+       "ref_token": 10350,
+       "cand_token": 264,
+       "ref_top2_margin": 0.25,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9
+       ],
+       "ref_overlapping": null
+      },
+      {
+       "prompt_index": 5,
+       "first_divergence": 96,
+       "ref_token": 62079,
+       "cand_token": 3410,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+       ],
+       "ref_overlapping": null
+      },
+      {
+       "prompt_index": 6,
+       "first_divergence": 125,
+       "ref_token": 11,
+       "cand_token": 323,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.25,
+       "cand_overlapping": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+       ],
+       "ref_overlapping": null
+      },
+      {
+       "prompt_index": 8,
+       "first_divergence": 76,
+       "ref_token": 8500,
+       "cand_token": 1917,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+       ],
+       "ref_overlapping": null
+      },
+      {
+       "prompt_index": 10,
+       "first_divergence": 6,
+       "ref_token": 13,
+       "cand_token": 11,
+       "ref_top2_margin": 0.125,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+       ],
+       "ref_overlapping": null
+      },
+      {
+       "prompt_index": 12,
+       "first_divergence": 31,
+       "ref_token": 5823,
+       "cand_token": 572,
+       "ref_top2_margin": 0.25,
+       "cand_top2_margin": 0.0,
+       "cand_overlapping": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+       ],
+       "ref_overlapping": null
+      },
+      {
+       "prompt_index": 14,
+       "first_divergence": 114,
+       "ref_token": 3405,
+       "cand_token": 4647,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        18,
+        19
+       ],
+       "ref_overlapping": null
+      },
+      {
+       "prompt_index": 18,
+       "first_divergence": 32,
+       "ref_token": 264,
+       "cand_token": 279,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.125,
+       "cand_overlapping": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        19
+       ],
+       "ref_overlapping": null
+      },
+      {
+       "prompt_index": 19,
+       "first_divergence": 45,
+       "ref_token": 1128,
+       "cand_token": 3170,
+       "ref_top2_margin": 0.0,
+       "cand_top2_margin": 0.25,
+       "cand_overlapping": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+       ],
+       "ref_overlapping": null
+      }
+     ]
+    }
+   }
+  }
+ },
+ "warm_speedup": {
+  "swrm_vs_scld": {
+   "prompts": 20,
+   "warm_faster": 20,
+   "median_ratio": 0.09353128465277877
+  },
+  "srwm_vs_sevc": {
+   "prompts": 20,
+   "warm_faster": 20,
+   "median_ratio": 0.09188834092836086
+  },
+  "gwrm_vs_gcld": {
+   "prompts": 20,
+   "warm_faster": 20,
+   "median_ratio": 0.07188211679644492
+  },
+  "grwm_vs_gevc": {
+   "prompts": 20,
+   "warm_faster": 20,
+   "median_ratio": 0.07389799755342873
+  },
+  "twrm_vs_tcld": {
+   "prompts": 20,
+   "warm_faster": 20,
+   "median_ratio": 0.029207042626695857
+  },
+  "trwm_vs_tevc": {
+   "prompts": 20,
+   "warm_faster": 20,
+   "median_ratio": 0.02591965262894387
+  }
+ },
+ "summary": [
+  "seq_floor              20/20 identical over 128 tokens",
+  "seq_cold_vs_off        20/20 identical over 128 tokens",
+  "seq_warm_vs_off        20/20 identical over 128 tokens",
+  "seq_warm_vs_cold       20/20 identical over 128 tokens",
+  "seq_evicted_vs_off     20/20 identical over 128 tokens",
+  "seq_rewarm_vs_off      20/20 identical over 128 tokens",
+  "grp_floor              20/20 identical over 128 tokens",
+  "grp_cold_vs_off        20/20 identical over 128 tokens",
+  "grp_warm_vs_off         8/20 identical over 128 tokens; prompts [0, 1, 2, 3, 4, 8, 9, 10, 12, 13, 17, 18] first differ at [20, 127, 25, 26, 5, 76, 98, 6, 109, 1, 33, 32]",
+  "grp_warm_vs_cold        8/20 identical over 128 tokens; prompts [0, 1, 2, 3, 4, 8, 9, 10, 12, 13, 17, 18] first differ at [20, 127, 25, 26, 5, 76, 98, 6, 109, 1, 33, 32]",
+  "grp_evicted_vs_off     20/20 identical over 128 tokens",
+  "grp_rewarm_vs_off       6/20 identical over 128 tokens; prompts [0, 1, 2, 3, 5, 8, 9, 10, 11, 12, 13, 14, 18, 19] first differ at [20, 127, 25, 26, 96, 76, 98, 6, 44, 70, 1, 87, 32, 45]",
+  "stg_floor              20/20 identical over 128 tokens",
+  "stg_cold_vs_off         7/20 identical over 128 tokens; prompts [1, 2, 3, 4, 6, 7, 8, 9, 10, 12, 14, 18, 19] first differ at [36, 25, 109, 116, 125, 79, 76, 107, 25, 31, 87, 97, 92]",
+  "stg_warm_vs_off         7/20 identical over 128 tokens; prompts [2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 14, 18, 19] first differ at [25, 118, 116, 96, 125, 76, 98, 25, 18, 31, 114, 32, 45]",
+  "stg_warm_vs_cold        9/20 identical over 128 tokens; prompts [1, 2, 3, 5, 7, 9, 10, 11, 14, 18, 19] first differ at [36, 46, 109, 96, 79, 98, 53, 18, 87, 32, 45]",
+  "stg_evicted_vs_off      7/20 identical over 128 tokens; prompts [1, 2, 3, 4, 6, 7, 8, 9, 10, 12, 14, 18, 19] first differ at [36, 25, 109, 116, 125, 79, 76, 107, 25, 31, 87, 97, 92]",
+  "stg_rewarm_vs_off       6/20 identical over 128 tokens; prompts [2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 18, 19] first differ at [25, 118, 116, 96, 125, 76, 103, 25, 72, 31, 1, 114, 32, 45]",
+  "grp_vs_seq_off         10/20 identical over 128 tokens; prompts [0, 1, 2, 3, 4, 5, 11, 13, 14, 18] first differ at [20, 127, 46, 109, 5, 124, 117, 71, 87, 50]",
+  "stg_vs_seq_off          8/20 identical over 128 tokens; prompts [1, 2, 3, 4, 5, 6, 8, 10, 12, 14, 18, 19] first differ at [36, 25, 109, 5, 96, 125, 76, 6, 31, 114, 32, 45]"
+ ]
+}

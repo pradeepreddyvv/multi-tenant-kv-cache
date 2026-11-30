@@ -1,0 +1,30 @@
+matplotlib 3.11.2 python 3.12.13
+wrote fig1-architecture.pdf fig1-architecture.png
+== Fig 2 data: E1 held-out, att@1s after the shift (%), mean of seeds 602-604 [per-seed]
+  shift N= 4 equal  41.2 [44.4, 39.1, 40.0]  shared  44.1 [45.8, 40.4, 46.1]  v3  40.1 [40.3, 37.1, 43.0]
+  shift N= 8 equal  40.8 [33.3, 43.7, 45.5]  shared  45.4 [39.6, 47.0, 49.7]  v3  40.8 [37.5, 44.4, 40.6]
+  shift N=16 equal  40.3 [41.7, 42.4, 37.0]  shared  43.7 [41.7, 45.7, 43.6]  v3  40.6 [42.4, 42.4, 37.0]
+  shift N=32 equal  41.0 [43.1, 34.4, 45.5]  shared  43.4 [47.2, 41.1, 41.8]  v3  40.6 [43.1, 34.4, 44.2]
+  burst N= 4 equal  41.1 [41.5, 36.3, 45.5]  shared  44.4 [45.9, 41.8, 45.5]  v3  40.2 [40.7, 36.3, 43.5]
+  burst N= 8 equal  40.2 [35.6, 34.2, 50.6]  shared  44.0 [41.5, 39.7, 50.6]  v3  40.9 [41.5, 37.0, 44.2]
+  burst N=16 equal  41.9 [45.9, 37.7, 42.2]  shared  46.2 [45.9, 44.5, 48.0]  v3  40.4 [41.5, 37.0, 42.9]
+  burst N=32 equal  44.1 [46.7, 35.6, 50.0]  shared  48.8 [54.1, 41.8, 50.6]  v3  44.6 [46.7, 37.0, 50.0]
+  scan  N= 4 equal  22.4 [22.9, 24.6, 19.6]  shared  11.2 [12.2, 14.5, 6.8]  v3  23.7 [22.9, 25.4, 23.0]
+  scan  N= 8 equal  30.4 [27.5, 33.1, 30.6]  shared  19.0 [16.1, 18.6, 22.4]  v3  29.9 [27.5, 32.3, 29.9]
+  scan  N=16 equal  35.2 [33.1, 34.1, 38.3]  shared  30.9 [26.9, 33.3, 32.3]  v3  35.3 [32.4, 34.1, 39.5]
+  scan  N=32 equal  36.7 [34.8, 39.7, 35.5]  shared  33.1 [31.0, 34.6, 33.7]  v3  37.1 [35.5, 40.4, 35.5]
+== Fig 2 data: tenants harmed under scan (>5 pts below equal; pooled over seeds 602-604, full window)
+  N= 4 shared (3, 4) worst -23.7   v3 (0, 4) worst +0.0
+  N= 8 shared (7, 8) worst -21.1   v3 (0, 8) worst -3.4
+  N=16 shared (10, 16) worst -17.3   v3 (0, 16) worst -1.9
+  N=32 shared (14, 32) worst -22.2   v3 (0, 32) worst +0.0
+  V3 vs equal, 36 held-out comparisons (strict sign): {'L': 12, 'W': 13, 'T': 11}
+wrote fig2-e1-heldout.pdf fig2-e1-heldout.png
+== Fig 3a data: E3-B live att@1s after the shift (%), mean [per-seed 801-803]
+  shift equal  54.0 [50.0, 50.9, 61.1]  shared  54.6 [54.5, 54.1, 55.0]  v3  51.1 [50.8, 45.6, 57.0]
+  scan  equal  22.4 [19.3, 19.9, 27.9]  shared  10.6 [9.9, 11.0, 10.9]  v3  23.2 [20.5, 21.2, 27.9]
+== Fig 3b data: CPU simulation (bridge v2, Sol job 2688331), after-shift reuse (%) on the E3-B traces
+  shift equal  64.4 [60.6, 65.4, 67.1]  shared  64.9 [63.6, 66.0, 65.1]  admit2  61.7 [61.4, 65.4, 58.4]  s3fifo  65.0 [63.6, 63.5, 67.8]
+  scan  equal  31.8 [31.0, 28.8, 35.7]  shared  19.2 [20.5, 17.1, 20.2]  admit2  21.8 [22.8, 17.1, 25.6]  s3fifo  22.1 [25.1, 17.1, 24.0]
+  gate: 34 runs, max |err| 1.48 pts, mean 0.385, PASS True
+wrote fig3-e3b-live-and-sim.pdf fig3-e3b-live-and-sim.png

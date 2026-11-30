@@ -1,0 +1,36 @@
+seq_floor              20/20 identical over 128 tokens
+seq_cold_vs_off        20/20 identical over 128 tokens
+seq_warm_vs_off        20/20 identical over 128 tokens
+seq_warm_vs_cold       20/20 identical over 128 tokens
+seq_evicted_vs_off     20/20 identical over 128 tokens
+seq_rewarm_vs_off      20/20 identical over 128 tokens
+grp_floor              20/20 identical over 128 tokens
+grp_cold_vs_off        20/20 identical over 128 tokens
+grp_warm_vs_off         8/20 identical over 128 tokens; prompts [0, 1, 2, 3, 4, 8, 9, 10, 12, 13, 17, 18] first differ at [20, 127, 25, 26, 5, 76, 98, 6, 109, 1, 33, 32]
+grp_warm_vs_cold        8/20 identical over 128 tokens; prompts [0, 1, 2, 3, 4, 8, 9, 10, 12, 13, 17, 18] first differ at [20, 127, 25, 26, 5, 76, 98, 6, 109, 1, 33, 32]
+grp_evicted_vs_off     20/20 identical over 128 tokens
+grp_rewarm_vs_off       6/20 identical over 128 tokens; prompts [0, 1, 2, 3, 5, 8, 9, 10, 11, 12, 13, 14, 18, 19] first differ at [20, 127, 25, 26, 96, 76, 98, 6, 44, 70, 1, 87, 32, 45]
+stg_floor              20/20 identical over 128 tokens
+stg_cold_vs_off         7/20 identical over 128 tokens; prompts [1, 2, 3, 4, 6, 7, 8, 9, 10, 12, 14, 18, 19] first differ at [36, 25, 109, 116, 125, 79, 76, 107, 25, 31, 87, 97, 92]
+stg_warm_vs_off         7/20 identical over 128 tokens; prompts [2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 14, 18, 19] first differ at [25, 118, 116, 96, 125, 76, 98, 25, 18, 31, 114, 32, 45]
+stg_warm_vs_cold        9/20 identical over 128 tokens; prompts [1, 2, 3, 5, 7, 9, 10, 11, 14, 18, 19] first differ at [36, 46, 109, 96, 79, 98, 53, 18, 87, 32, 45]
+stg_evicted_vs_off      7/20 identical over 128 tokens; prompts [1, 2, 3, 4, 6, 7, 8, 9, 10, 12, 14, 18, 19] first differ at [36, 25, 109, 116, 125, 79, 76, 107, 25, 31, 87, 97, 92]
+stg_rewarm_vs_off       6/20 identical over 128 tokens; prompts [2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 18, 19] first differ at [25, 118, 116, 96, 125, 76, 103, 25, 72, 31, 1, 114, 32, 45]
+grp_vs_seq_off         10/20 identical over 128 tokens; prompts [0, 1, 2, 3, 4, 5, 11, 13, 14, 18] first differ at [20, 127, 46, 109, 5, 124, 117, 71, 87, 50]
+stg_vs_seq_off          8/20 identical over 128 tokens; prompts [1, 2, 3, 4, 5, 6, 8, 10, 12, 14, 18, 19] first differ at [36, 25, 109, 5, 96, 125, 76, 6, 31, 114, 32, 45]
+swrm_vs_scld: warm faster in 20/20 prompts, median TTFT ratio 0.094
+srwm_vs_sevc: warm faster in 20/20 prompts, median TTFT ratio 0.092
+gwrm_vs_gcld: warm faster in 20/20 prompts, median TTFT ratio 0.072
+grwm_vs_gevc: warm faster in 20/20 prompts, median TTFT ratio 0.074
+twrm_vs_tcld: warm faster in 20/20 prompts, median TTFT ratio 0.029
+trwm_vs_tevc: warm faster in 20/20 prompts, median TTFT ratio 0.026
+GATE: cache-specific divergence present: coordinator decides on the matrix (team plan A)
+  grp warm_vs_off: 12 prompts diverge; CACHE-SPECIFIC at this schedule (cache-off repeat identical)
+  grp rewarm_vs_off: 14 prompts diverge; CACHE-SPECIFIC at this schedule (cache-off repeat identical)
+  grp warm_vs_cold: 12 prompts diverge; CACHE-SPECIFIC at this schedule (cache-off repeat identical)
+  stg cold_vs_off: 13 prompts diverge; CACHE-SPECIFIC at this schedule (cache-off repeat identical)
+  stg warm_vs_off: 13 prompts diverge; CACHE-SPECIFIC at this schedule (cache-off repeat identical)
+  stg evicted_vs_off: 13 prompts diverge; CACHE-SPECIFIC at this schedule (cache-off repeat identical)
+  stg rewarm_vs_off: 14 prompts diverge; CACHE-SPECIFIC at this schedule (cache-off repeat identical)
+  stg warm_vs_cold: 11 prompts diverge; CACHE-SPECIFIC at this schedule (cache-off repeat identical)
+valid

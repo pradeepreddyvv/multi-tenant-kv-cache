@@ -1,0 +1,120 @@
+heldout-equal-scan-602-2405393                   equal     sim_after 0.2595 live_after 0.2595 err +0.00 pts
+heldout-equal-scan-603-2405393                   equal     sim_after 0.3333 live_after 0.3333 err +0.00 pts
+heldout-equal-scan-604-2405393                   equal     sim_after 0.2770 live_after 0.2770 err +0.00 pts
+heldout-equal-shift-602-2405393                  equal     sim_after 0.4931 live_after 0.5069 err -1.39 pts
+heldout-equal-shift-603-2405393                  equal     sim_after 0.5430 live_after 0.5455 err -0.25 pts
+heldout-equal-shift-604-2405393                  equal     sim_after 0.5030 live_after 0.5091 err -0.61 pts
+heldout-equal-shift-605-2405393                  equal     sim_after 0.4494 live_after 0.4494 err +0.00 pts
+heldout-equal-shift-606-2405393                  equal     sim_after 0.5260 live_after 0.5260 err +0.00 pts
+heldout-shared-scan-602-2405393                  shared    sim_after 0.1603 live_after 0.1603 err +0.00 pts
+heldout-shared-scan-603-2405393                  shared    sim_after 0.2246 live_after 0.2246 err +0.00 pts
+heldout-shared-scan-604-2405393                  shared    sim_after 0.1216 live_after 0.1216 err +0.00 pts
+heldout-shared-shift-602-2405393                 shared    sim_after 0.5347 live_after 0.5486 err -1.39 pts
+heldout-shared-shift-603-2405393                 shared    sim_after 0.5364 live_after 0.5426 err -0.62 pts
+heldout-shared-shift-604-2405393                 shared    sim_after 0.5576 live_after 0.5636 err -0.61 pts
+heldout-shared-shift-605-2405393                 shared    sim_after 0.4873 live_after 0.4873 err +0.00 pts
+heldout-shared-shift-606-2405393                 shared    sim_after 0.5584 live_after 0.5519 err +0.65 pts
+heldout-v3-scan-602-2405393                      v3_logged sim_after 0.2672 live_after 0.2672 err +0.00 pts
+heldout-v3-scan-603-2405393                      v3_logged sim_after 0.3406 live_after 0.3406 err +0.00 pts
+heldout-v3-scan-604-2405393                      v3_logged sim_after 0.3108 live_after 0.3041 err +0.68 pts
+heldout-v3-shift-602-2405393                     v3_logged sim_after 0.4583 live_after 0.4722 err -1.39 pts
+heldout-v3-shift-603-2405393                     v3_logged sim_after 0.5166 live_after 0.5166 err +0.00 pts
+heldout-v3-shift-604-2405393                     v3_logged sim_after 0.5333 live_after 0.5303 err +0.30 pts
+heldout-v3-shift-605-2405393                     v3_logged sim_after 0.4367 live_after 0.4367 err +0.00 pts
+heldout-v3-shift-606-2405393                     v3_logged sim_after 0.5455 live_after 0.5455 err +0.00 pts
+heldout-n4-equal-burst-602-2413192               equal     sim_after 0.4815 live_after 0.4889 err -0.74 pts
+heldout-n4-equal-burst-603-2413192               equal     sim_after 0.5342 live_after 0.5270 err +0.73 pts
+heldout-n4-equal-burst-604-2413192               equal     sim_after 0.5325 live_after 0.5390 err -0.65 pts
+heldout-n4-shared-burst-602-2413192              shared    sim_after 0.5185 live_after 0.5333 err -1.48 pts
+heldout-n4-shared-burst-603-2413192              shared    sim_after 0.5479 live_after 0.5548 err -0.68 pts
+heldout-n4-shared-burst-604-2413192              shared    sim_after 0.5260 live_after 0.5325 err -0.65 pts
+heldout-n4-v3-burst-602-2413192                  v3_logged sim_after 0.4667 live_after 0.4815 err -1.48 pts
+heldout-n4-v3-burst-603-2413192                  v3_logged sim_after 0.5205 live_after 0.5235 err -0.30 pts
+heldout-n4-v3-burst-604-2413192                  v3_logged sim_after 0.5065 live_after 0.5130 err -0.65 pts
+heldout-loogle-n4-equal-scan-801-2681785         equal     sim_after 0.3099 live_after 0.3099 err +0.00 pts
+heldout-loogle-n4-equal-scan-802-2681786         equal     sim_after 0.2877 live_after 0.2877 err +0.00 pts
+heldout-loogle-n4-equal-scan-803-2687992         equal     sim_after 0.3566 live_after 0.3566 err +0.00 pts
+heldout-loogle-n4-equal-shift-801-2681785        equal     sim_after 0.6061 live_after 0.6061 err +0.00 pts
+heldout-loogle-n4-equal-shift-802-2687990        equal     sim_after 0.6541 live_after 0.6478 err +0.63 pts
+heldout-loogle-n4-equal-shift-803-2681786        equal     sim_after 0.6711 live_after 0.6774 err -0.63 pts
+heldout-loogle-n4-shared-scan-801-2681785        shared    sim_after 0.2047 live_after 0.2047 err +0.00 pts
+heldout-loogle-n4-shared-scan-802-2681786        shared    sim_after 0.1712 live_after 0.1712 err +0.00 pts
+heldout-loogle-n4-shared-scan-803-2687701        shared    sim_after 0.2016 live_after 0.2016 err +0.00 pts
+heldout-loogle-n4-shared-shift-801-2681785       shared    sim_after 0.6364 live_after 0.6288 err +0.76 pts
+heldout-loogle-n4-shared-shift-802-2687991       shared    sim_after 0.6604 live_after 0.6604 err +0.00 pts
+heldout-loogle-n4-shared-shift-803-2687994       shared    sim_after 0.6510 live_after 0.6573 err -0.63 pts
+heldout-loogle-n4-v3-scan-801-2687989            v3_logged sim_after 0.3333 live_after 0.3333 err +0.00 pts
+heldout-loogle-n4-v3-scan-802-2681786            v3_logged sim_after 0.2945 live_after 0.2945 err +0.00 pts
+heldout-loogle-n4-v3-scan-803-2687993            v3_logged sim_after 0.3643 live_after 0.3643 err +0.00 pts
+heldout-loogle-n4-v3-shift-801-2681785           v3_logged sim_after 0.6061 live_after 0.5985 err +0.76 pts
+heldout-loogle-n4-v3-shift-802-2684009           v3_logged sim_after 0.6438 live_after 0.6375 err +0.63 pts
+heldout-loogle-n4-v3-shift-803-2681786           v3_logged sim_after 0.6510 live_after 0.6573 err -0.63 pts
+GATE {"gate_runs": 34, "max_abs_err_pts_after": 1.48, "threshold_pts": 3.0, "PASS": true, "mean_abs_err_pts_after": 0.385, "by_set": {"E1": 1.48, "E3-B": 0.76}, "v3_logged_max_abs_err_pts_after": 1.48}
+E1    scan  602 shared  after 0.1603 full 0.1385 written 8352
+E1    scan  602 equal   after 0.2595 full 0.2534 written 7600
+E1    scan  602 admit2  after 0.1298 full 0.0980 written 1040
+E1    scan  602 s3fifo  after 0.1679 full 0.1351 written 8400
+E1    scan  603 shared  after 0.2246 full 0.1875 written 7840
+E1    scan  603 equal   after 0.3333 full 0.2941 written 7216
+E1    scan  603 admit2  after 0.1667 full 0.1360 written 1088
+E1    scan  603 s3fifo  after 0.2391 full 0.1985 written 7808
+E1    scan  604 shared  after 0.1216 full 0.1382 written 8144
+E1    scan  604 equal   after 0.2770 full 0.2582 written 7504
+E1    scan  604 admit2  after 0.1081 full 0.1091 written 928
+E1    scan  604 s3fifo  after 0.1216 full 0.1273 written 8224
+E1    shift 602 shared  after 0.5347 full 0.5570 written 4688
+E1    shift 602 equal   after 0.4931 full 0.4866 written 5392
+E1    shift 602 admit2  after 0.4861 full 0.5101 written 2496
+E1    shift 602 s3fifo  after 0.5139 full 0.5604 written 4736
+E1    shift 603 shared  after 0.5364 full 0.5822 written 4592
+E1    shift 603 equal   after 0.5430 full 0.5308 written 5440
+E1    shift 603 admit2  after 0.4901 full 0.5137 written 2576
+E1    shift 603 s3fifo  after 0.4834 full 0.5479 written 4788
+E1    shift 604 shared  after 0.5576 full 0.5683 written 4832
+E1    shift 604 equal   after 0.5030 full 0.4814 written 5616
+E1    shift 604 admit2  after 0.4909 full 0.5217 written 2592
+E1    shift 604 s3fifo  after 0.5091 full 0.5404 written 4973
+E1    shift 605 shared  after 0.4873 full 0.5380 written 4880
+E1    shift 605 equal   after 0.4494 full 0.4686 written 5936
+E1    shift 605 admit2  after 0.4684 full 0.5017 written 2608
+E1    shift 605 s3fifo  after 0.4684 full 0.5149 written 5008
+E1    shift 606 shared  after 0.5584 full 0.5518 written 4896
+E1    shift 606 equal   after 0.5260 full 0.4682 written 5648
+E1    shift 606 admit2  after 0.5260 full 0.4883 written 2608
+E1    shift 606 s3fifo  after 0.5455 full 0.5284 written 5040
+E1    burst 602 shared  after 0.5185 full 0.5591 written 5024
+E1    burst 602 equal   after 0.4815 full 0.4841 written 5776
+E1    burst 602 admit2  after 0.4815 full 0.5389 written 2672
+E1    burst 602 s3fifo  after 0.4741 full 0.5504 written 5136
+E1    burst 603 shared  after 0.5479 full 0.5872 written 4912
+E1    burst 603 equal   after 0.5342 full 0.5262 written 5856
+E1    burst 603 admit2  after 0.5205 full 0.5407 written 2720
+E1    burst 603 s3fifo  after 0.5479 full 0.5698 written 5088
+E1    burst 604 shared  after 0.5260 full 0.5360 written 5360
+E1    burst 604 equal   after 0.5325 full 0.4853 written 5984
+E1    burst 604 admit2  after 0.4935 full 0.5227 written 2784
+E1    burst 604 s3fifo  after 0.5000 full 0.5200 written 5437
+E3-B  scan  801 shared  after 0.2047 full 0.2294 written 8576
+E3-B  scan  801 equal   after 0.3099 full 0.3517 written 7760
+E3-B  scan  801 admit2  after 0.2281 full 0.2110 written 1024
+E3-B  scan  801 s3fifo  after 0.2515 full 0.2722 written 8368
+E3-B  scan  802 shared  after 0.1712 full 0.1588 written 8288
+E3-B  scan  802 equal   after 0.2877 full 0.2736 written 7552
+E3-B  scan  802 admit2  after 0.1712 full 0.1486 written 800
+E3-B  scan  802 s3fifo  after 0.1712 full 0.1655 written 8272
+E3-B  scan  803 shared  after 0.2016 full 0.1931 written 7424
+E3-B  scan  803 equal   after 0.3566 full 0.3103 written 6784
+E3-B  scan  803 admit2  after 0.2558 full 0.2000 written 1008
+E3-B  scan  803 s3fifo  after 0.2403 full 0.2138 written 7376
+E3-B  shift 801 shared  after 0.6364 full 0.6502 written 3984
+E3-B  shift 801 equal   after 0.6061 full 0.6042 written 4496
+E3-B  shift 801 admit2  after 0.6136 full 0.5972 written 2080
+E3-B  shift 801 s3fifo  after 0.6364 full 0.6431 written 4016
+E3-B  shift 802 shared  after 0.6604 full 0.6635 written 4144
+E3-B  shift 802 equal   after 0.6541 full 0.6186 written 4464
+E3-B  shift 802 admit2  after 0.6541 full 0.6186 written 2256
+E3-B  shift 802 s3fifo  after 0.6352 full 0.6506 written 4288
+E3-B  shift 803 shared  after 0.6510 full 0.6772 written 3984
+E3-B  shift 803 equal   after 0.6711 full 0.6266 written 4528
+E3-B  shift 803 admit2  after 0.5839 full 0.5949 written 2304
+E3-B  shift 803 s3fifo  after 0.6779 full 0.6709 written 4032

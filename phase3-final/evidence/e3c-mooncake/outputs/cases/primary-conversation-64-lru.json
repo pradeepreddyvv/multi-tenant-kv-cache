@@ -1,0 +1,91 @@
+{
+ "tag": "primary",
+ "trace": "conversation",
+ "trace_sha256": "b8cbb061a85206d729d91cdc2981f43c9e0d99209dce588d3af5f7934408b9df",
+ "capacity_gib": 64,
+ "capacity_tokens": 262144,
+ "policy": "lru",
+ "ghost_multiplier": null,
+ "head_mru": true,
+ "replay_wall_s": 0.19545566703891382,
+ "replay_cpu_s": 0.159055,
+ "peak_rss_bytes": 49627136,
+ "infinite_cache_token_hit_rate": 0.3736237491291324,
+ "bins_5min": {
+  "0": [
+   469504,
+   12446054
+  ],
+  "1": [
+   454656,
+   12040460
+  ],
+  "2": [
+   504832,
+   12297230
+  ],
+  "3": [
+   480256,
+   12244866
+  ],
+  "4": [
+   543232,
+   12615851
+  ],
+  "5": [
+   539648,
+   11959733
+  ],
+  "6": [
+   531968,
+   11493217
+  ],
+  "7": [
+   560005,
+   12474509
+  ],
+  "8": [
+   557568,
+   11713436
+  ],
+  "9": [
+   564736,
+   12479409
+  ],
+  "10": [
+   569734,
+   12999153
+  ],
+  "11": [
+   453120,
+   10029905
+  ]
+ },
+ "requests": 12031,
+ "input_tokens": 144793823,
+ "hit_tokens": 6229259,
+ "full_hit_requests": 3,
+ "partial_hit_requests": 12027,
+ "miss_requests": 1,
+ "admitted_blocks": 276332,
+ "admitted_tokens": 138564564,
+ "rejected_blocks": 0,
+ "rejected_tokens": 0,
+ "evicted_blocks": 275806,
+ "evicted_tokens": 138302644,
+ "offchain_resident_hits": 0,
+ "token_hit_rate": 0.04302157972581468,
+ "bytes_written": 36323869065216,
+ "evicted_bytes": 36255208308736,
+ "final_resident_bytes": 68660756480,
+ "capacity_bytes": 68719476736,
+ "ghost_capacity_entries": 0,
+ "ghost_peak_entries": 0,
+ "ghost_metadata_bytes_peak_modeled": 0,
+ "index_peak_entries": 535,
+ "index_metadata_bytes_peak_modeled": 34240,
+ "full_hit_frac": 0.0002493558307705095,
+ "partial_hit_frac": 0.9996675255589726,
+ "miss_frac": 8.31186102568365e-05,
+ "result_digest": "9dec65346c4cf5860889addbf19bdab40b79998e3194b5b172c75e9f6ef94a93"
+}

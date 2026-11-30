@@ -1,0 +1,16 @@
+test_admission_stops_at_first_rejected_chunk (__main__.BridgeTests.test_admission_stops_at_first_rejected_chunk) ... ok
+test_admit2_needs_second_sighting_and_resists_scan (__main__.BridgeTests.test_admit2_needs_second_sighting_and_resists_scan) ... ok
+test_deterministic (__main__.BridgeTests.test_deterministic) ... ok
+test_equal_partitions_isolate (__main__.BridgeTests.test_equal_partitions_isolate) ... ok
+test_failed_request_not_stored (__main__.BridgeTests.test_failed_request_not_stored) ... ok
+test_lru_eviction_and_prefix_chain (__main__.BridgeTests.test_lru_eviction_and_prefix_chain) ... ok
+test_repeat_hits_and_partial_chunk_not_eligible (__main__.BridgeTests.test_repeat_hits_and_partial_chunk_not_eligible) ... ok
+test_resize_schedule (__main__.BridgeTests.test_resize_schedule) ... ok
+test_s3fifo_lookup_does_not_mutate (__main__.BridgeTests.test_s3fifo_lookup_does_not_mutate) ... ok
+test_s3fifo_wrapper_filters_one_hit_wonders (__main__.BridgeTests.test_s3fifo_wrapper_filters_one_hit_wonders) ... ok
+test_store_after_first_token_means_overlap_misses (__main__.BridgeTests.test_store_after_first_token_means_overlap_misses) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.335s
+
+OK

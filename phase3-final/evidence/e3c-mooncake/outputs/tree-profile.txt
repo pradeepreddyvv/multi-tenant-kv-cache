@@ -1,0 +1,19 @@
+conversation_trace.jsonl requests 12031
+  depth 0: requests reaching 12031, distinct 1, top share 1.000
+  depth 1: requests reaching 12031, distinct 7373, top share 0.004
+  depth 2: requests reaching 10675, distinct 6572, top share 0.004
+  depth 3: requests reaching 9777, distinct 6015, top share 0.004
+  depth 4: requests reaching 9226, distinct 5699, top share 0.004
+  depth 5: requests reaching 8865, distinct 5541, top share 0.004
+  root 0: requests 12031, common-prefix blocks 1
+toolagent_trace.jsonl requests 23608
+  depth 0: requests reaching 23608, distinct 4, top share 0.463
+  depth 1: requests reaching 23608, distinct 6554, top share 0.390
+  depth 2: requests reaching 22367, distinct 5838, top share 0.390
+  depth 3: requests reaching 21539, distinct 5349, top share 0.390
+  depth 4: requests reaching 21030, distinct 5062, top share 0.390
+  depth 5: requests reaching 20690, distinct 8248, top share 0.390
+  root 0: requests 10938, common-prefix blocks 1
+  root 46: requests 9203, common-prefix blocks 12
+  root 74: requests 3449, common-prefix blocks 5
+  root 24318: requests 18, common-prefix blocks 3

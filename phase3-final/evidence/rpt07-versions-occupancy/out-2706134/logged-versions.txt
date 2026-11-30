@@ -1,0 +1,1 @@
+    286 LMCache initialized for role KVConnectorRole.WORKER with version 0.4.4-g6fbec463e, vllm version 0.19.2rc1.dev212+g8cd174fa3,

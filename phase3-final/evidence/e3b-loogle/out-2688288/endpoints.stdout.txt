@@ -1,0 +1,8 @@
+== scan  seeds [801, 802, 803]
+equal   att@1s after  22.4  med 1.634s  p95 4.318s  tpot 67.8ms  joint 44.4%  reuse 0.318  
+shared  att@1s after  10.6  med 2.169s  p95 5.540s  tpot 78.0ms  joint 33.5%  reuse 0.192  vs equal -11.8 pts W/L/T 0/3/0  harmed 3/4 worst -25
+v3      att@1s after  23.2  med 1.682s  p95 4.674s  tpot 66.4ms  joint 44.6%  reuse 0.331  vs equal +0.8 pts W/L/T 2/0/1  harmed 0/4 worst +0
+== shift  seeds [801, 802, 803]
+equal   att@1s after  54.0  med 0.714s  p95 2.735s  tpot 47.1ms  joint 81.4%  reuse 0.644  
+shared  att@1s after  54.6  med 0.590s  p95 2.628s  tpot 47.6ms  joint 81.9%  reuse 0.649  vs equal +0.5 pts W/L/T 2/1/0  harmed 2/4 worst -7
+v3      att@1s after  51.1  med 0.861s  p95 2.800s  tpot 48.4ms  joint 79.0%  reuse 0.631  vs equal -2.9 pts W/L/T 1/2/0  harmed 2/4 worst -7

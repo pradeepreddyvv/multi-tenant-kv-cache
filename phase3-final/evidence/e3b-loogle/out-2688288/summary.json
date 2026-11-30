@@ -1,0 +1,3610 @@
+{
+ "note": "Frozen LooGLE endpoints; see FREEZE-loogle.md.",
+ "runs": [
+  {
+   "dir": "/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/results/heldout-loogle-n4-equal-scan-801-2681785",
+   "policy": "equal",
+   "scenario": "scan",
+   "seed": 801,
+   "tenants": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "trace": "21ed6d3adf58a4f6db96cf9f079f62407c17e99c9eea354c95edc972faa5b4eb",
+   "workload": "LooGLE-derived controlled workload: real document windows (4096 tokens) + real questions (<=200 tokens); synthetic arrivals, tenants, shift and scan; 32 output tokens",
+   "valid": true,
+   "problems": 0,
+   "errors": 0,
+   "requests": 654,
+   "before": {
+    "n": 156,
+    "median_ttft_s": 1.499762871535495,
+    "p95_ttft_s": 4.135201793164015,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.21794871794871795,
+     "1.0": 0.25,
+     "1.5": 0.5,
+     "2.0": 0.5641025641025641,
+     "3.0": 0.8589743589743589
+    },
+    "median_tpot_s": 0.05022269925252805,
+    "joint_sla": 0.4551282051282051,
+    "tenants": {
+     "A": {
+      "n": 28,
+      "ok1": 15
+     },
+     "B": {
+      "n": 26,
+      "ok1": 13
+     },
+     "C": {
+      "n": 32,
+      "ok1": 11
+     },
+     "D": {
+      "n": 70,
+      "ok1": 0
+     }
+    }
+   },
+   "after": {
+    "n": 171,
+    "median_ttft_s": 2.092301646247506,
+    "p95_ttft_s": 4.481230796314776,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.14035087719298245,
+     "1.0": 0.19298245614035087,
+     "1.5": 0.42105263157894735,
+     "2.0": 0.4853801169590643,
+     "3.0": 0.7719298245614035
+    },
+    "median_tpot_s": 0.08397501938405537,
+    "joint_sla": 0.3333333333333333,
+    "tenants": {
+     "A": {
+      "n": 27,
+      "ok1": 15
+     },
+     "B": {
+      "n": 26,
+      "ok1": 9
+     },
+     "C": {
+      "n": 31,
+      "ok1": 9
+     },
+     "D": {
+      "n": 87,
+      "ok1": 0
+     }
+    }
+   },
+   "full": {
+    "n": 327,
+    "median_ttft_s": 1.814368398860097,
+    "p95_ttft_s": 4.390546961221844,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.17737003058103976,
+     "1.0": 0.22018348623853212,
+     "1.5": 0.45871559633027525,
+     "2.0": 0.5229357798165137,
+     "3.0": 0.8134556574923547
+    },
+    "median_tpot_s": 0.08013543376939432,
+    "joint_sla": 0.39143730886850153,
+    "tenants": {
+     "A": {
+      "n": 55,
+      "ok1": 30
+     },
+     "B": {
+      "n": 52,
+      "ok1": 22
+     },
+     "C": {
+      "n": 63,
+      "ok1": 20
+     },
+     "D": {
+      "n": 157,
+      "ok1": 0
+     }
+    }
+   },
+   "reuse_before": 0.3974358974358974,
+   "reuse_after": 0.30994152046783624,
+   "hit_miss_after": {
+    "hit": {
+     "n": 53,
+     "median_ttft_s": 0.6720766369253397
+    },
+    "miss": {
+     "n": 118,
+     "median_ttft_s": 2.476867494173348
+    }
+   },
+   "occupancy": {
+    "peak_bytes": 137438953472,
+    "mean_bytes_after_shift": 137033301009.16202,
+    "first_at_95pct_s": 516.4385195369832
+   },
+   "evictions": {
+    "total": {
+     "stored": 520764784640,
+     "retained_end": 136834973696,
+     "evicted": 383929810944,
+     "quota_evicted": 365072220160,
+     "capacity_evicted": 18857590784
+    },
+    "tenants": {
+     "A": {
+      "stored": 46170898432,
+      "retained_end": 34359738368,
+      "evicted": 11811160064,
+      "quota_evicted": 9663676416
+     },
+     "B": {
+      "stored": 52613349376,
+      "retained_end": 33755758592,
+      "evicted": 18857590784,
+      "quota_evicted": 2147483648
+     },
+     "C": {
+      "stored": 65498251264,
+      "retained_end": 34359738368,
+      "evicted": 31138512896,
+      "quota_evicted": 31138512896
+     },
+     "D": {
+      "stored": 356482285568,
+      "retained_end": 34359738368,
+      "evicted": 322122547200,
+      "quota_evicted": 322122547200
+     }
+    },
+    "unattributed_stored_tokens": 0
+   },
+   "controller": {
+    "quota_updates_accepted": 0,
+    "logged_v1_controller_cpu_s": 0.05812786199999742,
+    "v3_decide_replay_cpu_s": 0.0,
+    "decisions": 219
+   }
+  },
+  {
+   "dir": "/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/results/heldout-loogle-n4-equal-scan-802-2681786",
+   "policy": "equal",
+   "scenario": "scan",
+   "seed": 802,
+   "tenants": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "trace": "4e0b7bf670b2b9818524a4ab0683d0f535973eb91e582ed3cbb2e4b6082f97d3",
+   "workload": "LooGLE-derived controlled workload: real document windows (4096 tokens) + real questions (<=200 tokens); synthetic arrivals, tenants, shift and scan; 32 output tokens",
+   "valid": true,
+   "problems": 0,
+   "errors": 0,
+   "requests": 605,
+   "before": {
+    "n": 150,
+    "median_ttft_s": 1.313122034771368,
+    "p95_ttft_s": 3.8899709810502827,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.16,
+     "1.0": 0.20666666666666667,
+     "1.5": 0.56,
+     "2.0": 0.64,
+     "3.0": 0.9133333333333333
+    },
+    "median_tpot_s": 0.07691131566741294,
+    "joint_sla": 0.5133333333333333,
+    "tenants": {
+     "A": {
+      "n": 20,
+      "ok1": 11
+     },
+     "B": {
+      "n": 28,
+      "ok1": 10
+     },
+     "C": {
+      "n": 22,
+      "ok1": 10
+     },
+     "D": {
+      "n": 80,
+      "ok1": 0
+     }
+    }
+   },
+   "after": {
+    "n": 146,
+    "median_ttft_s": 1.365783430635929,
+    "p95_ttft_s": 4.608110109809786,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.17123287671232876,
+     "1.0": 0.19863013698630136,
+     "1.5": 0.5342465753424658,
+     "2.0": 0.6232876712328768,
+     "3.0": 0.8356164383561644
+    },
+    "median_tpot_s": 0.07215947728423822,
+    "joint_sla": 0.541095890410959,
+    "tenants": {
+     "A": {
+      "n": 27,
+      "ok1": 12
+     },
+     "B": {
+      "n": 29,
+      "ok1": 12
+     },
+     "C": {
+      "n": 19,
+      "ok1": 5
+     },
+     "D": {
+      "n": 71,
+      "ok1": 0
+     }
+    }
+   },
+   "full": {
+    "n": 296,
+    "median_ttft_s": 1.3290631626732647,
+    "p95_ttft_s": 4.248821751214564,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.16554054054054054,
+     "1.0": 0.20270270270270271,
+     "1.5": 0.5472972972972973,
+     "2.0": 0.6317567567567568,
+     "3.0": 0.875
+    },
+    "median_tpot_s": 0.0766671189978238,
+    "joint_sla": 0.527027027027027,
+    "tenants": {
+     "A": {
+      "n": 47,
+      "ok1": 23
+     },
+     "B": {
+      "n": 57,
+      "ok1": 22
+     },
+     "C": {
+      "n": 41,
+      "ok1": 15
+     },
+     "D": {
+      "n": 151,
+      "ok1": 0
+     }
+    }
+   },
+   "reuse_before": 0.25333333333333335,
+   "reuse_after": 0.2876712328767123,
+   "hit_miss_after": {
+    "hit": {
+     "n": 42,
+     "median_ttft_s": 0.18263787357136607
+    },
+    "miss": {
+     "n": 104,
+     "median_ttft_s": 1.7632179448846728
+    }
+   },
+   "occupancy": {
+    "peak_bytes": 137438953472,
+    "mean_bytes_after_shift": 137025616289.75125,
+    "first_at_95pct_s": 522.3636300708167
+   },
+   "evictions": {
+    "total": {
+     "stored": 507879882752,
+     "retained_end": 136834973696,
+     "evicted": 371044909056,
+     "quota_evicted": 346818609152,
+     "capacity_evicted": 24226299904
+    },
+    "tenants": {
+     "A": {
+      "stored": 53687091200,
+      "retained_end": 34359738368,
+      "evicted": 19327352832,
+      "quota_evicted": 6442450944
+     },
+     "B": {
+      "stored": 63350767616,
+      "retained_end": 34359738368,
+      "evicted": 28991029248,
+      "quota_evicted": 26843545600
+     },
+     "C": {
+      "stored": 55834574848,
+      "retained_end": 33755758592,
+      "evicted": 22078816256,
+      "quota_evicted": 12884901888
+     },
+     "D": {
+      "stored": 335007449088,
+      "retained_end": 34359738368,
+      "evicted": 300647710720,
+      "quota_evicted": 300647710720
+     }
+    },
+    "unattributed_stored_tokens": 0
+   },
+   "controller": {
+    "quota_updates_accepted": 0,
+    "logged_v1_controller_cpu_s": 0.05676585100007259,
+    "v3_decide_replay_cpu_s": 0.0,
+    "decisions": 218
+   }
+  },
+  {
+   "dir": "/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/results/heldout-loogle-n4-equal-scan-803-2687992",
+   "policy": "equal",
+   "scenario": "scan",
+   "seed": 803,
+   "tenants": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "trace": "0aab05bd5169fd8354380cab6753a1401edc71f538247ed8276a392aceb61d73",
+   "workload": "LooGLE-derived controlled workload: real document windows (4096 tokens) + real questions (<=200 tokens); synthetic arrivals, tenants, shift and scan; 32 output tokens",
+   "valid": true,
+   "problems": 0,
+   "errors": 0,
+   "requests": 575,
+   "before": {
+    "n": 161,
+    "median_ttft_s": 2.3106606230139732,
+    "p95_ttft_s": 6.2771615399979055,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.10559006211180125,
+     "1.0": 0.11801242236024845,
+     "1.5": 0.34782608695652173,
+     "2.0": 0.42857142857142855,
+     "3.0": 0.6583850931677019
+    },
+    "median_tpot_s": 0.07861367796337412,
+    "joint_sla": 0.35403726708074534,
+    "tenants": {
+     "A": {
+      "n": 34,
+      "ok1": 12
+     },
+     "B": {
+      "n": 20,
+      "ok1": 1
+     },
+     "C": {
+      "n": 25,
+      "ok1": 6
+     },
+     "D": {
+      "n": 82,
+      "ok1": 0
+     }
+    }
+   },
+   "after": {
+    "n": 129,
+    "median_ttft_s": 1.4433401860296726,
+    "p95_ttft_s": 3.8656238922849298,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.24806201550387597,
+     "1.0": 0.27906976744186046,
+     "1.5": 0.5116279069767442,
+     "2.0": 0.5736434108527132,
+     "3.0": 0.8527131782945736
+    },
+    "median_tpot_s": 0.04731374942967968,
+    "joint_sla": 0.4573643410852713,
+    "tenants": {
+     "A": {
+      "n": 24,
+      "ok1": 14
+     },
+     "B": {
+      "n": 19,
+      "ok1": 6
+     },
+     "C": {
+      "n": 24,
+      "ok1": 16
+     },
+     "D": {
+      "n": 62,
+      "ok1": 0
+     }
+    }
+   },
+   "full": {
+    "n": 290,
+    "median_ttft_s": 2.0355709618888795,
+    "p95_ttft_s": 5.616265174932778,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.16896551724137931,
+     "1.0": 0.1896551724137931,
+     "1.5": 0.4206896551724138,
+     "2.0": 0.49310344827586206,
+     "3.0": 0.7448275862068966
+    },
+    "median_tpot_s": 0.07718795661874596,
+    "joint_sla": 0.4,
+    "tenants": {
+     "A": {
+      "n": 58,
+      "ok1": 26
+     },
+     "B": {
+      "n": 39,
+      "ok1": 7
+     },
+     "C": {
+      "n": 49,
+      "ok1": 22
+     },
+     "D": {
+      "n": 144,
+      "ok1": 0
+     }
+    }
+   },
+   "reuse_before": 0.27290372670807456,
+   "reuse_after": 0.35658914728682173,
+   "hit_miss_after": {
+    "hit": {
+     "n": 46,
+     "median_ttft_s": 0.17887374036945403
+    },
+    "miss": {
+     "n": 83,
+     "median_ttft_s": 2.2260088119655848
+    }
+   },
+   "occupancy": {
+    "peak_bytes": 137438953472,
+    "mean_bytes_after_shift": 136985968640,
+    "first_at_95pct_s": 586.6701820651069
+   },
+   "evictions": {
+    "total": {
+     "stored": 456407384064,
+     "retained_end": 136902082560,
+     "evicted": 319505301504,
+     "quota_evicted": 302862303232,
+     "capacity_evicted": 16642998272
+    },
+    "tenants": {
+     "A": {
+      "stored": 47244640256,
+      "retained_end": 33822867456,
+      "evicted": 13421772800,
+      "quota_evicted": 8589934592
+     },
+     "B": {
+      "stored": 60129542144,
+      "retained_end": 34359738368,
+      "evicted": 25769803776,
+      "quota_evicted": 24696061952
+     },
+     "C": {
+      "stored": 52680458240,
+      "retained_end": 34359738368,
+      "evicted": 18320719872,
+      "quota_evicted": 7583301632
+     },
+     "D": {
+      "stored": 296352743424,
+      "retained_end": 34359738368,
+      "evicted": 261993005056,
+      "quota_evicted": 261993005056
+     }
+    },
+    "unattributed_stored_tokens": 0
+   },
+   "controller": {
+    "quota_updates_accepted": 0,
+    "logged_v1_controller_cpu_s": 0.05764698699999471,
+    "v3_decide_replay_cpu_s": 0.0,
+    "decisions": 218
+   }
+  },
+  {
+   "dir": "/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/results/heldout-loogle-n4-equal-shift-801-2681785",
+   "policy": "equal",
+   "scenario": "shift",
+   "seed": 801,
+   "tenants": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "trace": "bc9681eef9be9f24a6c3dce78df10a6713f0b31a6448d1c498c6aa34f80d908f",
+   "workload": "LooGLE-derived controlled workload: real document windows (4096 tokens) + real questions (<=200 tokens); synthetic arrivals, tenants, shift and scan; 32 output tokens",
+   "valid": true,
+   "problems": 0,
+   "errors": 0,
+   "requests": 577,
+   "before": {
+    "n": 151,
+    "median_ttft_s": 1.223017593845725,
+    "p95_ttft_s": 3.097407653927803,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.4304635761589404,
+     "1.0": 0.4966887417218543,
+     "1.5": 0.7152317880794702,
+     "2.0": 0.7880794701986755,
+     "3.0": 0.9403973509933775
+    },
+    "median_tpot_s": 0.04822611260498243,
+    "joint_sla": 0.7218543046357616,
+    "tenants": {
+     "A": {
+      "n": 73,
+      "ok1": 33
+     },
+     "B": {
+      "n": 21,
+      "ok1": 10
+     },
+     "C": {
+      "n": 32,
+      "ok1": 22
+     },
+     "D": {
+      "n": 25,
+      "ok1": 10
+     }
+    }
+   },
+   "after": {
+    "n": 132,
+    "median_ttft_s": 1.021005903603509,
+    "p95_ttft_s": 2.435933485161513,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.42424242424242425,
+     "1.0": 0.5,
+     "1.5": 0.7803030303030303,
+     "2.0": 0.8333333333333334,
+     "3.0": 0.9772727272727273
+    },
+    "median_tpot_s": 0.046637563936171994,
+    "joint_sla": 0.7878787878787878,
+    "tenants": {
+     "A": {
+      "n": 21,
+      "ok1": 9
+     },
+     "B": {
+      "n": 67,
+      "ok1": 36
+     },
+     "C": {
+      "n": 23,
+      "ok1": 11
+     },
+     "D": {
+      "n": 21,
+      "ok1": 10
+     }
+    }
+   },
+   "full": {
+    "n": 283,
+    "median_ttft_s": 1.0901211290620267,
+    "p95_ttft_s": 2.6069662841036916,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.4275618374558304,
+     "1.0": 0.49823321554770317,
+     "1.5": 0.7455830388692579,
+     "2.0": 0.8091872791519434,
+     "3.0": 0.9575971731448764
+    },
+    "median_tpot_s": 0.04757416632867629,
+    "joint_sla": 0.7526501766784452,
+    "tenants": {
+     "A": {
+      "n": 94,
+      "ok1": 42
+     },
+     "B": {
+      "n": 88,
+      "ok1": 46
+     },
+     "C": {
+      "n": 55,
+      "ok1": 33
+     },
+     "D": {
+      "n": 46,
+      "ok1": 20
+     }
+    }
+   },
+   "reuse_before": 0.5960264900662252,
+   "reuse_after": 0.6060606060606061,
+   "hit_miss_after": {
+    "hit": {
+     "n": 80,
+     "median_ttft_s": 0.17608605907298625
+    },
+    "miss": {
+     "n": 52,
+     "median_ttft_s": 1.3701309531461447
+    }
+   },
+   "occupancy": {
+    "peak_bytes": 137438953472,
+    "mean_bytes_after_shift": 136965480334.74654,
+    "first_at_95pct_s": 571.1930096428841
+   },
+   "evictions": {
+    "total": {
+     "stored": 303868936192,
+     "retained_end": 136834973696,
+     "evicted": 167033962496,
+     "quota_evicted": 149250113536,
+     "capacity_evicted": 17783848960
+    },
+    "tenants": {
+     "A": {
+      "stored": 127775277056,
+      "retained_end": 34359738368,
+      "evicted": 93415538688,
+      "quota_evicted": 93415538688
+     },
+     "B": {
+      "stored": 66571993088,
+      "retained_end": 34359738368,
+      "evicted": 32212254720,
+      "quota_evicted": 28991029248
+     },
+     "C": {
+      "stored": 53687091200,
+      "retained_end": 34359738368,
+      "evicted": 19327352832,
+      "quota_evicted": 6442450944
+     },
+     "D": {
+      "stored": 55834574848,
+      "retained_end": 33755758592,
+      "evicted": 22078816256,
+      "quota_evicted": 20401094656
+     }
+    },
+    "unattributed_stored_tokens": 0
+   },
+   "controller": {
+    "quota_updates_accepted": 0,
+    "logged_v1_controller_cpu_s": 0.0594559040000302,
+    "v3_decide_replay_cpu_s": 0.0,
+    "decisions": 220
+   }
+  },
+  {
+   "dir": "/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/results/heldout-loogle-n4-equal-shift-802-2687990",
+   "policy": "equal",
+   "scenario": "shift",
+   "seed": 802,
+   "tenants": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "trace": "481fbcfe6a9bd2fd13478699cf1c5fc1a3941b4e723ff099eb0f22a1abd1eb3d",
+   "workload": "LooGLE-derived controlled workload: real document windows (4096 tokens) + real questions (<=200 tokens); synthetic arrivals, tenants, shift and scan; 32 output tokens",
+   "valid": true,
+   "problems": 0,
+   "errors": 0,
+   "requests": 610,
+   "before": {
+    "n": 153,
+    "median_ttft_s": 1.1816152269020677,
+    "p95_ttft_s": 2.7555951988324523,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.38562091503267976,
+     "1.0": 0.47058823529411764,
+     "1.5": 0.7320261437908496,
+     "2.0": 0.8300653594771242,
+     "3.0": 0.954248366013072
+    },
+    "median_tpot_s": 0.04801459855309898,
+    "joint_sla": 0.7843137254901961,
+    "tenants": {
+     "A": {
+      "n": 80,
+      "ok1": 36
+     },
+     "B": {
+      "n": 25,
+      "ok1": 10
+     },
+     "C": {
+      "n": 26,
+      "ok1": 15
+     },
+     "D": {
+      "n": 22,
+      "ok1": 11
+     }
+    }
+   },
+   "after": {
+    "n": 159,
+    "median_ttft_s": 0.890170079190284,
+    "p95_ttft_s": 3.556901142001152,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.4528301886792453,
+     "1.0": 0.5094339622641509,
+     "1.5": 0.7044025157232704,
+     "2.0": 0.7861635220125787,
+     "3.0": 0.9182389937106918
+    },
+    "median_tpot_s": 0.04867103835567832,
+    "joint_sla": 0.7484276729559748,
+    "tenants": {
+     "A": {
+      "n": 23,
+      "ok1": 13
+     },
+     "B": {
+      "n": 88,
+      "ok1": 46
+     },
+     "C": {
+      "n": 22,
+      "ok1": 11
+     },
+     "D": {
+      "n": 26,
+      "ok1": 11
+     }
+    }
+   },
+   "full": {
+    "n": 312,
+    "median_ttft_s": 1.0694729331880808,
+    "p95_ttft_s": 3.1845209319144487,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.4198717948717949,
+     "1.0": 0.49038461538461536,
+     "1.5": 0.717948717948718,
+     "2.0": 0.8076923076923077,
+     "3.0": 0.9358974358974359
+    },
+    "median_tpot_s": 0.048221553953725,
+    "joint_sla": 0.7660256410256411,
+    "tenants": {
+     "A": {
+      "n": 103,
+      "ok1": 49
+     },
+     "B": {
+      "n": 113,
+      "ok1": 56
+     },
+     "C": {
+      "n": 48,
+      "ok1": 26
+     },
+     "D": {
+      "n": 48,
+      "ok1": 22
+     }
+    }
+   },
+   "reuse_before": 0.5816993464052288,
+   "reuse_after": 0.6477987421383647,
+   "hit_miss_after": {
+    "hit": {
+     "n": 103,
+     "median_ttft_s": 0.2160881101153791
+    },
+    "miss": {
+     "n": 56,
+     "median_ttft_s": 1.6989628225564957
+    }
+   },
+   "occupancy": {
+    "peak_bytes": 137438953472,
+    "mean_bytes_after_shift": 137100931286.2523,
+    "first_at_95pct_s": 442.9686404722743
+   },
+   "evictions": {
+    "total": {
+     "stored": 301788561408,
+     "retained_end": 137438953472,
+     "evicted": 164349607936,
+     "quota_evicted": 141733920768,
+     "capacity_evicted": 22615687168
+    },
+    "tenants": {
+     "A": {
+      "stored": 109588774912,
+      "retained_end": 34359738368,
+      "evicted": 75229036544,
+      "quota_evicted": 75161927680
+     },
+     "B": {
+      "stored": 81604378624,
+      "retained_end": 34359738368,
+      "evicted": 47244640256,
+      "quota_evicted": 46170898432
+     },
+     "C": {
+      "stored": 52613349376,
+      "retained_end": 34359738368,
+      "evicted": 18253611008,
+      "quota_evicted": 10737418240
+     },
+     "D": {
+      "stored": 57982058496,
+      "retained_end": 34359738368,
+      "evicted": 23622320128,
+      "quota_evicted": 9663676416
+     }
+    },
+    "unattributed_stored_tokens": 0
+   },
+   "controller": {
+    "quota_updates_accepted": 0,
+    "logged_v1_controller_cpu_s": 0.059404769999982676,
+    "v3_decide_replay_cpu_s": 0.0,
+    "decisions": 215
+   }
+  },
+  {
+   "dir": "/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/results/heldout-loogle-n4-equal-shift-803-2681786",
+   "policy": "equal",
+   "scenario": "shift",
+   "seed": 803,
+   "tenants": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "trace": "42fe193782df083bc528bf5975fb86fe05539649f5ff1ef2638390e22e4a09cf",
+   "workload": "LooGLE-derived controlled workload: real document windows (4096 tokens) + real questions (<=200 tokens); synthetic arrivals, tenants, shift and scan; 32 output tokens",
+   "valid": true,
+   "problems": 0,
+   "errors": 0,
+   "requests": 615,
+   "before": {
+    "n": 167,
+    "median_ttft_s": 1.0690908380784094,
+    "p95_ttft_s": 2.3162670210003853,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.437125748502994,
+     "1.0": 0.48502994011976047,
+     "1.5": 0.7604790419161677,
+     "2.0": 0.8383233532934131,
+     "3.0": 0.9820359281437125
+    },
+    "median_tpot_s": 0.04725320779928757,
+    "joint_sla": 0.7544910179640718,
+    "tenants": {
+     "A": {
+      "n": 91,
+      "ok1": 42
+     },
+     "B": {
+      "n": 24,
+      "ok1": 14
+     },
+     "C": {
+      "n": 35,
+      "ok1": 16
+     },
+     "D": {
+      "n": 17,
+      "ok1": 9
+     }
+    }
+   },
+   "after": {
+    "n": 149,
+    "median_ttft_s": 0.2301336550153792,
+    "p95_ttft_s": 2.2118687983602285,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.5436241610738255,
+     "1.0": 0.610738255033557,
+     "1.5": 0.8791946308724832,
+     "2.0": 0.9328859060402684,
+     "3.0": 1.0
+    },
+    "median_tpot_s": 0.045874794614651514,
+    "joint_sla": 0.9060402684563759,
+    "tenants": {
+     "A": {
+      "n": 17,
+      "ok1": 9
+     },
+     "B": {
+      "n": 78,
+      "ok1": 47
+     },
+     "C": {
+      "n": 27,
+      "ok1": 17
+     },
+     "D": {
+      "n": 27,
+      "ok1": 18
+     }
+    }
+   },
+   "full": {
+    "n": 316,
+    "median_ttft_s": 0.6735529978759587,
+    "p95_ttft_s": 2.2871706560254097,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.4873417721518987,
+     "1.0": 0.5443037974683544,
+     "1.5": 0.8164556962025317,
+     "2.0": 0.8829113924050633,
+     "3.0": 0.990506329113924
+    },
+    "median_tpot_s": 0.04643334232781443,
+    "joint_sla": 0.8259493670886076,
+    "tenants": {
+     "A": {
+      "n": 108,
+      "ok1": 51
+     },
+     "B": {
+      "n": 102,
+      "ok1": 61
+     },
+     "C": {
+      "n": 62,
+      "ok1": 33
+     },
+     "D": {
+      "n": 44,
+      "ok1": 27
+     }
+    }
+   },
+   "reuse_before": 0.5868263473053892,
+   "reuse_after": 0.6774328859060402,
+   "hit_miss_after": {
+    "hit": {
+     "n": 101,
+     "median_ttft_s": 0.165956889744848
+    },
+    "miss": {
+     "n": 48,
+     "median_ttft_s": 1.2733690859749913
+    }
+   },
+   "occupancy": {
+    "peak_bytes": 137438953472,
+    "mean_bytes_after_shift": 137044654088.49792,
+    "first_at_95pct_s": 588.6783421188593
+   },
+   "evictions": {
+    "total": {
+     "stored": 305009786880,
+     "retained_end": 136834973696,
+     "evicted": 168174813184,
+     "quota_evicted": 150323855360,
+     "capacity_evicted": 17850957824
+    },
+    "tenants": {
+     "A": {
+      "stored": 128849018880,
+      "retained_end": 34359738368,
+      "evicted": 94489280512,
+      "quota_evicted": 94489280512
+     },
+     "B": {
+      "stored": 69860327424,
+      "retained_end": 34359738368,
+      "evicted": 35500589056,
+      "quota_evicted": 25769803776
+     },
+     "C": {
+      "stored": 57982058496,
+      "retained_end": 34359738368,
+      "evicted": 23622320128,
+      "quota_evicted": 23622320128
+     },
+     "D": {
+      "stored": 48318382080,
+      "retained_end": 33755758592,
+      "evicted": 14562623488,
+      "quota_evicted": 6442450944
+     }
+    },
+    "unattributed_stored_tokens": 0
+   },
+   "controller": {
+    "quota_updates_accepted": 0,
+    "logged_v1_controller_cpu_s": 0.05798919099998123,
+    "v3_decide_replay_cpu_s": 0.0,
+    "decisions": 223
+   }
+  },
+  {
+   "dir": "/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/results/heldout-loogle-n4-shared-scan-801-2681785",
+   "policy": "shared",
+   "scenario": "scan",
+   "seed": 801,
+   "tenants": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "trace": "21ed6d3adf58a4f6db96cf9f079f62407c17e99c9eea354c95edc972faa5b4eb",
+   "workload": "LooGLE-derived controlled workload: real document windows (4096 tokens) + real questions (<=200 tokens); synthetic arrivals, tenants, shift and scan; 32 output tokens",
+   "valid": true,
+   "problems": 0,
+   "errors": 0,
+   "requests": 654,
+   "before": {
+    "n": 156,
+    "median_ttft_s": 2.367855619173497,
+    "p95_ttft_s": 4.920952047221363,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.09615384615384616,
+     "1.0": 0.12179487179487179,
+     "1.5": 0.32051282051282054,
+     "2.0": 0.391025641025641,
+     "3.0": 0.7692307692307693
+    },
+    "median_tpot_s": 0.08413085170961436,
+    "joint_sla": 0.27564102564102566,
+    "tenants": {
+     "A": {
+      "n": 28,
+      "ok1": 9
+     },
+     "B": {
+      "n": 26,
+      "ok1": 8
+     },
+     "C": {
+      "n": 32,
+      "ok1": 2
+     },
+     "D": {
+      "n": 70,
+      "ok1": 0
+     }
+    }
+   },
+   "after": {
+    "n": 171,
+    "median_ttft_s": 2.4739558743312955,
+    "p95_ttft_s": 6.192312098573893,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.06432748538011696,
+     "1.0": 0.09941520467836257,
+     "1.5": 0.27485380116959063,
+     "2.0": 0.3567251461988304,
+     "3.0": 0.7017543859649122
+    },
+    "median_tpot_s": 0.08452415322103808,
+    "joint_sla": 0.2046783625730994,
+    "tenants": {
+     "A": {
+      "n": 27,
+      "ok1": 8
+     },
+     "B": {
+      "n": 26,
+      "ok1": 5
+     },
+     "C": {
+      "n": 31,
+      "ok1": 4
+     },
+     "D": {
+      "n": 87,
+      "ok1": 0
+     }
+    }
+   },
+   "full": {
+    "n": 327,
+    "median_ttft_s": 2.450026453938335,
+    "p95_ttft_s": 5.359964430797845,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.07951070336391437,
+     "1.0": 0.11009174311926606,
+     "1.5": 0.2966360856269113,
+     "2.0": 0.3730886850152905,
+     "3.0": 0.7339449541284404
+    },
+    "median_tpot_s": 0.0842989907119303,
+    "joint_sla": 0.23853211009174313,
+    "tenants": {
+     "A": {
+      "n": 55,
+      "ok1": 17
+     },
+     "B": {
+      "n": 52,
+      "ok1": 13
+     },
+     "C": {
+      "n": 63,
+      "ok1": 6
+     },
+     "D": {
+      "n": 157,
+      "ok1": 0
+     }
+    }
+   },
+   "reuse_before": 0.26282051282051283,
+   "reuse_after": 0.2046783625730994,
+   "hit_miss_after": {
+    "hit": {
+     "n": 35,
+     "median_ttft_s": 1.0064265220426023
+    },
+    "miss": {
+     "n": 136,
+     "median_ttft_s": 2.5018466350156814
+    }
+   },
+   "occupancy": {
+    "peak_bytes": 137438953472,
+    "mean_bytes_after_shift": 137438953472,
+    "first_at_95pct_s": 255.17752599716187
+   },
+   "evictions": {
+    "total": {
+     "stored": 576599359488,
+     "retained_end": 137438953472,
+     "evicted": 439160406016,
+     "quota_evicted": 0,
+     "capacity_evicted": 439160406016
+    },
+    "tenants": {
+     "A": {
+      "stored": 68719476736,
+      "retained_end": 19327352832,
+      "evicted": 49392123904,
+      "quota_evicted": 0
+     },
+     "B": {
+      "stored": 64424509440,
+      "retained_end": 16106127360,
+      "evicted": 48318382080,
+      "quota_evicted": 0
+     },
+     "C": {
+      "stored": 86973087744,
+      "retained_end": 24696061952,
+      "evicted": 62277025792,
+      "quota_evicted": 0
+     },
+     "D": {
+      "stored": 356482285568,
+      "retained_end": 77309411328,
+      "evicted": 279172874240,
+      "quota_evicted": 0
+     }
+    },
+    "unattributed_stored_tokens": 0
+   },
+   "controller": {
+    "quota_updates_accepted": 0,
+    "logged_v1_controller_cpu_s": 0.05766003800000696,
+    "v3_decide_replay_cpu_s": 0.0,
+    "decisions": 218
+   }
+  },
+  {
+   "dir": "/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/results/heldout-loogle-n4-shared-scan-802-2681786",
+   "policy": "shared",
+   "scenario": "scan",
+   "seed": 802,
+   "tenants": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "trace": "4e0b7bf670b2b9818524a4ab0683d0f535973eb91e582ed3cbb2e4b6082f97d3",
+   "workload": "LooGLE-derived controlled workload: real document windows (4096 tokens) + real questions (<=200 tokens); synthetic arrivals, tenants, shift and scan; 32 output tokens",
+   "valid": true,
+   "problems": 0,
+   "errors": 0,
+   "requests": 605,
+   "before": {
+    "n": 150,
+    "median_ttft_s": 2.0437747619580477,
+    "p95_ttft_s": 4.354580236133188,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.06666666666666667,
+     "1.0": 0.11333333333333333,
+     "1.5": 0.42,
+     "2.0": 0.49333333333333335,
+     "3.0": 0.82
+    },
+    "median_tpot_s": 0.07888210449938572,
+    "joint_sla": 0.38,
+    "tenants": {
+     "A": {
+      "n": 20,
+      "ok1": 3
+     },
+     "B": {
+      "n": 28,
+      "ok1": 5
+     },
+     "C": {
+      "n": 22,
+      "ok1": 9
+     },
+     "D": {
+      "n": 80,
+      "ok1": 0
+     }
+    }
+   },
+   "after": {
+    "n": 146,
+    "median_ttft_s": 1.801393775967881,
+    "p95_ttft_s": 6.386646158061922,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.07534246575342465,
+     "1.0": 0.1095890410958904,
+     "1.5": 0.4383561643835616,
+     "2.0": 0.5273972602739726,
+     "3.0": 0.7671232876712328
+    },
+    "median_tpot_s": 0.07814858758431528,
+    "joint_sla": 0.4452054794520548,
+    "tenants": {
+     "A": {
+      "n": 27,
+      "ok1": 7
+     },
+     "B": {
+      "n": 29,
+      "ok1": 7
+     },
+     "C": {
+      "n": 19,
+      "ok1": 2
+     },
+     "D": {
+      "n": 71,
+      "ok1": 0
+     }
+    }
+   },
+   "full": {
+    "n": 296,
+    "median_ttft_s": 1.929054592968896,
+    "p95_ttft_s": 5.372131670359522,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.07094594594594594,
+     "1.0": 0.11148648648648649,
+     "1.5": 0.42905405405405406,
+     "2.0": 0.5101351351351351,
+     "3.0": 0.793918918918919
+    },
+    "median_tpot_s": 0.07841888830936965,
+    "joint_sla": 0.41216216216216217,
+    "tenants": {
+     "A": {
+      "n": 47,
+      "ok1": 10
+     },
+     "B": {
+      "n": 57,
+      "ok1": 12
+     },
+     "C": {
+      "n": 41,
+      "ok1": 11
+     },
+     "D": {
+      "n": 151,
+      "ok1": 0
+     }
+    }
+   },
+   "reuse_before": 0.14666666666666667,
+   "reuse_after": 0.17123287671232876,
+   "hit_miss_after": {
+    "hit": {
+     "n": 25,
+     "median_ttft_s": 0.5409713922999799
+    },
+    "miss": {
+     "n": 121,
+     "median_ttft_s": 2.2027873639017344
+    }
+   },
+   "occupancy": {
+    "peak_bytes": 137438953472,
+    "mean_bytes_after_shift": 137438953472,
+    "first_at_95pct_s": 245.3844034303911
+   },
+   "evictions": {
+    "total": {
+     "stored": 557272006656,
+     "retained_end": 137438953472,
+     "evicted": 419833053184,
+     "quota_evicted": 0,
+     "capacity_evicted": 419833053184
+    },
+    "tenants": {
+     "A": {
+      "stored": 74088185856,
+      "retained_end": 21474836480,
+      "evicted": 52613349376,
+      "quota_evicted": 0
+     },
+     "B": {
+      "stored": 77309411328,
+      "retained_end": 24696061952,
+      "evicted": 52613349376,
+      "quota_evicted": 0
+     },
+     "C": {
+      "stored": 70866960384,
+      "retained_end": 18253611008,
+      "evicted": 52613349376,
+      "quota_evicted": 0
+     },
+     "D": {
+      "stored": 335007449088,
+      "retained_end": 73014444032,
+      "evicted": 261993005056,
+      "quota_evicted": 0
+     }
+    },
+    "unattributed_stored_tokens": 0
+   },
+   "controller": {
+    "quota_updates_accepted": 0,
+    "logged_v1_controller_cpu_s": 0.05993626700001187,
+    "v3_decide_replay_cpu_s": 0.0,
+    "decisions": 218
+   }
+  },
+  {
+   "dir": "/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/results/heldout-loogle-n4-shared-scan-803-2687701",
+   "policy": "shared",
+   "scenario": "scan",
+   "seed": 803,
+   "tenants": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "trace": "0aab05bd5169fd8354380cab6753a1401edc71f538247ed8276a392aceb61d73",
+   "workload": "LooGLE-derived controlled workload: real document windows (4096 tokens) + real questions (<=200 tokens); synthetic arrivals, tenants, shift and scan; 32 output tokens",
+   "valid": true,
+   "problems": 0,
+   "errors": 0,
+   "requests": 575,
+   "before": {
+    "n": 161,
+    "median_ttft_s": 2.4854583428241313,
+    "p95_ttft_s": 9.18542371597141,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.062111801242236024,
+     "1.0": 0.062111801242236024,
+     "1.5": 0.22981366459627328,
+     "2.0": 0.32919254658385094,
+     "3.0": 0.5714285714285714
+    },
+    "median_tpot_s": 0.08337465296649645,
+    "joint_sla": 0.2484472049689441,
+    "tenants": {
+     "A": {
+      "n": 34,
+      "ok1": 6
+     },
+     "B": {
+      "n": 20,
+      "ok1": 1
+     },
+     "C": {
+      "n": 25,
+      "ok1": 3
+     },
+     "D": {
+      "n": 82,
+      "ok1": 0
+     }
+    }
+   },
+   "after": {
+    "n": 129,
+    "median_ttft_s": 2.2313091875985265,
+    "p95_ttft_s": 4.039696293883026,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.08527131782945736,
+     "1.0": 0.10852713178294573,
+     "1.5": 0.3023255813953488,
+     "2.0": 0.4186046511627907,
+     "3.0": 0.7286821705426356
+    },
+    "median_tpot_s": 0.07121672672069361,
+    "joint_sla": 0.35658914728682173,
+    "tenants": {
+     "A": {
+      "n": 24,
+      "ok1": 6
+     },
+     "B": {
+      "n": 19,
+      "ok1": 2
+     },
+     "C": {
+      "n": 24,
+      "ok1": 6
+     },
+     "D": {
+      "n": 62,
+      "ok1": 0
+     }
+    }
+   },
+   "full": {
+    "n": 290,
+    "median_ttft_s": 2.3050076051149517,
+    "p95_ttft_s": 8.445367394015193,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.07241379310344828,
+     "1.0": 0.08275862068965517,
+     "1.5": 0.2620689655172414,
+     "2.0": 0.3689655172413793,
+     "3.0": 0.6413793103448275
+    },
+    "median_tpot_s": 0.08038481829627867,
+    "joint_sla": 0.296551724137931,
+    "tenants": {
+     "A": {
+      "n": 58,
+      "ok1": 12
+     },
+     "B": {
+      "n": 39,
+      "ok1": 3
+     },
+     "C": {
+      "n": 49,
+      "ok1": 9
+     },
+     "D": {
+      "n": 144,
+      "ok1": 0
+     }
+    }
+   },
+   "reuse_before": 0.1921583850931677,
+   "reuse_after": 0.20155038759689922,
+   "hit_miss_after": {
+    "hit": {
+     "n": 26,
+     "median_ttft_s": 0.9298069684300572
+    },
+    "miss": {
+     "n": 103,
+     "median_ttft_s": 2.278886852785945
+    }
+   },
+   "occupancy": {
+    "peak_bytes": 137438953472,
+    "mean_bytes_after_shift": 137438953472,
+    "first_at_95pct_s": 307.6948652579449
+   },
+   "evictions": {
+    "total": {
+     "stored": 499357057024,
+     "retained_end": 137438953472,
+     "evicted": 361918103552,
+     "quota_evicted": 0,
+     "capacity_evicted": 361918103552
+    },
+    "tenants": {
+     "A": {
+      "stored": 66571993088,
+      "retained_end": 20401094656,
+      "evicted": 46170898432,
+      "quota_evicted": 0
+     },
+     "B": {
+      "stored": 69793218560,
+      "retained_end": 18253611008,
+      "evicted": 51539607552,
+      "quota_evicted": 0
+     },
+     "C": {
+      "stored": 66639101952,
+      "retained_end": 19327352832,
+      "evicted": 47311749120,
+      "quota_evicted": 0
+     },
+     "D": {
+      "stored": 296352743424,
+      "retained_end": 79456894976,
+      "evicted": 216895848448,
+      "quota_evicted": 0
+     }
+    },
+    "unattributed_stored_tokens": 0
+   },
+   "controller": {
+    "quota_updates_accepted": 0,
+    "logged_v1_controller_cpu_s": 0.05831335899999246,
+    "v3_decide_replay_cpu_s": 0.0,
+    "decisions": 214
+   }
+  },
+  {
+   "dir": "/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/results/heldout-loogle-n4-shared-shift-801-2681785",
+   "policy": "shared",
+   "scenario": "shift",
+   "seed": 801,
+   "tenants": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "trace": "bc9681eef9be9f24a6c3dce78df10a6713f0b31a6448d1c498c6aa34f80d908f",
+   "workload": "LooGLE-derived controlled workload: real document windows (4096 tokens) + real questions (<=200 tokens); synthetic arrivals, tenants, shift and scan; 32 output tokens",
+   "valid": true,
+   "problems": 0,
+   "errors": 0,
+   "requests": 577,
+   "before": {
+    "n": 151,
+    "median_ttft_s": 0.32947084913030267,
+    "p95_ttft_s": 2.75451498106122,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.5231788079470199,
+     "1.0": 0.5562913907284768,
+     "1.5": 0.7417218543046358,
+     "2.0": 0.7947019867549668,
+     "3.0": 0.9668874172185431
+    },
+    "median_tpot_s": 0.04793182099538465,
+    "joint_sla": 0.695364238410596,
+    "tenants": {
+     "A": {
+      "n": 73,
+      "ok1": 48
+     },
+     "B": {
+      "n": 21,
+      "ok1": 9
+     },
+     "C": {
+      "n": 32,
+      "ok1": 19
+     },
+     "D": {
+      "n": 25,
+      "ok1": 8
+     }
+    }
+   },
+   "after": {
+    "n": 132,
+    "median_ttft_s": 0.5250880566891283,
+    "p95_ttft_s": 2.9580829851329327,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.5,
+     "1.0": 0.5454545454545454,
+     "1.5": 0.7878787878787878,
+     "2.0": 0.8257575757575758,
+     "3.0": 0.9545454545454546
+    },
+    "median_tpot_s": 0.04734540552712016,
+    "joint_sla": 0.7878787878787878,
+    "tenants": {
+     "A": {
+      "n": 21,
+      "ok1": 13
+     },
+     "B": {
+      "n": 67,
+      "ok1": 39
+     },
+     "C": {
+      "n": 23,
+      "ok1": 11
+     },
+     "D": {
+      "n": 21,
+      "ok1": 9
+     }
+    }
+   },
+   "full": {
+    "n": 283,
+    "median_ttft_s": 0.42523935809731483,
+    "p95_ttft_s": 2.81026989268139,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.5123674911660777,
+     "1.0": 0.5512367491166078,
+     "1.5": 0.7632508833922261,
+     "2.0": 0.8091872791519434,
+     "3.0": 0.9611307420494699
+    },
+    "median_tpot_s": 0.04754425448575808,
+    "joint_sla": 0.7385159010600707,
+    "tenants": {
+     "A": {
+      "n": 94,
+      "ok1": 61
+     },
+     "B": {
+      "n": 88,
+      "ok1": 48
+     },
+     "C": {
+      "n": 55,
+      "ok1": 30
+     },
+     "D": {
+      "n": 46,
+      "ok1": 17
+     }
+    }
+   },
+   "reuse_before": 0.6688741721854304,
+   "reuse_after": 0.6287878787878788,
+   "hit_miss_after": {
+    "hit": {
+     "n": 83,
+     "median_ttft_s": 0.16682291124016047
+    },
+    "miss": {
+     "n": 49,
+     "median_ttft_s": 1.407397183123976
+    }
+   },
+   "occupancy": {
+    "peak_bytes": 137438953472,
+    "mean_bytes_after_shift": 137438953472,
+    "first_at_95pct_s": 435.56112967059016
+   },
+   "evictions": {
+    "total": {
+     "stored": 268435456000,
+     "retained_end": 137438953472,
+     "evicted": 130996502528,
+     "quota_evicted": 0,
+     "capacity_evicted": 130996502528
+    },
+    "tenants": {
+     "A": {
+      "stored": 81604378624,
+      "retained_end": 39728447488,
+      "evicted": 41875931136,
+      "quota_evicted": 0
+     },
+     "B": {
+      "stored": 68719476736,
+      "retained_end": 42949672960,
+      "evicted": 25769803776,
+      "quota_evicted": 0
+     },
+     "C": {
+      "stored": 56908316672,
+      "retained_end": 31138512896,
+      "evicted": 25769803776,
+      "quota_evicted": 0
+     },
+     "D": {
+      "stored": 61203283968,
+      "retained_end": 23622320128,
+      "evicted": 37580963840,
+      "quota_evicted": 0
+     }
+    },
+    "unattributed_stored_tokens": 0
+   },
+   "controller": {
+    "quota_updates_accepted": 0,
+    "logged_v1_controller_cpu_s": 0.058873222999990205,
+    "v3_decide_replay_cpu_s": 0.0,
+    "decisions": 223
+   }
+  },
+  {
+   "dir": "/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/results/heldout-loogle-n4-shared-shift-802-2687991",
+   "policy": "shared",
+   "scenario": "shift",
+   "seed": 802,
+   "tenants": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "trace": "481fbcfe6a9bd2fd13478699cf1c5fc1a3941b4e723ff099eb0f22a1abd1eb3d",
+   "workload": "LooGLE-derived controlled workload: real document windows (4096 tokens) + real questions (<=200 tokens); synthetic arrivals, tenants, shift and scan; 32 output tokens",
+   "valid": true,
+   "problems": 0,
+   "errors": 0,
+   "requests": 610,
+   "before": {
+    "n": 153,
+    "median_ttft_s": 0.377361373975873,
+    "p95_ttft_s": 2.1998871229588985,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.5424836601307189,
+     "1.0": 0.5947712418300654,
+     "1.5": 0.8758169934640523,
+     "2.0": 0.9281045751633987,
+     "3.0": 1.0
+    },
+    "median_tpot_s": 0.046236167812059005,
+    "joint_sla": 0.9084967320261438,
+    "tenants": {
+     "A": {
+      "n": 80,
+      "ok1": 56
+     },
+     "B": {
+      "n": 25,
+      "ok1": 10
+     },
+     "C": {
+      "n": 26,
+      "ok1": 13
+     },
+     "D": {
+      "n": 22,
+      "ok1": 12
+     }
+    }
+   },
+   "after": {
+    "n": 159,
+    "median_ttft_s": 0.7410269528627396,
+    "p95_ttft_s": 2.582214434631169,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.4779874213836478,
+     "1.0": 0.5408805031446541,
+     "1.5": 0.8176100628930818,
+     "2.0": 0.8805031446540881,
+     "3.0": 0.9811320754716981
+    },
+    "median_tpot_s": 0.04751314883751254,
+    "joint_sla": 0.8301886792452831,
+    "tenants": {
+     "A": {
+      "n": 23,
+      "ok1": 15
+     },
+     "B": {
+      "n": 88,
+      "ok1": 52
+     },
+     "C": {
+      "n": 22,
+      "ok1": 9
+     },
+     "D": {
+      "n": 26,
+      "ok1": 10
+     }
+    }
+   },
+   "full": {
+    "n": 312,
+    "median_ttft_s": 0.4561799543444067,
+    "p95_ttft_s": 2.2879641549661756,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.5096153846153846,
+     "1.0": 0.5673076923076923,
+     "1.5": 0.8461538461538461,
+     "2.0": 0.9038461538461539,
+     "3.0": 0.9903846153846154
+    },
+    "median_tpot_s": 0.046687459227659045,
+    "joint_sla": 0.8685897435897436,
+    "tenants": {
+     "A": {
+      "n": 103,
+      "ok1": 71
+     },
+     "B": {
+      "n": 113,
+      "ok1": 62
+     },
+     "C": {
+      "n": 48,
+      "ok1": 22
+     },
+     "D": {
+      "n": 48,
+      "ok1": 22
+     }
+    }
+   },
+   "reuse_before": 0.6666666666666666,
+   "reuse_after": 0.660377358490566,
+   "hit_miss_after": {
+    "hit": {
+     "n": 105,
+     "median_ttft_s": 0.1715520159341395
+    },
+    "miss": {
+     "n": 54,
+     "median_ttft_s": 1.3609362305141985
+    }
+   },
+   "occupancy": {
+    "peak_bytes": 137438953472,
+    "mean_bytes_after_shift": 137438953472,
+    "first_at_95pct_s": 361.271014965605
+   },
+   "evictions": {
+    "total": {
+     "stored": 278099132416,
+     "retained_end": 137438953472,
+     "evicted": 140660178944,
+     "quota_evicted": 0,
+     "capacity_evicted": 140660178944
+    },
+    "tenants": {
+     "A": {
+      "stored": 76235669504,
+      "retained_end": 39728447488,
+      "evicted": 36507222016,
+      "quota_evicted": 0
+     },
+     "B": {
+      "stored": 76235669504,
+      "retained_end": 44023414784,
+      "evicted": 32212254720,
+      "quota_evicted": 0
+     },
+     "C": {
+      "stored": 60129542144,
+      "retained_end": 26843545600,
+      "evicted": 33285996544,
+      "quota_evicted": 0
+     },
+     "D": {
+      "stored": 65498251264,
+      "retained_end": 26843545600,
+      "evicted": 38654705664,
+      "quota_evicted": 0
+     }
+    },
+    "unattributed_stored_tokens": 0
+   },
+   "controller": {
+    "quota_updates_accepted": 0,
+    "logged_v1_controller_cpu_s": 0.06964527600000281,
+    "v3_decide_replay_cpu_s": 0.0,
+    "decisions": 220
+   }
+  },
+  {
+   "dir": "/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/results/heldout-loogle-n4-shared-shift-803-2687994",
+   "policy": "shared",
+   "scenario": "shift",
+   "seed": 803,
+   "tenants": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "trace": "42fe193782df083bc528bf5975fb86fe05539649f5ff1ef2638390e22e4a09cf",
+   "workload": "LooGLE-derived controlled workload: real document windows (4096 tokens) + real questions (<=200 tokens); synthetic arrivals, tenants, shift and scan; 32 output tokens",
+   "valid": true,
+   "problems": 0,
+   "errors": 0,
+   "requests": 615,
+   "before": {
+    "n": 167,
+    "median_ttft_s": 0.46852614637464285,
+    "p95_ttft_s": 2.283514155074954,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.5089820359281437,
+     "1.0": 0.6107784431137725,
+     "1.5": 0.8383233532934131,
+     "2.0": 0.9161676646706587,
+     "3.0": 0.9940119760479041
+    },
+    "median_tpot_s": 0.04683828367401035,
+    "joint_sla": 0.8802395209580839,
+    "tenants": {
+     "A": {
+      "n": 91,
+      "ok1": 66
+     },
+     "B": {
+      "n": 24,
+      "ok1": 14
+     },
+     "C": {
+      "n": 35,
+      "ok1": 14
+     },
+     "D": {
+      "n": 17,
+      "ok1": 8
+     }
+    }
+   },
+   "after": {
+    "n": 149,
+    "median_ttft_s": 0.5038665747269988,
+    "p95_ttft_s": 2.3438996369950473,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.4966442953020134,
+     "1.0": 0.5503355704697986,
+     "1.5": 0.738255033557047,
+     "2.0": 0.8657718120805369,
+     "3.0": 0.9865771812080537
+    },
+    "median_tpot_s": 0.04785743626135011,
+    "joint_sla": 0.8389261744966443,
+    "tenants": {
+     "A": {
+      "n": 17,
+      "ok1": 10
+     },
+     "B": {
+      "n": 78,
+      "ok1": 43
+     },
+     "C": {
+      "n": 27,
+      "ok1": 17
+     },
+     "D": {
+      "n": 27,
+      "ok1": 12
+     }
+    }
+   },
+   "full": {
+    "n": 316,
+    "median_ttft_s": 0.4819015546236187,
+    "p95_ttft_s": 2.3143648700788617,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.5031645569620253,
+     "1.0": 0.5822784810126582,
+     "1.5": 0.7911392405063291,
+     "2.0": 0.8924050632911392,
+     "3.0": 0.990506329113924
+    },
+    "median_tpot_s": 0.04742499606894149,
+    "joint_sla": 0.8607594936708861,
+    "tenants": {
+     "A": {
+      "n": 108,
+      "ok1": 76
+     },
+     "B": {
+      "n": 102,
+      "ok1": 57
+     },
+     "C": {
+      "n": 62,
+      "ok1": 31
+     },
+     "D": {
+      "n": 44,
+      "ok1": 20
+     }
+    }
+   },
+   "reuse_before": 0.7005988023952096,
+   "reuse_after": 0.6572986577181208,
+   "hit_miss_after": {
+    "hit": {
+     "n": 98,
+     "median_ttft_s": 0.20272158808074892
+    },
+    "miss": {
+     "n": 51,
+     "median_ttft_s": 1.689037005417049
+    }
+   },
+   "occupancy": {
+    "peak_bytes": 137438953472,
+    "mean_bytes_after_shift": 137438778709.33333,
+    "first_at_95pct_s": 432.37356424098834
+   },
+   "evictions": {
+    "total": {
+     "stored": 267428823040,
+     "retained_end": 137438953472,
+     "evicted": 129989869568,
+     "quota_evicted": 0,
+     "capacity_evicted": 129989869568
+    },
+    "tenants": {
+     "A": {
+      "stored": 79456894976,
+      "retained_end": 40802189312,
+      "evicted": 38654705664,
+      "quota_evicted": 0
+     },
+     "B": {
+      "stored": 67712843776,
+      "retained_end": 45097156608,
+      "evicted": 22615687168,
+      "quota_evicted": 0
+     },
+     "C": {
+      "stored": 59055800320,
+      "retained_end": 27917287424,
+      "evicted": 31138512896,
+      "quota_evicted": 0
+     },
+     "D": {
+      "stored": 61203283968,
+      "retained_end": 23622320128,
+      "evicted": 37580963840,
+      "quota_evicted": 0
+     }
+    },
+    "unattributed_stored_tokens": 0
+   },
+   "controller": {
+    "quota_updates_accepted": 0,
+    "logged_v1_controller_cpu_s": 0.06607947400001812,
+    "v3_decide_replay_cpu_s": 0.0,
+    "decisions": 220
+   }
+  },
+  {
+   "dir": "/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/results/heldout-loogle-n4-v3-scan-801-2687989",
+   "policy": "v3",
+   "scenario": "scan",
+   "seed": 801,
+   "tenants": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "trace": "21ed6d3adf58a4f6db96cf9f079f62407c17e99c9eea354c95edc972faa5b4eb",
+   "workload": "LooGLE-derived controlled workload: real document windows (4096 tokens) + real questions (<=200 tokens); synthetic arrivals, tenants, shift and scan; 32 output tokens",
+   "valid": true,
+   "problems": 0,
+   "errors": 0,
+   "requests": 654,
+   "before": {
+    "n": 156,
+    "median_ttft_s": 1.5055444182362407,
+    "p95_ttft_s": 4.42915256600827,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.24358974358974358,
+     "1.0": 0.26282051282051283,
+     "1.5": 0.5,
+     "2.0": 0.5833333333333334,
+     "3.0": 0.8461538461538461
+    },
+    "median_tpot_s": 0.05575222196057439,
+    "joint_sla": 0.4807692307692308,
+    "tenants": {
+     "A": {
+      "n": 28,
+      "ok1": 15
+     },
+     "B": {
+      "n": 26,
+      "ok1": 14
+     },
+     "C": {
+      "n": 32,
+      "ok1": 12
+     },
+     "D": {
+      "n": 70,
+      "ok1": 0
+     }
+    }
+   },
+   "after": {
+    "n": 171,
+    "median_ttft_s": 2.233438602183014,
+    "p95_ttft_s": 4.900442389771342,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.15789473684210525,
+     "1.0": 0.2046783625730994,
+     "1.5": 0.34502923976608185,
+     "2.0": 0.43859649122807015,
+     "3.0": 0.7426900584795322
+    },
+    "median_tpot_s": 0.083833746567008,
+    "joint_sla": 0.30994152046783624,
+    "tenants": {
+     "A": {
+      "n": 27,
+      "ok1": 17
+     },
+     "B": {
+      "n": 26,
+      "ok1": 8
+     },
+     "C": {
+      "n": 31,
+      "ok1": 10
+     },
+     "D": {
+      "n": 87,
+      "ok1": 0
+     }
+    }
+   },
+   "full": {
+    "n": 327,
+    "median_ttft_s": 1.945693246088922,
+    "p95_ttft_s": 4.4602658548392355,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.19877675840978593,
+     "1.0": 0.2324159021406728,
+     "1.5": 0.41896024464831805,
+     "2.0": 0.5076452599388379,
+     "3.0": 0.7920489296636085
+    },
+    "median_tpot_s": 0.07843842497095466,
+    "joint_sla": 0.39143730886850153,
+    "tenants": {
+     "A": {
+      "n": 55,
+      "ok1": 32
+     },
+     "B": {
+      "n": 52,
+      "ok1": 22
+     },
+     "C": {
+      "n": 63,
+      "ok1": 22
+     },
+     "D": {
+      "n": 157,
+      "ok1": 0
+     }
+    }
+   },
+   "reuse_before": 0.40384615384615385,
+   "reuse_after": 0.3333333333333333,
+   "hit_miss_after": {
+    "hit": {
+     "n": 57,
+     "median_ttft_s": 0.6708138110116124
+    },
+    "miss": {
+     "n": 114,
+     "median_ttft_s": 2.5367012445349246
+    }
+   },
+   "occupancy": {
+    "peak_bytes": 137438953472,
+    "mean_bytes_after_shift": 135620254977.84172,
+    "first_at_95pct_s": 604.181904557161
+   },
+   "evictions": {
+    "total": {
+     "stored": 515396075520,
+     "retained_end": 136834973696,
+     "evicted": 378561101824,
+     "quota_evicted": 374735896576,
+     "capacity_evicted": 3825205248
+    },
+    "tenants": {
+     "A": {
+      "stored": 44023414784,
+      "retained_end": 37580963840,
+      "evicted": 6442450944,
+      "quota_evicted": 6442450944
+     },
+     "B": {
+      "stored": 52613349376,
+      "retained_end": 38050725888,
+      "evicted": 14562623488,
+      "quota_evicted": 10737418240
+     },
+     "C": {
+      "stored": 62277025792,
+      "retained_end": 36507222016,
+      "evicted": 25769803776,
+      "quota_evicted": 25769803776
+     },
+     "D": {
+      "stored": 356482285568,
+      "retained_end": 24696061952,
+      "evicted": 331786223616,
+      "quota_evicted": 331786223616
+     }
+    },
+    "unattributed_stored_tokens": 0
+   },
+   "controller": {
+    "quota_updates_accepted": 4,
+    "logged_v1_controller_cpu_s": 0.061813593999980654,
+    "v3_decide_replay_cpu_s": 0.00756554999999981,
+    "decisions": 216
+   }
+  },
+  {
+   "dir": "/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/results/heldout-loogle-n4-v3-scan-802-2681786",
+   "policy": "v3",
+   "scenario": "scan",
+   "seed": 802,
+   "tenants": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "trace": "4e0b7bf670b2b9818524a4ab0683d0f535973eb91e582ed3cbb2e4b6082f97d3",
+   "workload": "LooGLE-derived controlled workload: real document windows (4096 tokens) + real questions (<=200 tokens); synthetic arrivals, tenants, shift and scan; 32 output tokens",
+   "valid": true,
+   "problems": 0,
+   "errors": 0,
+   "requests": 605,
+   "before": {
+    "n": 150,
+    "median_ttft_s": 1.2951691464986652,
+    "p95_ttft_s": 3.6823305008001626,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.16666666666666666,
+     "1.0": 0.22,
+     "1.5": 0.5666666666666667,
+     "2.0": 0.6466666666666666,
+     "3.0": 0.9133333333333333
+    },
+    "median_tpot_s": 0.07052515236841095,
+    "joint_sla": 0.52,
+    "tenants": {
+     "A": {
+      "n": 20,
+      "ok1": 12
+     },
+     "B": {
+      "n": 28,
+      "ok1": 10
+     },
+     "C": {
+      "n": 22,
+      "ok1": 11
+     },
+     "D": {
+      "n": 80,
+      "ok1": 0
+     }
+    }
+   },
+   "after": {
+    "n": 146,
+    "median_ttft_s": 1.3534250629600137,
+    "p95_ttft_s": 4.613767307717353,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.1780821917808219,
+     "1.0": 0.21232876712328766,
+     "1.5": 0.541095890410959,
+     "2.0": 0.6164383561643836,
+     "3.0": 0.8356164383561644
+    },
+    "median_tpot_s": 0.06603188682798176,
+    "joint_sla": 0.547945205479452,
+    "tenants": {
+     "A": {
+      "n": 27,
+      "ok1": 13
+     },
+     "B": {
+      "n": 29,
+      "ok1": 13
+     },
+     "C": {
+      "n": 19,
+      "ok1": 5
+     },
+     "D": {
+      "n": 71,
+      "ok1": 0
+     }
+    }
+   },
+   "full": {
+    "n": 296,
+    "median_ttft_s": 1.3226293770130724,
+    "p95_ttft_s": 4.117185900919139,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.17229729729729729,
+     "1.0": 0.21621621621621623,
+     "1.5": 0.5540540540540541,
+     "2.0": 0.6317567567567568,
+     "3.0": 0.875
+    },
+    "median_tpot_s": 0.06991911672746703,
+    "joint_sla": 0.5337837837837838,
+    "tenants": {
+     "A": {
+      "n": 47,
+      "ok1": 25
+     },
+     "B": {
+      "n": 57,
+      "ok1": 23
+     },
+     "C": {
+      "n": 41,
+      "ok1": 16
+     },
+     "D": {
+      "n": 151,
+      "ok1": 0
+     }
+    }
+   },
+   "reuse_before": 0.26,
+   "reuse_after": 0.2945205479452055,
+   "hit_miss_after": {
+    "hit": {
+     "n": 43,
+     "median_ttft_s": 0.17175761703401804
+    },
+    "miss": {
+     "n": 103,
+     "median_ttft_s": 1.7696378258988261
+    }
+   },
+   "occupancy": {
+    "peak_bytes": 137438953472,
+    "mean_bytes_after_shift": 136000525761.7469,
+    "first_at_95pct_s": 520.7444161358289
+   },
+   "evictions": {
+    "total": {
+     "stored": 505732399104,
+     "retained_end": 136834973696,
+     "evicted": 368897425408,
+     "quota_evicted": 352724189184,
+     "capacity_evicted": 16173236224
+    },
+    "tenants": {
+     "A": {
+      "stored": 53687091200,
+      "retained_end": 36507222016,
+      "evicted": 17179869184,
+      "quota_evicted": 8053063680
+     },
+     "B": {
+      "stored": 62277025792,
+      "retained_end": 39728447488,
+      "evicted": 22548578304,
+      "quota_evicted": 20401094656
+     },
+     "C": {
+      "stored": 54760833024,
+      "retained_end": 33755758592,
+      "evicted": 21005074432,
+      "quota_evicted": 16106127360
+     },
+     "D": {
+      "stored": 335007449088,
+      "retained_end": 26843545600,
+      "evicted": 308163903488,
+      "quota_evicted": 308163903488
+     }
+    },
+    "unattributed_stored_tokens": 0
+   },
+   "controller": {
+    "quota_updates_accepted": 2,
+    "logged_v1_controller_cpu_s": 0.05770602299998728,
+    "v3_decide_replay_cpu_s": 0.006234917999998757,
+    "decisions": 218
+   }
+  },
+  {
+   "dir": "/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/results/heldout-loogle-n4-v3-scan-803-2687993",
+   "policy": "v3",
+   "scenario": "scan",
+   "seed": 803,
+   "tenants": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "trace": "0aab05bd5169fd8354380cab6753a1401edc71f538247ed8276a392aceb61d73",
+   "workload": "LooGLE-derived controlled workload: real document windows (4096 tokens) + real questions (<=200 tokens); synthetic arrivals, tenants, shift and scan; 32 output tokens",
+   "valid": true,
+   "problems": 0,
+   "errors": 0,
+   "requests": 575,
+   "before": {
+    "n": 161,
+    "median_ttft_s": 2.196836904156953,
+    "p95_ttft_s": 5.53229806991294,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.09316770186335403,
+     "1.0": 0.12422360248447205,
+     "1.5": 0.35403726708074534,
+     "2.0": 0.42857142857142855,
+     "3.0": 0.6832298136645962
+    },
+    "median_tpot_s": 0.07700464725794812,
+    "joint_sla": 0.37888198757763975,
+    "tenants": {
+     "A": {
+      "n": 34,
+      "ok1": 11
+     },
+     "B": {
+      "n": 20,
+      "ok1": 1
+     },
+     "C": {
+      "n": 25,
+      "ok1": 8
+     },
+     "D": {
+      "n": 82,
+      "ok1": 0
+     }
+    }
+   },
+   "after": {
+    "n": 129,
+    "median_ttft_s": 1.460238859988749,
+    "p95_ttft_s": 4.506806207355112,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.23255813953488372,
+     "1.0": 0.27906976744186046,
+     "1.5": 0.5271317829457365,
+     "2.0": 0.5736434108527132,
+     "3.0": 0.875968992248062
+    },
+    "median_tpot_s": 0.04932984470900509,
+    "joint_sla": 0.4806201550387597,
+    "tenants": {
+     "A": {
+      "n": 24,
+      "ok1": 15
+     },
+     "B": {
+      "n": 19,
+      "ok1": 6
+     },
+     "C": {
+      "n": 24,
+      "ok1": 15
+     },
+     "D": {
+      "n": 62,
+      "ok1": 0
+     }
+    }
+   },
+   "full": {
+    "n": 290,
+    "median_ttft_s": 2.0202538550365716,
+    "p95_ttft_s": 5.2085942029953,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.15517241379310345,
+     "1.0": 0.19310344827586207,
+     "1.5": 0.43103448275862066,
+     "2.0": 0.49310344827586206,
+     "3.0": 0.7689655172413793
+    },
+    "median_tpot_s": 0.064891456506185,
+    "joint_sla": 0.4241379310344828,
+    "tenants": {
+     "A": {
+      "n": 58,
+      "ok1": 26
+     },
+     "B": {
+      "n": 39,
+      "ok1": 7
+     },
+     "C": {
+      "n": 49,
+      "ok1": 23
+     },
+     "D": {
+      "n": 144,
+      "ok1": 0
+     }
+    }
+   },
+   "reuse_before": 0.29153726708074534,
+   "reuse_after": 0.3643410852713178,
+   "hit_miss_after": {
+    "hit": {
+     "n": 47,
+     "median_ttft_s": 0.24906104896217585
+    },
+    "miss": {
+     "n": 82,
+     "median_ttft_s": 2.2034310759045184
+    }
+   },
+   "occupancy": {
+    "peak_bytes": 137438953472,
+    "mean_bytes_after_shift": 137000608039.00278,
+    "first_at_95pct_s": 682.5008414131589
+   },
+   "evictions": {
+    "total": {
+     "stored": 452112416768,
+     "retained_end": 136902082560,
+     "evicted": 315210334208,
+     "quota_evicted": 303936045056,
+     "capacity_evicted": 11274289152
+    },
+    "tenants": {
+     "A": {
+      "stored": 44023414784,
+      "retained_end": 38117834752,
+      "evicted": 5905580032,
+      "quota_evicted": 2147483648
+     },
+     "B": {
+      "stored": 60129542144,
+      "retained_end": 34359738368,
+      "evicted": 25769803776,
+      "quota_evicted": 25769803776
+     },
+     "C": {
+      "stored": 51606716416,
+      "retained_end": 37580963840,
+      "evicted": 14025752576,
+      "quota_evicted": 6509559808
+     },
+     "D": {
+      "stored": 296352743424,
+      "retained_end": 26843545600,
+      "evicted": 269509197824,
+      "quota_evicted": 269509197824
+     }
+    },
+    "unattributed_stored_tokens": 0
+   },
+   "controller": {
+    "quota_updates_accepted": 1,
+    "logged_v1_controller_cpu_s": 0.06038511899999932,
+    "v3_decide_replay_cpu_s": 0.00588736800000067,
+    "decisions": 216
+   }
+  },
+  {
+   "dir": "/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/results/heldout-loogle-n4-v3-shift-801-2681785",
+   "policy": "v3",
+   "scenario": "shift",
+   "seed": 801,
+   "tenants": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "trace": "bc9681eef9be9f24a6c3dce78df10a6713f0b31a6448d1c498c6aa34f80d908f",
+   "workload": "LooGLE-derived controlled workload: real document windows (4096 tokens) + real questions (<=200 tokens); synthetic arrivals, tenants, shift and scan; 32 output tokens",
+   "valid": true,
+   "problems": 0,
+   "errors": 0,
+   "requests": 577,
+   "before": {
+    "n": 151,
+    "median_ttft_s": 0.5286097978241742,
+    "p95_ttft_s": 2.7445695749484003,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.4966887417218543,
+     "1.0": 0.5364238410596026,
+     "1.5": 0.7682119205298014,
+     "2.0": 0.8211920529801324,
+     "3.0": 0.9735099337748344
+    },
+    "median_tpot_s": 0.04816811715042399,
+    "joint_sla": 0.7086092715231788,
+    "tenants": {
+     "A": {
+      "n": 73,
+      "ok1": 45
+     },
+     "B": {
+      "n": 21,
+      "ok1": 9
+     },
+     "C": {
+      "n": 32,
+      "ok1": 20
+     },
+     "D": {
+      "n": 25,
+      "ok1": 7
+     }
+    }
+   },
+   "after": {
+    "n": 132,
+    "median_ttft_s": 0.9862406738102436,
+    "p95_ttft_s": 2.6372741041705012,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.44696969696969696,
+     "1.0": 0.5075757575757576,
+     "1.5": 0.7878787878787878,
+     "2.0": 0.8409090909090909,
+     "3.0": 0.9545454545454546
+    },
+    "median_tpot_s": 0.04735907786826213,
+    "joint_sla": 0.803030303030303,
+    "tenants": {
+     "A": {
+      "n": 21,
+      "ok1": 10
+     },
+     "B": {
+      "n": 67,
+      "ok1": 37
+     },
+     "C": {
+      "n": 23,
+      "ok1": 11
+     },
+     "D": {
+      "n": 21,
+      "ok1": 9
+     }
+    }
+   },
+   "full": {
+    "n": 283,
+    "median_ttft_s": 0.6951798438094556,
+    "p95_ttft_s": 2.657608323264867,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.4734982332155477,
+     "1.0": 0.5229681978798587,
+     "1.5": 0.7773851590106007,
+     "2.0": 0.8303886925795053,
+     "3.0": 0.9646643109540636
+    },
+    "median_tpot_s": 0.047965289318874,
+    "joint_sla": 0.7526501766784452,
+    "tenants": {
+     "A": {
+      "n": 94,
+      "ok1": 55
+     },
+     "B": {
+      "n": 88,
+      "ok1": 46
+     },
+     "C": {
+      "n": 55,
+      "ok1": 31
+     },
+     "D": {
+      "n": 46,
+      "ok1": 16
+     }
+    }
+   },
+   "reuse_before": 0.6622516556291391,
+   "reuse_after": 0.5984848484848485,
+   "hit_miss_after": {
+    "hit": {
+     "n": 79,
+     "median_ttft_s": 0.1696901759132743
+    },
+    "miss": {
+     "n": 53,
+     "median_ttft_s": 1.4147408767603338
+    }
+   },
+   "occupancy": {
+    "peak_bytes": 137438953472,
+    "mean_bytes_after_shift": 134236109993.1826,
+    "first_at_95pct_s": 511.6710159019567
+   },
+   "evictions": {
+    "total": {
+     "stored": 282394099712,
+     "retained_end": 128849018880,
+     "evicted": 153545080832,
+     "quota_evicted": 128312147968,
+     "capacity_evicted": 25232932864
+    },
+    "tenants": {
+     "A": {
+      "stored": 95563022336,
+      "retained_end": 33285996544,
+      "evicted": 62277025792,
+      "quota_evicted": 61740154880
+     },
+     "B": {
+      "stored": 70866960384,
+      "retained_end": 37580963840,
+      "evicted": 33285996544,
+      "quota_evicted": 22548578304
+     },
+     "C": {
+      "stored": 55834574848,
+      "retained_end": 27917287424,
+      "evicted": 27917287424,
+      "quota_evicted": 16106127360
+     },
+     "D": {
+      "stored": 60129542144,
+      "retained_end": 30064771072,
+      "evicted": 30064771072,
+      "quota_evicted": 27917287424
+     }
+    },
+    "unattributed_stored_tokens": 0
+   },
+   "controller": {
+    "quota_updates_accepted": 6,
+    "logged_v1_controller_cpu_s": 0.05713798299996675,
+    "v3_decide_replay_cpu_s": 0.006896262999999125,
+    "decisions": 220
+   }
+  },
+  {
+   "dir": "/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/results/heldout-loogle-n4-v3-shift-802-2684009",
+   "policy": "v3",
+   "scenario": "shift",
+   "seed": 802,
+   "tenants": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "trace": "481fbcfe6a9bd2fd13478699cf1c5fc1a3941b4e723ff099eb0f22a1abd1eb3d",
+   "workload": "LooGLE-derived controlled workload: real document windows (4096 tokens) + real questions (<=200 tokens); synthetic arrivals, tenants, shift and scan; 32 output tokens",
+   "valid": true,
+   "problems": 0,
+   "errors": 0,
+   "requests": 610,
+   "before": {
+    "n": 152,
+    "median_ttft_s": 0.8784747757017612,
+    "p95_ttft_s": 2.72955015162006,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.4473684210526316,
+     "1.0": 0.5197368421052632,
+     "1.5": 0.743421052631579,
+     "2.0": 0.8618421052631579,
+     "3.0": 0.9605263157894737
+    },
+    "median_tpot_s": 0.04820246063923884,
+    "joint_sla": 0.8092105263157895,
+    "tenants": {
+     "A": {
+      "n": 80,
+      "ok1": 47
+     },
+     "B": {
+      "n": 25,
+      "ok1": 7
+     },
+     "C": {
+      "n": 26,
+      "ok1": 14
+     },
+     "D": {
+      "n": 21,
+      "ok1": 11
+     }
+    }
+   },
+   "after": {
+    "n": 160,
+    "median_ttft_s": 1.3102438261266798,
+    "p95_ttft_s": 3.5107710510492325,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.34375,
+     "1.0": 0.45625,
+     "1.5": 0.63125,
+     "2.0": 0.76875,
+     "3.0": 0.9
+    },
+    "median_tpot_s": 0.051170435689029195,
+    "joint_sla": 0.7,
+    "tenants": {
+     "A": {
+      "n": 23,
+      "ok1": 11
+     },
+     "B": {
+      "n": 88,
+      "ok1": 46
+     },
+     "C": {
+      "n": 22,
+      "ok1": 7
+     },
+     "D": {
+      "n": 27,
+      "ok1": 9
+     }
+    }
+   },
+   "full": {
+    "n": 312,
+    "median_ttft_s": 1.0588197859469801,
+    "p95_ttft_s": 3.3756324951536953,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.3942307692307692,
+     "1.0": 0.48717948717948717,
+     "1.5": 0.6858974358974359,
+     "2.0": 0.8141025641025641,
+     "3.0": 0.9294871794871795
+    },
+    "median_tpot_s": 0.04905318800029495,
+    "joint_sla": 0.7532051282051282,
+    "tenants": {
+     "A": {
+      "n": 103,
+      "ok1": 58
+     },
+     "B": {
+      "n": 113,
+      "ok1": 53
+     },
+     "C": {
+      "n": 48,
+      "ok1": 21
+     },
+     "D": {
+      "n": 48,
+      "ok1": 20
+     }
+    }
+   },
+   "reuse_before": 0.6352796052631579,
+   "reuse_after": 0.6375,
+   "hit_miss_after": {
+    "hit": {
+     "n": 102,
+     "median_ttft_s": 0.30829974240623415
+    },
+    "miss": {
+     "n": 58,
+     "median_ttft_s": 1.9997970242984593
+    }
+   },
+   "occupancy": {
+    "peak_bytes": 137438953472,
+    "mean_bytes_after_shift": 132979677699.30322,
+    "first_at_95pct_s": 432.76800767797977
+   },
+   "evictions": {
+    "total": {
+     "stored": 290447163392,
+     "retained_end": 134754598912,
+     "evicted": 155692564480,
+     "quota_evicted": 141599703040,
+     "capacity_evicted": 14092861440
+    },
+    "tenants": {
+     "A": {
+      "stored": 88583700480,
+      "retained_end": 33285996544,
+      "evicted": 55297703936,
+      "quota_evicted": 55230595072
+     },
+     "B": {
+      "stored": 81604378624,
+      "retained_end": 41875931136,
+      "evicted": 39728447488,
+      "quota_evicted": 39728447488
+     },
+     "C": {
+      "stored": 56908316672,
+      "retained_end": 28991029248,
+      "evicted": 27917287424,
+      "quota_evicted": 21474836480
+     },
+     "D": {
+      "stored": 63350767616,
+      "retained_end": 30601641984,
+      "evicted": 32749125632,
+      "quota_evicted": 25165824000
+     }
+    },
+    "unattributed_stored_tokens": 0
+   },
+   "controller": {
+    "quota_updates_accepted": 5,
+    "logged_v1_controller_cpu_s": 0.08981264400000732,
+    "v3_decide_replay_cpu_s": 0.007048376999998496,
+    "decisions": 217
+   }
+  },
+  {
+   "dir": "/scratch/<sol-user>/DIS_ML/loogle-20261129/run-20261129T105841Z/results/heldout-loogle-n4-v3-shift-803-2681786",
+   "policy": "v3",
+   "scenario": "shift",
+   "seed": 803,
+   "tenants": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "trace": "42fe193782df083bc528bf5975fb86fe05539649f5ff1ef2638390e22e4a09cf",
+   "workload": "LooGLE-derived controlled workload: real document windows (4096 tokens) + real questions (<=200 tokens); synthetic arrivals, tenants, shift and scan; 32 output tokens",
+   "valid": true,
+   "problems": 0,
+   "errors": 0,
+   "requests": 615,
+   "before": {
+    "n": 167,
+    "median_ttft_s": 0.25300262682139874,
+    "p95_ttft_s": 2.294530776795,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.5149700598802395,
+     "1.0": 0.6287425149700598,
+     "1.5": 0.844311377245509,
+     "2.0": 0.9161676646706587,
+     "3.0": 0.9940119760479041
+    },
+    "median_tpot_s": 0.04652669735913796,
+    "joint_sla": 0.844311377245509,
+    "tenants": {
+     "A": {
+      "n": 91,
+      "ok1": 65
+     },
+     "B": {
+      "n": 24,
+      "ok1": 15
+     },
+     "C": {
+      "n": 35,
+      "ok1": 16
+     },
+     "D": {
+      "n": 17,
+      "ok1": 9
+     }
+    }
+   },
+   "after": {
+    "n": 149,
+    "median_ttft_s": 0.287901614792645,
+    "p95_ttft_s": 2.2530886637978256,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.5234899328859061,
+     "1.0": 0.5704697986577181,
+     "1.5": 0.8590604026845637,
+     "2.0": 0.912751677852349,
+     "3.0": 1.0
+    },
+    "median_tpot_s": 0.046575841283605944,
+    "joint_sla": 0.8657718120805369,
+    "tenants": {
+     "A": {
+      "n": 17,
+      "ok1": 10
+     },
+     "B": {
+      "n": 78,
+      "ok1": 46
+     },
+     "C": {
+      "n": 27,
+      "ok1": 14
+     },
+     "D": {
+      "n": 27,
+      "ok1": 15
+     }
+    }
+   },
+   "full": {
+    "n": 316,
+    "median_ttft_s": 0.27760069794021547,
+    "p95_ttft_s": 2.278668950777501,
+    "p95_small_sample": false,
+    "att": {
+     "0.5": 0.5189873417721519,
+     "1.0": 0.6012658227848101,
+     "1.5": 0.8512658227848101,
+     "2.0": 0.9145569620253164,
+     "3.0": 0.9968354430379747
+    },
+    "median_tpot_s": 0.046546021904495936,
+    "joint_sla": 0.8544303797468354,
+    "tenants": {
+     "A": {
+      "n": 108,
+      "ok1": 75
+     },
+     "B": {
+      "n": 102,
+      "ok1": 61
+     },
+     "C": {
+      "n": 62,
+      "ok1": 30
+     },
+     "D": {
+      "n": 44,
+      "ok1": 24
+     }
+    }
+   },
+   "reuse_before": 0.6706586826347305,
+   "reuse_after": 0.6572986577181208,
+   "hit_miss_after": {
+    "hit": {
+     "n": 98,
+     "median_ttft_s": 0.16064730123616755
+    },
+    "miss": {
+     "n": 51,
+     "median_ttft_s": 1.2783944820985198
+    }
+   },
+   "occupancy": {
+    "peak_bytes": 137438953472,
+    "mean_bytes_after_shift": 134136258976.54237,
+    "first_at_95pct_s": 502.5518717188388
+   },
+   "evictions": {
+    "total": {
+     "stored": 277092499456,
+     "retained_end": 136902082560,
+     "evicted": 140190416896,
+     "quota_evicted": 132607115264,
+     "capacity_evicted": 7583301632
+    },
+    "tenants": {
+     "A": {
+      "stored": 90194313216,
+      "retained_end": 36507222016,
+      "evicted": 53687091200,
+      "quota_evicted": 53687091200
+     },
+     "B": {
+      "stored": 66639101952,
+      "retained_end": 40802189312,
+      "evicted": 25836912640,
+      "quota_evicted": 24696061952
+     },
+     "C": {
+      "stored": 63350767616,
+      "retained_end": 31138512896,
+      "evicted": 32212254720,
+      "quota_evicted": 32212254720
+     },
+     "D": {
+      "stored": 56908316672,
+      "retained_end": 28454158336,
+      "evicted": 28454158336,
+      "quota_evicted": 22011707392
+     }
+    },
+    "unattributed_stored_tokens": 0
+   },
+   "controller": {
+    "quota_updates_accepted": 6,
+    "logged_v1_controller_cpu_s": 0.05898940000000863,
+    "v3_decide_replay_cpu_s": 0.007366067999999393,
+    "decisions": 222
+   }
+  }
+ ],
+ "summary": {
+  "excluded": [],
+  "scenarios": {
+   "scan": {
+    "seeds": [
+     801,
+     802,
+     803
+    ],
+    "policies": {
+     "equal": {
+      "runs": 3,
+      "primary_att1_after": 0.2235607868561709,
+      "att_after": [
+       0.19298245614035087,
+       0.19863013698630136,
+       0.27906976744186046
+      ],
+      "att_before": 0.19155969634230505,
+      "att_full": 0.20418045378500932,
+      "att_curve_after": {
+       "0.5": 0.18654858980306238,
+       "1.0": 0.2235607868561709,
+       "1.5": 0.4889757046327191,
+       "2.0": 0.5607703996815514,
+       "3.0": 0.8200864804040472
+      },
+      "median_ttft_after_s": 1.633808420971036,
+      "p95_ttft_after_s": 4.31832159946983,
+      "p95_small_sample": false,
+      "median_tpot_after_s": 0.06781608203265775,
+      "joint_sla_after": 0.44393118827652117,
+      "reuse_after": 0.31806730021045676,
+      "reuse_before": 0.30789098582576846,
+      "evicted_bytes": 358160007168,
+      "quota_evicted_bytes": 338251044181.3333,
+      "peak_occupancy_bytes": 137438953472,
+      "quota_updates": 0,
+      "v3_decide_cpu_s": 0.0,
+      "hit_median_ttft_after_s": [
+       0.6720766369253397,
+       0.18263787357136607,
+       0.17887374036945403
+      ],
+      "miss_median_ttft_after_s": [
+       2.476867494173348,
+       1.7632179448846728,
+       2.2260088119655848
+      ]
+     },
+     "shared": {
+      "runs": 3,
+      "primary_att1_after": 0.10584379251906624,
+      "att_after": [
+       0.09941520467836257,
+       0.1095890410958904,
+       0.10852713178294573
+      ],
+      "att_before": 0.09908000212348038,
+      "att_full": 0.1014456167651359,
+      "att_curve_after": {
+       "0.5": 0.07498042298766633,
+       "1.0": 0.10584379251906624,
+       "1.5": 0.3385118489828337,
+       "2.0": 0.4342423525451979,
+       "3.0": 0.7325199480595935
+      },
+      "median_ttft_after_s": 2.1688862792992345,
+      "p95_ttft_after_s": 5.539551516839613,
+      "p95_small_sample": false,
+      "median_tpot_after_s": 0.07796315584201566,
+      "joint_sla_after": 0.33549099643732533,
+      "reuse_after": 0.19248720896077579,
+      "reuse_before": 0.2005485215267824,
+      "evicted_bytes": 406970520917.3333,
+      "quota_evicted_bytes": 0,
+      "peak_occupancy_bytes": 137438953472,
+      "quota_updates": 0,
+      "v3_decide_cpu_s": 0.0,
+      "hit_median_ttft_after_s": [
+       1.0064265220426023,
+       0.5409713922999799,
+       0.9298069684300572
+      ],
+      "miss_median_ttft_after_s": [
+       2.5018466350156814,
+       2.2027873639017344,
+       2.278886852785945
+      ]
+     },
+     "v3": {
+      "runs": 3,
+      "primary_att1_after": 0.23202563237941584,
+      "att_after": [
+       0.2046783625730994,
+       0.21232876712328766,
+       0.27906976744186046
+      ],
+      "att_before": 0.20234803843499496,
+      "att_full": 0.21391185554425035,
+      "att_curve_after": {
+       "0.5": 0.18951168938593696,
+       "1.0": 0.23202563237941584,
+       "1.5": 0.47108563770759243,
+       "2.0": 0.542892752748389,
+       "3.0": 0.8180918296945862
+      },
+      "median_ttft_after_s": 1.682367508377259,
+      "p95_ttft_after_s": 4.673671968281269,
+      "p95_small_sample": false,
+      "median_tpot_after_s": 0.06639849270133162,
+      "joint_sla_after": 0.44616896032868264,
+      "reuse_after": 0.33073165551661887,
+      "reuse_before": 0.3184611403089664,
+      "evicted_bytes": 354222953813.3333,
+      "quota_evicted_bytes": 343798710272,
+      "peak_occupancy_bytes": 137438953472,
+      "quota_updates": 2.3333333333333335,
+      "v3_decide_cpu_s": 0.006562611999999746,
+      "hit_median_ttft_after_s": [
+       0.6708138110116124,
+       0.17175761703401804,
+       0.24906104896217585
+      ],
+      "miss_median_ttft_after_s": [
+       2.5367012445349246,
+       1.7696378258988261,
+       2.2034310759045184
+      ]
+     }
+    },
+    "paired_vs_equal": {
+     "shared": {
+      "diff_pts": {
+       "801": -9.35672514619883,
+       "802": -8.904109589041095,
+       "803": -17.05426356589147
+      },
+      "mean_diff_pts": -11.771699433710465,
+      "wins": 0,
+      "losses": 3,
+      "ties": 0
+     },
+     "v3": {
+      "diff_pts": {
+       "801": 1.1695906432748537,
+       "802": 1.36986301369863,
+       "803": 0.0
+      },
+      "mean_diff_pts": 0.8464845523244946,
+      "wins": 2,
+      "losses": 0,
+      "ties": 1
+     }
+    },
+    "tenant_change_vs_equal": {
+     "shared": {
+      "tenants": {
+       "A": {
+        "pts": -25.0,
+        "n_policy": 160,
+        "n_equal": 160
+       },
+       "B": {
+        "pts": -15.540540540540537,
+        "n_policy": 148,
+        "n_equal": 148
+       },
+       "C": {
+        "pts": -20.26143790849673,
+        "n_policy": 153,
+        "n_equal": 153
+       },
+       "D": {
+        "pts": 0.0,
+        "n_policy": 452,
+        "n_equal": 452
+       }
+      },
+      "harmed": [
+       "A",
+       "B",
+       "C"
+      ],
+      "gained": [],
+      "worst_pts": -25.0
+     },
+     "v3": {
+      "tenants": {
+       "A": {
+        "pts": 2.500000000000002,
+        "n_policy": 160,
+        "n_equal": 160
+       },
+       "B": {
+        "pts": 0.6756756756756799,
+        "n_policy": 148,
+        "n_equal": 148
+       },
+       "C": {
+        "pts": 2.614379084967322,
+        "n_policy": 153,
+        "n_equal": 153
+       },
+       "D": {
+        "pts": 0.0,
+        "n_policy": 452,
+        "n_equal": 452
+       }
+      },
+      "harmed": [],
+      "gained": [],
+      "worst_pts": 0.0
+     }
+    }
+   },
+   "shift": {
+    "seeds": [
+     801,
+     802,
+     803
+    ],
+    "policies": {
+     "equal": {
+      "runs": 3,
+      "primary_att1_after": 0.5400574057659027,
+      "att_after": [
+       0.5,
+       0.5094339622641509,
+       0.610738255033557
+      ],
+      "att_before": 0.4841023057119108,
+      "att_full": 0.5109738761335576,
+      "att_curve_after": {
+       "0.5": 0.4735655913318317,
+       "1.0": 0.5400574057659027,
+       "1.5": 0.7879667256329279,
+       "2.0": 0.8507942537953935,
+       "3.0": 0.9651705736611397
+      },
+      "median_ttft_after_s": 0.7137698792697241,
+      "p95_ttft_after_s": 2.7349011418409646,
+      "p95_small_sample": false,
+      "median_tpot_after_s": 0.047061132302167276,
+      "joint_sla_after": 0.8141155764303795,
+      "reuse_after": 0.6437640780350037,
+      "reuse_before": 0.5881840612589477,
+      "evicted_bytes": 166519461205.33334,
+      "quota_evicted_bytes": 147102629888,
+      "peak_occupancy_bytes": 137438953472,
+      "quota_updates": 0,
+      "v3_decide_cpu_s": 0.0,
+      "hit_median_ttft_after_s": [
+       0.17608605907298625,
+       0.2160881101153791,
+       0.165956889744848
+      ],
+      "miss_median_ttft_after_s": [
+       1.3701309531461447,
+       1.6989628225564957,
+       1.2733690859749913
+      ]
+     },
+     "shared": {
+      "runs": 3,
+      "primary_att1_after": 0.5455568730229994,
+      "att_after": [
+       0.5454545454545454,
+       0.5408805031446541,
+       0.5503355704697986
+      ],
+      "att_before": 0.5872803585574382,
+      "att_full": 0.5669409741456528,
+      "att_curve_after": {
+       "0.5": 0.4915439055618871,
+       "1.0": 0.5455568730229994,
+       "1.5": 0.7812479614429723,
+       "2.0": 0.8573441774974002,
+       "3.0": 0.9740849037417355
+      },
+      "median_ttft_after_s": 0.5899938614262888,
+      "p95_ttft_after_s": 2.628065685586383,
+      "p95_small_sample": false,
+      "median_tpot_after_s": 0.0475719968753276,
+      "joint_sla_after": 0.8189978805402384,
+      "reuse_after": 0.6488212983321885,
+      "reuse_before": 0.6787132137491022,
+      "evicted_bytes": 133882183680,
+      "quota_evicted_bytes": 0,
+      "peak_occupancy_bytes": 137438953472,
+      "quota_updates": 0,
+      "v3_decide_cpu_s": 0.0,
+      "hit_median_ttft_after_s": [
+       0.16682291124016047,
+       0.1715520159341395,
+       0.20272158808074892
+      ],
+      "miss_median_ttft_after_s": [
+       1.407397183123976,
+       1.3609362305141985,
+       1.689037005417049
+      ]
+     },
+     "v3": {
+      "runs": 3,
+      "primary_att1_after": 0.5114318520778252,
+      "att_after": [
+       0.5075757575757576,
+       0.45625,
+       0.5704697986577181
+      ],
+      "att_before": 0.5616343993783085,
+      "att_full": 0.537137835948052,
+      "att_curve_after": {
+       "0.5": 0.43806987661853436,
+       "1.0": 0.5114318520778252,
+       "1.5": 0.7593963968544505,
+       "2.0": 0.8408035895871466,
+       "3.0": 0.9515151515151515
+      },
+      "median_ttft_after_s": 0.8614620382431895,
+      "p95_ttft_after_s": 2.80037793967252,
+      "p95_small_sample": false,
+      "median_tpot_after_s": 0.04836845161363242,
+      "joint_sla_after": 0.7896007050369466,
+      "reuse_after": 0.6310945020676564,
+      "reuse_before": 0.6560633145090091,
+      "evicted_bytes": 149809354069.33334,
+      "quota_evicted_bytes": 134172988757.33333,
+      "peak_occupancy_bytes": 137438953472,
+      "quota_updates": 5.666666666666667,
+      "v3_decide_cpu_s": 0.007103569333332338,
+      "hit_median_ttft_after_s": [
+       0.1696901759132743,
+       0.30829974240623415,
+       0.16064730123616755
+      ],
+      "miss_median_ttft_after_s": [
+       1.4147408767603338,
+       1.9997970242984593,
+       1.2783944820985198
+      ]
+     }
+    },
+    "paired_vs_equal": {
+     "shared": {
+      "diff_pts": {
+       "801": 4.545454545454541,
+       "802": 3.1446540880503138,
+       "803": -6.040268456375841
+      },
+      "mean_diff_pts": 0.5499467257096713,
+      "wins": 2,
+      "losses": 1,
+      "ties": 0
+     },
+     "v3": {
+      "diff_pts": {
+       "801": 0.7575757575757569,
+       "802": -5.3183962264150955,
+       "803": -4.026845637583898
+      },
+      "mean_diff_pts": -2.8625553688077456,
+      "wins": 1,
+      "losses": 2,
+      "ties": 0
+     }
+    },
+    "tenant_change_vs_equal": {
+     "shared": {
+      "tenants": {
+       "A": {
+        "pts": 21.63934426229508,
+        "n_policy": 305,
+        "n_equal": 305
+       },
+       "B": {
+        "pts": 1.320132013201325,
+        "n_policy": 303,
+        "n_equal": 303
+       },
+       "C": {
+        "pts": -5.454545454545457,
+        "n_policy": 165,
+        "n_equal": 165
+       },
+       "D": {
+        "pts": -7.246376811594201,
+        "n_policy": 138,
+        "n_equal": 138
+       }
+      },
+      "harmed": [
+       "C",
+       "D"
+      ],
+      "gained": [
+       "A"
+      ],
+      "worst_pts": -7.246376811594201
+     },
+     "v3": {
+      "tenants": {
+       "A": {
+        "pts": 15.081967213114755,
+        "n_policy": 305,
+        "n_equal": 305
+       },
+       "B": {
+        "pts": -0.990099009900991,
+        "n_policy": 303,
+        "n_equal": 303
+       },
+       "C": {
+        "pts": -6.060606060606066,
+        "n_policy": 165,
+        "n_equal": 165
+       },
+       "D": {
+        "pts": -6.521739130434784,
+        "n_policy": 138,
+        "n_equal": 138
+       }
+      },
+      "harmed": [
+       "C",
+       "D"
+      ],
+      "gained": [
+       "A"
+      ],
+      "worst_pts": -6.521739130434784
+     }
+    }
+   }
+  }
+ }
+}

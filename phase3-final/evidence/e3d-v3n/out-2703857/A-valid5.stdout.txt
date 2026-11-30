@@ -1,0 +1,37 @@
+{
+ "evidence": "live",
+ "seeds": [
+  851
+ ],
+ "problems": [
+  "seed 852 incomplete: ['v3', 'v3n']"
+ ],
+ "primary": {
+  "mean_v3n_minus_v3_pts": -2.7027027027027017,
+  "per_seed_v3n_minus_v3_pts": [
+   -2.7027027027027017
+  ],
+  "mean_v3n_minus_equal_pts": -2.7027027027027017,
+  "per_seed_v3n_minus_equal_pts": [
+   -2.7027027027027017
+  ],
+  "mean_v3_minus_equal_pts": 0.0,
+  "per_seed_v3_minus_equal_pts": [
+   0.0
+  ]
+ },
+ "v3n_quota_moves_per_seed": [
+  22
+ ],
+ "worst_tenant_full_window": [
+  "e",
+  -25.0
+ ],
+ "tenants_harmed_gt5_full": 15,
+ "falsifiers": {
+  "F1_no_quota_moves": false,
+  "F2_mean_gain_vs_v3_below_1pt": true,
+  "F3_any_tenant_harm_gt_5pts_full_window": true
+ },
+ "verdict": "INVALID (see problems)"
+}

@@ -1,0 +1,9 @@
+2026-11-29T14:36:47-07:00 node sc003 job 2688331 python 3.12.13
+2026-11-29T14:36:47-07:00 freeze hashes OK
+2026-11-29T14:36:47-07:00 validation input sha256 c756f1163e51ee50
+2026-11-29T14:36:48-07:00 unit tests OK (11 passed)
+2026-11-29T14:37:55-07:00 run_bridge done: GATE {"gate_runs": 34, "max_abs_err_pts_after": 1.48, "threshold_pts": 3.0, "PASS": true, "mean_abs_err_pts_after": 0.385, "by_set": {"E1": 1.48, "E3-B": 0.76}, "v3_logged_max_abs_err_pts_after": 1.48
+2026-11-29T14:38:01-07:00 summaries done
+2026-11-29T14:38:20-07:00 diagnostics done
+2026-11-29T14:38:30-07:00 figures done
+2026-11-29T14:38:32-07:00 DONE

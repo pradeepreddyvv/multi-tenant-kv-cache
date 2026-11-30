@@ -1,0 +1,5 @@
+loogle-20261129 loogle n=20 full_at_warmup(>=95%)=17 min_occ_at_warmup=0.875 reached95_after_warmup=2 never95=0
+phase3-20261125 synthetic n=27 full_at_warmup(>=95%)=23 min_occ_at_warmup=0.750 reached95_after_warmup=4 never95=0
+scaling-all-20261126 synthetic n=113 full_at_warmup(>=95%)=80 min_occ_at_warmup=0.422 reached95_after_warmup=7 never95=20
+scaling-n32-20261126 synthetic n=54 full_at_warmup(>=95%)=38 min_occ_at_warmup=0.500 reached95_after_warmup=4 never95=12
+v3n-20261129 synthetic n=6 full_at_warmup(>=95%)=3 min_occ_at_warmup=0.641 reached95_after_warmup=3 never95=0

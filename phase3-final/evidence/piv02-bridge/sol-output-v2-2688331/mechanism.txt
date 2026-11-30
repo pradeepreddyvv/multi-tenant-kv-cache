@@ -1,0 +1,17 @@
+heldout-equal-scan-602-2405393               median reuse gap    326s  p25   191s | ghost(2048 chunks) spans ~ 253s | S3-FIFO S(205 chunks) ~ 25s, G(~1843) ~ 227s
+heldout-equal-scan-603-2405393               median reuse gap    324s  p25   161s | ghost(2048 chunks) spans ~ 266s | S3-FIFO S(205 chunks) ~ 27s, G(~1843) ~ 239s
+heldout-equal-scan-604-2405393               median reuse gap    391s  p25   182s | ghost(2048 chunks) spans ~ 262s | S3-FIFO S(205 chunks) ~ 26s, G(~1843) ~ 236s
+heldout-equal-shift-602-2405393              median reuse gap    210s  p25    83s | ghost(2048 chunks) spans ~ 252s | S3-FIFO S(205 chunks) ~ 25s, G(~1843) ~ 227s
+heldout-equal-shift-603-2405393              median reuse gap    224s  p25    94s | ghost(2048 chunks) spans ~ 255s | S3-FIFO S(205 chunks) ~ 26s, G(~1843) ~ 230s
+heldout-equal-shift-604-2405393              median reuse gap    201s  p25    77s | ghost(2048 chunks) spans ~ 247s | S3-FIFO S(205 chunks) ~ 25s, G(~1843) ~ 222s
+heldout-equal-shift-605-2405393              median reuse gap    237s  p25   115s | ghost(2048 chunks) spans ~ 251s | S3-FIFO S(205 chunks) ~ 25s, G(~1843) ~ 225s
+heldout-equal-shift-606-2405393              median reuse gap    235s  p25    87s | ghost(2048 chunks) spans ~ 253s | S3-FIFO S(205 chunks) ~ 25s, G(~1843) ~ 228s
+heldout-n4-equal-burst-602-2413192           median reuse gap    200s  p25    80s | ghost(2048 chunks) spans ~ 234s | S3-FIFO S(205 chunks) ~ 23s, G(~1843) ~ 210s
+heldout-n4-equal-burst-603-2413192           median reuse gap    198s  p25    84s | ghost(2048 chunks) spans ~ 235s | S3-FIFO S(205 chunks) ~ 24s, G(~1843) ~ 212s
+heldout-n4-equal-burst-604-2413192           median reuse gap    175s  p25    68s | ghost(2048 chunks) spans ~ 227s | S3-FIFO S(205 chunks) ~ 23s, G(~1843) ~ 204s
+heldout-loogle-n4-equal-scan-801-2681785     median reuse gap    225s  p25   102s | ghost(2048 chunks) spans ~ 235s | S3-FIFO S(205 chunks) ~ 23s, G(~1843) ~ 211s
+heldout-loogle-n4-equal-scan-802-2681786     median reuse gap    307s  p25   121s | ghost(2048 chunks) spans ~ 253s | S3-FIFO S(205 chunks) ~ 25s, G(~1843) ~ 228s
+heldout-loogle-n4-equal-scan-803-2687992     median reuse gap    229s  p25   110s | ghost(2048 chunks) spans ~ 267s | S3-FIFO S(205 chunks) ~ 27s, G(~1843) ~ 240s
+heldout-loogle-n4-equal-shift-801-2681785    median reuse gap    178s  p25    67s | ghost(2048 chunks) spans ~ 266s | S3-FIFO S(205 chunks) ~ 27s, G(~1843) ~ 239s
+heldout-loogle-n4-equal-shift-802-2687990    median reuse gap    177s  p25    60s | ghost(2048 chunks) spans ~ 250s | S3-FIFO S(205 chunks) ~ 25s, G(~1843) ~ 225s
+heldout-loogle-n4-equal-shift-803-2681786    median reuse gap    162s  p25    55s | ghost(2048 chunks) spans ~ 248s | S3-FIFO S(205 chunks) ~ 25s, G(~1843) ~ 223s

@@ -1,0 +1,22 @@
+2026-11-29T10:50:54Z
+091f95b29649d3025bfa757f7046aedf8d37a436ca11b9971f7f84c278939d8c  FREEZE-mooncake.md
+840525347e4ddbb037113946a2258a32fad5f489c4a73a14a9ad3e2730b53006  src/mcsim.py
+5cd05e6b4872836bf28e7a0de8749b9d6c1e6fa11e5bf06502c05202c23ccb8d  tests/test_mcsim.py
+05bcd0e2d5e4a09338c594d8ab7107cf60ef2cefa7ab10d539797dc12e709af7  src/validate_blocks.py
+b9438cc137eea25b7e1df9f3579c0ec71100dd57905f599948232d0077e4b5e5  FREEZE-mooncake.md
+(above: FREEZE after amendment 6a, 2026-11-29T10:52:53Z)
+2fc2e96eb70d42aac593833986f85f7d0498f83f1473fed1ce5c1c09e7a1dbc7  ~/Documents/ChatGPT/DIS_ML_Main/.local-work/sol-recovery-20261125/scaling-n32-20261126/repo/policy/candidates.py
+7232e6a755762288637c1944c5950a00c8da267dcdb628d92afe9015687fdfcb  ~/Documents/ChatGPT/DIS_ML_Main/.local-work/sol-recovery-20261125/scaling-n32-20261126/repo/policy/allocation.py
+a4bfc24010ee5042ee05e30b5f707cf6cccc386ff1a7bbf8538e385d97255b2a  ~/Documents/ChatGPT/DIS_ML_Main/.local-work/sol-recovery-20261125/scaling-n32-20261126/repo/policy/controller.py
+2026-11-29T10:53:50Z
+d499aab683df6ca2eaa66cb2999a47a48d32e6ed661ccc7125273a6ca3f0c902  src/tenantsim.py
+675a2c0a5f7a09947f263ebfa80c94fa62198b5b0024ae0b0b651178e0e4b4a9  src/run_tenants.py
+d0e54175ce3bf23f1fba05e50de1355788624402ae24e48735db3e4af5698d2d  tests/test_tenantsim.py
+2026-11-29T19:39:44Z
+PIV-01 freeze:
+9d2489d45faa1a40b2bc085e7b8025139fd3b55acaa677b00b2c83953defa146  FREEZE-s3fifo.md
+8a19d5f92d3583ca2ee188247fe95f68a986cc9c522406aa1a20e51b1c20615d  src/s3fifo.py
+b1de3e87ce2a8d0a0356159857568c3514b11276eab7b9962fc9f64f704d7869  tests/test_s3fifo.py
+11f67481b778885b02f1f1b9edd11e69186b3af7352d2a26001b3e5f94a74cb0  src/run_piv01.py
+00a08fbdbb3f335a6de229e5e8f4c4c9f9b41117649f74872b1fa074a94af37e  src/run_piv01.sh
+840525347e4ddbb037113946a2258a32fad5f489c4a73a14a9ad3e2730b53006  src/mcsim.py
